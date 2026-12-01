@@ -1,5 +1,5 @@
 {
- "polled_at": 1796112938663,
+ "polled_at": 1796113852042,
  "window_days": 90,
  "place": "Frome",
  "monitors": [
@@ -31,7 +31,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 1644315209
@@ -66,7 +66,7 @@
    "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
    "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
    "since": 1788107728322,
-   "status": 0,
+   "status": 1,
    "events": [
     {
      "start": 1791554280000,
@@ -179,6 +179,11 @@
      "start": 1796088240000,
      "end": 1796091240000,
      "rain_mm": 12.62
+    },
+    {
+     "start": 1796112000000,
+     "end": null,
+     "rain_mm": 17.69
     }
    ],
    "offline": [
@@ -191,9 +196,9 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
-     "spills": 23,
-     "spill_ms": 85080000,
+     "to": 1796113852042,
+     "spills": 24,
+     "spill_ms": 86932042,
      "offline_ms": 51252353
     }
    ],
@@ -246,7 +251,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 27931015
@@ -642,9 +647,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 68,
-     "spill_ms": 118178663,
+     "spill_ms": 119092042,
      "offline_ms": 0
     }
    ],
@@ -885,9 +890,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 38,
-     "spill_ms": 675578663,
+     "spill_ms": 676492042,
      "offline_ms": 0
     }
    ],
@@ -958,7 +963,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 6,
      "spill_ms": 5880000,
      "offline_ms": 0
@@ -993,7 +998,7 @@
    "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
    "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
    "since": 1788256544235,
-   "status": 0,
+   "status": 1,
    "events": [
     {
      "start": 1792852560000,
@@ -1196,6 +1201,11 @@
      "start": 1796109480000,
      "end": 1796110860000,
      "rain_mm": 16.33
+    },
+    {
+     "start": 1796112600000,
+     "end": null,
+     "rain_mm": 17.69
     }
    ],
    "offline": [],
@@ -1203,9 +1213,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
-     "spills": 37,
-     "spill_ms": 61260000,
+     "to": 1796113852042,
+     "spills": 38,
+     "spill_ms": 62512042,
      "offline_ms": 0
     }
    ],
@@ -1250,7 +1260,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 18881457
@@ -1857,9 +1867,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 102,
-     "spill_ms": 229598663,
+     "spill_ms": 230512042,
      "offline_ms": 45910478
     }
    ],
@@ -2944,9 +2954,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 193,
-     "spill_ms": 396338663,
+     "spill_ms": 397252042,
      "offline_ms": 45910478
     }
    ],
@@ -3017,7 +3027,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 5,
      "spill_ms": 720000,
      "offline_ms": 58463677
@@ -3096,7 +3106,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 3,
      "spill_ms": 15874000,
      "offline_ms": 293968475
@@ -3222,7 +3232,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 11,
      "spill_ms": 52739000,
      "offline_ms": 454162494
@@ -3273,7 +3283,7 @@
     {
      "year": 2026,
      "from": 1788262043425,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 58477943
@@ -3461,9 +3471,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 27,
-     "spill_ms": 62978663,
+     "spill_ms": 63892042,
      "offline_ms": 0
     }
    ],
@@ -3496,7 +3506,7 @@
    "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
    "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
    "since": 1788107728322,
-   "status": 0,
+   "status": 1,
    "events": [
     {
      "start": 1792560840000,
@@ -3593,6 +3603,11 @@
      "start": 1796088360000,
      "end": 1796090280000,
      "rain_mm": 12.62
+    },
+    {
+     "start": 1796112240000,
+     "end": null,
+     "rain_mm": 17.69
     }
    ],
    "offline": [],
@@ -3600,9 +3615,9 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
-     "spills": 20,
-     "spill_ms": 76320000,
+     "to": 1796113852042,
+     "spills": 21,
+     "spill_ms": 77932042,
      "offline_ms": 0
     }
    ],
@@ -3642,7 +3657,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
@@ -3689,7 +3704,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 3602837
@@ -3731,7 +3746,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
@@ -3812,7 +3827,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 5,
      "spill_ms": 2160000,
      "offline_ms": 1421969403
@@ -3854,7 +3869,7 @@
     {
      "year": 2026,
      "from": 1788262043425,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
@@ -3907,7 +3922,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 1,
      "spill_ms": 360000,
      "offline_ms": 2731993
@@ -4191,9 +4206,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 43,
-     "spill_ms": 179858663,
+     "spill_ms": 180772042,
      "offline_ms": 3600555
     }
    ],
@@ -4244,7 +4259,7 @@
     {
      "year": 2026,
      "from": 1788262043425,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 1,
      "spill_ms": 33540000,
      "offline_ms": 5389378
@@ -4297,7 +4312,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 3,
      "spill_ms": 1320000,
      "offline_ms": 0
@@ -4344,7 +4359,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 2726794
@@ -4386,7 +4401,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
@@ -4474,7 +4489,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 9,
      "spill_ms": 113520000,
      "offline_ms": 0
@@ -4581,7 +4596,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 11,
      "spill_ms": 4440000,
      "offline_ms": 7200856
@@ -4636,7 +4651,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 40514177
@@ -4781,9 +4796,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 19,
-     "spill_ms": 230318663,
+     "spill_ms": 231232042,
      "offline_ms": 0
     }
    ],
@@ -4828,7 +4843,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 1801128
@@ -4863,7 +4878,7 @@
    "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
    "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
    "since": 1788256544235,
-   "status": 0,
+   "status": 1,
    "events": [
     {
      "start": 1792850760000,
@@ -4890,6 +4905,11 @@
      "start": 1796084160000,
      "end": 1796094660000,
      "rain_mm": 11.19
+    },
+    {
+     "start": 1796111820000,
+     "end": null,
+     "rain_mm": 16.93
     }
    ],
    "offline": [],
@@ -4897,9 +4917,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
-     "spills": 5,
-     "spill_ms": 53640000,
+     "to": 1796113852042,
+     "spills": 6,
+     "spill_ms": 55672042,
      "offline_ms": 0
     }
    ],
@@ -4945,7 +4965,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 1,
      "spill_ms": 120000,
      "offline_ms": 0
@@ -5000,7 +5020,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 11701368
@@ -5094,7 +5114,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 11,
      "spill_ms": 18720000,
      "offline_ms": 0
@@ -5152,9 +5172,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 3,
-     "spill_ms": 82298663,
+     "spill_ms": 83212042,
      "offline_ms": 0
     }
    ],
@@ -5241,7 +5261,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1796112938663,
+     "to": 1796113852042,
      "spills": 8,
      "spill_ms": 11760000,
      "offline_ms": 11687441
@@ -5333,15 +5353,15 @@
   "dry_mm": 0.25,
   "window_hours": 24,
   "latest": {
-   "ts": 1796111100000,
-   "mm": 0.34
+   "ts": 1796112000000,
+   "mm": 0.76
   },
-  "last_24h_mm": 16.93,
+  "last_24h_mm": 17.69,
   "days": [
    {
     "date": "2026-09-01",
     "mm": 0,
-    "n": 59
+    "n": 58
    },
    {
     "date": "2026-09-02",
@@ -5795,8 +5815,8 @@
    },
    {
     "date": "2026-12-01",
-    "mm": 6.26,
-    "n": 31
+    "mm": 7.02,
+    "n": 32
    }
   ]
  }

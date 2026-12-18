@@ -1,5 +1,5 @@
 {
- "polled_at": 1797628550565,
+ "polled_at": 1797629753538,
  "window_days": 90,
  "place": "Frome",
  "monitors": [
@@ -9,56 +9,26 @@
    "lat": 51.23196096940266,
    "lon": -2.320596862259275,
    "watercourse": "RIVER FROME VIA SWS",
-   "site_name": "FROME SINGERS CATTLE MARKET",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1797564480000,
-     "end": 1797565200000,
-     "rain_mm": 0.09
-    }
-   ],
-   "offline": [
-    {
-     "start": 1790670642342,
-     "end": 1790843440312
-    },
-    {
-     "start": 1791276330469,
-     "end": 1792747847708
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 1,
-     "spill_ms": 720000,
-     "offline_ms": 1644315209
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 9,
-     "duration_hours": 2.4666666984558105,
-     "long_term_avg_spills": 11.428571701049805,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 6,
-     "duration_hours": 1.0997600555419922,
-     "long_term_avg_spills": 11.857142448425293,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00062",
@@ -66,224 +36,26 @@
    "lat": 51.22335859765987,
    "lon": -2.312891623999638,
    "watercourse": "RIVER FROME (VIA SWS)",
-   "site_name": "FROME ADDERWELL CLOSE",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1791554280000,
-     "end": 1791555120000,
-     "rain_mm": 4.13
-    },
-    {
-     "start": 1792560840000,
-     "end": 1792561320000,
-     "rain_mm": 14.2
-    },
-    {
-     "start": 1792705680000,
-     "end": 1792708320000,
-     "rain_mm": 14.58,
-     "end_source": "history"
-    },
-    {
-     "start": 1792708560000,
-     "end": 1792709040000,
-     "rain_mm": 15.69
-    },
-    {
-     "start": 1792732440000,
-     "end": 1792732560000,
-     "rain_mm": 15.89,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792732680000,
-     "end": 1792733160000,
-     "rain_mm": 16.07
-    },
-    {
-     "start": 1792756920000,
-     "end": 1792758960000,
-     "rain_mm": 19.74
-    },
-    {
-     "start": 1792845120000,
-     "end": 1792857120000,
-     "rain_mm": 7
-    },
-    {
-     "start": 1792858320000,
-     "end": 1792879920000,
-     "rain_mm": 20.68
-    },
-    {
-     "start": 1793007360000,
-     "end": 1793007480000,
-     "rain_mm": 4.41
-    },
-    {
-     "start": 1793008920000,
-     "end": 1793013600000,
-     "rain_mm": 5.54
-    },
-    {
-     "start": 1793076720000,
-     "end": 1793079000000,
-     "rain_mm": 13.82
-    },
-    {
-     "start": 1794734880000,
-     "end": 1794741360000,
-     "rain_mm": 2.14,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794741360000,
-     "end": 1794742920000,
-     "rain_mm": 9.04
-    },
-    {
-     "start": 1794895680000,
-     "end": 1794898800000,
-     "rain_mm": 9.74
-    },
-    {
-     "start": 1794908760000,
-     "end": 1794911760000,
-     "rain_mm": 17.22
-    },
-    {
-     "start": 1794954840000,
-     "end": 1794955920000,
-     "rain_mm": 19.31
-    },
-    {
-     "start": 1795041240000,
-     "end": 1795043520000,
-     "rain_mm": 5.77
-    },
-    {
-     "start": 1795858560000,
-     "end": 1795860600000,
-     "rain_mm": 7.77
-    },
-    {
-     "start": 1795874520000,
-     "end": 1795882560000,
-     "rain_mm": 9.39
-    },
-    {
-     "start": 1795887240000,
-     "end": 1795888440000,
-     "rain_mm": 21.72
-    },
-    {
-     "start": 1796060640000,
-     "end": 1796064840000,
-     "rain_mm": 2.26
-    },
-    {
-     "start": 1796088240000,
-     "end": 1796091240000,
-     "rain_mm": 12.62
-    },
-    {
-     "start": 1796112000000,
-     "end": 1796121960000,
-     "rain_mm": 17.69,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796121960000,
-     "end": 1796134680000,
-     "rain_mm": 23.46,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796134680000,
-     "end": 1796135040000,
-     "rain_mm": 29.76
-    },
-    {
-     "start": 1796176080000,
-     "end": 1796177400000,
-     "rain_mm": 18.37
-    },
-    {
-     "start": 1796197320000,
-     "end": 1796198520000,
-     "rain_mm": 17.46
-    },
-    {
-     "start": 1796211240000,
-     "end": 1796233800000,
-     "rain_mm": 10.81,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796233800000,
-     "end": 1796239920000,
-     "rain_mm": 20.8
-    },
-    {
-     "start": 1796240160000,
-     "end": 1796240400000,
-     "rain_mm": 21.82
-    },
-    {
-     "start": 1797418680000,
-     "end": 1797421440000,
-     "rain_mm": 0.34
-    },
-    {
-     "start": 1797560400000,
-     "end": 1797561480000,
-     "rain_mm": 0.09
-    },
-    {
-     "start": 1797564000000,
-     "end": 1797568800000,
-     "rain_mm": 0.09
-    }
-   ],
-   "offline": [
-    {
-     "start": 1794834088210,
-     "end": 1794885340563
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 35,
-     "spill_ms": 148080000,
-     "offline_ms": 51252353
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 72,
-     "duration_hours": 175.60000610351562,
-     "long_term_avg_spills": 63.28571319580078,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 58,
-     "duration_hours": 106.76482391357422,
-     "long_term_avg_spills": 63,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00120",
@@ -291,74 +63,26 @@
    "lat": 51.26658909645268,
    "lon": -2.293428501270845,
    "watercourse": "RIVER FROME",
-   "site_name": "BECKINGTON STORM TANK",
-   "waterbody": "Somerset Frome conf with Mells to conf B. Avo",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1796230440000,
-     "end": 1796248980000,
-     "rain_mm": 20.64,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796248980000,
-     "end": 1796250660000,
-     "rain_mm": 21.88,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796250660000,
-     "end": 1796251260000,
-     "rain_mm": 21.88,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796251260000,
-     "end": 1796251320000,
-     "rain_mm": 21.88
-    }
-   ],
-   "offline": [
-    {
-     "start": 1791190852427,
-     "end": 1791212454224
-    },
-    {
-     "start": 1793892658818,
-     "end": 1793896265104
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 4,
-     "spill_ms": 20880000,
-     "offline_ms": 27931015
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 55,
-     "duration_hours": 853.7999877929688,
-     "long_term_avg_spills": 33,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 11,
-     "duration_hours": 131.5999755859375,
-     "long_term_avg_spills": 31.33333396911621,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00307",
@@ -366,485 +90,26 @@
    "lat": 51.23867967299156,
    "lon": -2.4429746619720656,
    "watercourse": "MELLS RIVER",
-   "site_name": "COLEFORD INLET",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at inlet of water recycling centre",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1791551640000,
-     "end": 1791553560000,
-     "rain_mm": 1.27
-    },
-    {
-     "start": 1792560720000,
-     "end": 1792566600000,
-     "rain_mm": 14.2
-    },
-    {
-     "start": 1792572120000,
-     "end": 1792572240000,
-     "rain_mm": 20.39
-    },
-    {
-     "start": 1792627080000,
-     "end": 1792627320000,
-     "rain_mm": 20.04
-    },
-    {
-     "start": 1792629960000,
-     "end": 1792630080000,
-     "rain_mm": 20.69
-    },
-    {
-     "start": 1792646400000,
-     "end": 1792647000000,
-     "rain_mm": 23.85
-    },
-    {
-     "start": 1792706280000,
-     "end": 1792708440000,
-     "rain_mm": 14.58
-    },
-    {
-     "start": 1792708560000,
-     "end": 1792708680000,
-     "rain_mm": 15.69,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792708800000,
-     "end": 1792709040000,
-     "rain_mm": 15.69,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792709280000,
-     "end": 1792710360000,
-     "rain_mm": 15.95
-    },
-    {
-     "start": 1792716720000,
-     "end": 1792716840000,
-     "rain_mm": 15.09
-    },
-    {
-     "start": 1792731120000,
-     "end": 1792731240000,
-     "rain_mm": 15.43
-    },
-    {
-     "start": 1792734000000,
-     "end": 1792734120000,
-     "rain_mm": 15.67
-    },
-    {
-     "start": 1792734360000,
-     "end": 1792739880000,
-     "rain_mm": 15.94,
-     "end_source": "history"
-    },
-    {
-     "start": 1792740000000,
-     "end": 1792740360000,
-     "rain_mm": 17.43
-    },
-    {
-     "start": 1792843920000,
-     "end": 1792844040000,
-     "rain_mm": 6.87
-    },
-    {
-     "start": 1792846080000,
-     "end": 1792885680000,
-     "rain_mm": 7.63,
-     "end_source": "history"
-    },
-    {
-     "start": 1792885800000,
-     "end": 1792886160000,
-     "rain_mm": 38.32,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792886280000,
-     "end": 1792886400000,
-     "rain_mm": 38.32
-    },
-    {
-     "start": 1792918320000,
-     "end": 1792918440000,
-     "rain_mm": 39.47
-    },
-    {
-     "start": 1792920240000,
-     "end": 1792920360000,
-     "rain_mm": 39.44
-    },
-    {
-     "start": 1792925760000,
-     "end": 1792925880000,
-     "rain_mm": 37
-    },
-    {
-     "start": 1793008920000,
-     "end": 1793009040000,
-     "rain_mm": 5.54
-    },
-    {
-     "start": 1793009160000,
-     "end": 1793014800000,
-     "rain_mm": 5.54,
-     "end_source": "history"
-    },
-    {
-     "start": 1793014920000,
-     "end": 1793015160000,
-     "rain_mm": 9.31
-    },
-    {
-     "start": 1793028600000,
-     "end": 1793028720000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793075760000,
-     "end": 1793076840000,
-     "rain_mm": 12.64
-    },
-    {
-     "start": 1793353320000,
-     "end": 1793353440000,
-     "rain_mm": 0.11
-    },
-    {
-     "start": 1793362560000,
-     "end": 1793362680000,
-     "rain_mm": 0.08
-    },
-    {
-     "start": 1793371080000,
-     "end": 1793371200000,
-     "rain_mm": 0.1
-    },
-    {
-     "start": 1793385840000,
-     "end": 1793385960000,
-     "rain_mm": 0.11
-    },
-    {
-     "start": 1794734040000,
-     "end": 1794738360000,
-     "rain_mm": 1.6,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794738360000,
-     "end": 1794738600000,
-     "rain_mm": 7.33
-    },
-    {
-     "start": 1794739200000,
-     "end": 1794739320000,
-     "rain_mm": 7.37
-    },
-    {
-     "start": 1794740160000,
-     "end": 1794742320000,
-     "rain_mm": 7.68
-    },
-    {
-     "start": 1794742680000,
-     "end": 1794743040000,
-     "rain_mm": 9.65
-    },
-    {
-     "start": 1794879840000,
-     "end": 1794881040000,
-     "rain_mm": 6.1
-    },
-    {
-     "start": 1794900000000,
-     "end": 1794900240000,
-     "rain_mm": 13.9
-    },
-    {
-     "start": 1794901320000,
-     "end": 1794903720000,
-     "rain_mm": 14,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794903720000,
-     "end": 1794903840000,
-     "rain_mm": 15.63
-    },
-    {
-     "start": 1794905160000,
-     "end": 1794905280000,
-     "rain_mm": 16.67
-    },
-    {
-     "start": 1794906360000,
-     "end": 1794906480000,
-     "rain_mm": 16.73
-    },
-    {
-     "start": 1794908520000,
-     "end": 1794908640000,
-     "rain_mm": 16.75
-    },
-    {
-     "start": 1794909120000,
-     "end": 1794909480000,
-     "rain_mm": 17.22
-    },
-    {
-     "start": 1794939120000,
-     "end": 1794939360000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1794954600000,
-     "end": 1794954720000,
-     "rain_mm": 19.31
-    },
-    {
-     "start": 1794963000000,
-     "end": 1794963120000,
-     "rain_mm": 16.7
-    },
-    {
-     "start": 1795036440000,
-     "end": 1795037280000,
-     "rain_mm": 6.46
-    },
-    {
-     "start": 1795038000000,
-     "end": 1795048800000,
-     "rain_mm": 6.68,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795048800000,
-     "end": 1795048920000,
-     "rain_mm": 7.18
-    },
-    {
-     "start": 1795077000000,
-     "end": 1795077120000,
-     "rain_mm": 5.68
-    },
-    {
-     "start": 1795856280000,
-     "end": 1795856640000,
-     "rain_mm": 7.1
-    },
-    {
-     "start": 1795856880000,
-     "end": 1795857000000,
-     "rain_mm": 7.59
-    },
-    {
-     "start": 1795858080000,
-     "end": 1795859040000,
-     "rain_mm": 8.07,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795859040000,
-     "end": 1795859520000,
-     "rain_mm": 7.77
-    },
-    {
-     "start": 1795869240000,
-     "end": 1795869360000,
-     "rain_mm": 8.33
-    },
-    {
-     "start": 1795875000000,
-     "end": 1795881600000,
-     "rain_mm": 9.39,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795881600000,
-     "end": 1795881960000,
-     "rain_mm": 20.21,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795881960000,
-     "end": 1795882920000,
-     "rain_mm": 20.21
-    },
-    {
-     "start": 1795884240000,
-     "end": 1795884360000,
-     "rain_mm": 20.47
-    },
-    {
-     "start": 1795885080000,
-     "end": 1795885200000,
-     "rain_mm": 20.62
-    },
-    {
-     "start": 1795885560000,
-     "end": 1795885680000,
-     "rain_mm": 20.64
-    },
-    {
-     "start": 1795907760000,
-     "end": 1795907880000,
-     "rain_mm": 21.67
-    },
-    {
-     "start": 1796084760000,
-     "end": 1796085480000,
-     "rain_mm": 11.19,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796085480000,
-     "end": 1796086680000,
-     "rain_mm": 11.5,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796086680000,
-     "end": 1796087520000,
-     "rain_mm": 11.74,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796087520000,
-     "end": 1796090400000,
-     "rain_mm": 11.9,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796090400000,
-     "end": 1796095440000,
-     "rain_mm": 14.12
-    },
-    {
-     "start": 1796096400000,
-     "end": 1796096520000,
-     "rain_mm": 14.61
-    },
-    {
-     "start": 1796106360000,
-     "end": 1796106480000,
-     "rain_mm": 15.38
-    },
-    {
-     "start": 1796107440000,
-     "end": 1796158560000,
-     "rain_mm": 15.56,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796158560000,
-     "end": 1796159400000,
-     "rain_mm": 22.78
-    },
-    {
-     "start": 1796160360000,
-     "end": 1796160720000,
-     "rain_mm": 22.38
-    },
-    {
-     "start": 1796194560000,
-     "end": 1796194680000,
-     "rain_mm": 17.32
-    },
-    {
-     "start": 1796196720000,
-     "end": 1796198400000,
-     "rain_mm": 17.46,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796198400000,
-     "end": 1796198520000,
-     "rain_mm": 16.95
-    },
-    {
-     "start": 1796209440000,
-     "end": 1796248680000,
-     "rain_mm": 11.6,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796248680000,
-     "end": 1796250840000,
-     "rain_mm": 21.88
-    },
-    {
-     "start": 1797418080000,
-     "end": 1797418200000,
-     "rain_mm": 0.34
-    },
-    {
-     "start": 1797563040000,
-     "end": 1797571680000,
-     "rain_mm": 0.09,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797571680000,
-     "end": 1797571920000,
-     "rain_mm": 0.11
-    },
-    {
-     "start": 1797601680000,
-     "end": 1797601800000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797603600000,
-     "end": 1797603960000,
-     "rain_mm": 0.07
-    }
-   ],
-   "offline": [
-    {
-     "start": 1797495346409,
-     "end": 1797503469130
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 83,
-     "spill_ms": 217680000,
-     "offline_ms": 8122721
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 59,
-     "duration_hours": 242.03334045410156,
-     "long_term_avg_spills": 33.875,
-     "data_start_year": 2017
-    },
-    {
-     "year": 2025,
-     "spill_count": 42,
-     "duration_hours": 162.23277282714844,
-     "long_term_avg_spills": 39.125,
-     "data_start_year": 2018
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00308",
@@ -852,292 +117,32 @@
    "lat": 51.23867967299156,
    "lon": -2.4429746619720656,
    "watercourse": "MELLS RIVER",
-   "site_name": "COLEFORD STORM TANK",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 1,
    "events": [
-    {
-     "start": 1791555300000,
-     "end": 1791557700000,
-     "rain_mm": 4.52
-    },
-    {
-     "start": 1792497780000,
-     "end": 1792498560000,
-     "rain_mm": 11.15
-    },
-    {
-     "start": 1792563120000,
-     "end": 1792576080000,
-     "rain_mm": 18.8
-    },
-    {
-     "start": 1792626060000,
-     "end": 1792635600000,
-     "rain_mm": 19.57,
-     "end_source": "history"
-    },
-    {
-     "start": 1792635660000,
-     "end": 1792638960000,
-     "rain_mm": 21.44
-    },
-    {
-     "start": 1792642080000,
-     "end": 1792659360000,
-     "rain_mm": 21.74,
-     "end_source": "history"
-    },
-    {
-     "start": 1792659720000,
-     "end": 1792660380000,
-     "rain_mm": 11.25
-    },
-    {
-     "start": 1792706280000,
-     "end": 1792772580000,
-     "rain_mm": 14.58
-    },
-    {
-     "start": 1792773840000,
-     "end": 1792774500000,
-     "rain_mm": 21.94
-    },
-    {
-     "start": 1792845660000,
-     "end": 1792934760000,
-     "rain_mm": 7,
-     "end_source": "history"
-    },
-    {
-     "start": 1792935000000,
-     "end": 1792935060000,
-     "rain_mm": 29.17
-    },
-    {
-     "start": 1792937820000,
-     "end": 1792937880000,
-     "rain_mm": 24.24
-    },
-    {
-     "start": 1793008620000,
-     "end": 1793049420000,
-     "rain_mm": 4.81,
-     "end_source": "history"
-    },
-    {
-     "start": 1793049600000,
-     "end": 1793051460000,
-     "rain_mm": 9.52,
-     "end_source": "history"
-    },
-    {
-     "start": 1793051520000,
-     "end": 1793057880000,
-     "rain_mm": 9.58,
-     "end_source": "history"
-    },
-    {
-     "start": 1793058060000,
-     "end": 1793058120000,
-     "rain_mm": 9.8
-    },
-    {
-     "start": 1793068500000,
-     "end": 1793090700000,
-     "rain_mm": 10.28
-    },
-    {
-     "start": 1793091300000,
-     "end": 1793111160000,
-     "rain_mm": 13.23,
-     "end_source": "history"
-    },
-    {
-     "start": 1793111220000,
-     "end": 1793111280000,
-     "rain_mm": 8.35
-    },
-    {
-     "start": 1793113260000,
-     "end": 1793113980000,
-     "rain_mm": 8.35,
-     "end_source": "history"
-    },
-    {
-     "start": 1793114040000,
-     "end": 1793114100000,
-     "rain_mm": 8.35,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793114160000,
-     "end": 1793114220000,
-     "rain_mm": 8.35
-    },
-    {
-     "start": 1793119020000,
-     "end": 1793119080000,
-     "rain_mm": 8.35
-    },
-    {
-     "start": 1793138880000,
-     "end": 1793138940000,
-     "rain_mm": 8.12
-    },
-    {
-     "start": 1794736080000,
-     "end": 1794763320000,
-     "rain_mm": 6.56
-    },
-    {
-     "start": 1794764280000,
-     "end": 1794764820000,
-     "rain_mm": 9.82
-    },
-    {
-     "start": 1794771960000,
-     "end": 1794772020000,
-     "rain_mm": 9.98
-    },
-    {
-     "start": 1794880560000,
-     "end": 1795006500000,
-     "rain_mm": 7.31
-    },
-    {
-     "start": 1795006920000,
-     "end": 1795007580000,
-     "rain_mm": 4.99,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795007580000,
-     "end": 1795008060000,
-     "rain_mm": 4.99
-    },
-    {
-     "start": 1795008600000,
-     "end": 1795009440000,
-     "rain_mm": 5
-    },
-    {
-     "start": 1795013220000,
-     "end": 1795132920000,
-     "rain_mm": 4.6,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795132920000,
-     "end": 1795132980000,
-     "rain_mm": 3.32
-    },
-    {
-     "start": 1795134780000,
-     "end": 1795135200000,
-     "rain_mm": 3.31
-    },
-    {
-     "start": 1795175340000,
-     "end": 1795175400000,
-     "rain_mm": 3.19
-    },
-    {
-     "start": 1795859340000,
-     "end": 1795915440000,
-     "rain_mm": 8.14
-    },
-    {
-     "start": 1795921320000,
-     "end": 1795921380000,
-     "rain_mm": 21.29
-    },
-    {
-     "start": 1795927740000,
-     "end": 1795927800000,
-     "rain_mm": 21.3
-    },
-    {
-     "start": 1796066100000,
-     "end": 1796300640000,
-     "rain_mm": 6.26,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796300640000,
-     "end": 1796335260000,
-     "rain_mm": 11.3,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796335260000,
-     "end": 1796335560000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796335980000,
-     "end": 1796337720000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796338560000,
-     "end": 1796338620000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1797423300000,
-     "end": 1797455760000,
-     "rain_mm": 0.16,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797455760000,
-     "end": 1797456600000,
-     "rain_mm": 0.22
-    },
     {
      "start": 1797564180000,
      "end": null,
      "rain_mm": 0.09
     }
    ],
-   "offline": [
-    {
-     "start": 1797495346409,
-     "end": 1797503469130
-    }
-   ],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 46,
-     "spill_ms": 996410565,
-     "offline_ms": 8122721
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 98,
-     "duration_hours": 1441.5,
-     "long_term_avg_spills": 86.125,
-     "data_start_year": 2017
-    },
-    {
-     "year": 2025,
-     "spill_count": 73,
-     "duration_hours": 779.5479736328125,
-     "long_term_avg_spills": 95.25,
-     "data_start_year": 2018
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00333",
@@ -1145,92 +150,26 @@
    "lat": 51.23151658696091,
    "lon": -2.318690206828017,
    "watercourse": "RIVER FROME",
-   "site_name": "FROME COURT HOUSE KING STREET",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792561800000,
-     "end": 1792562160000,
-     "rain_mm": 18.14
-    },
-    {
-     "start": 1792851000000,
-     "end": 1792853880000,
-     "rain_mm": 13.78
-    },
-    {
-     "start": 1792870200000,
-     "end": 1792871040000,
-     "rain_mm": 34.51
-    },
-    {
-     "start": 1794735360000,
-     "end": 1794735840000,
-     "rain_mm": 4.3
-    },
-    {
-     "start": 1794895680000,
-     "end": 1794896160000,
-     "rain_mm": 9.74
-    },
-    {
-     "start": 1795875480000,
-     "end": 1795876320000,
-     "rain_mm": 11.09
-    },
-    {
-     "start": 1796212320000,
-     "end": 1796213280000,
-     "rain_mm": 11.11
-    },
-    {
-     "start": 1796214480000,
-     "end": 1796217240000,
-     "rain_mm": 12.12
-    },
-    {
-     "start": 1797564480000,
-     "end": 1797564720000,
-     "rain_mm": 0.09
-    },
-    {
-     "start": 1797565080000,
-     "end": 1797565680000,
-     "rain_mm": 0.09
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 10,
-     "spill_ms": 10440000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 35,
-     "duration_hours": 13.366666793823242,
-     "long_term_avg_spills": 28.714284896850586,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 19,
-     "duration_hours": 5.566080093383789,
-     "long_term_avg_spills": 28.14285659790039,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00340",
@@ -1238,654 +177,26 @@
    "lat": 51.190198721655605,
    "lon": -2.440520228958095,
    "watercourse": "WHATLEY BROOK",
-   "site_name": "CRANMORE INLET",
-   "waterbody": "Whatley Bk - source to conf Mells R",
-   "overflow_type": "Storm overflow at inlet of water recycling centre",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792852560000,
-     "end": 1792853880000,
-     "rain_mm": 17.36,
-     "end_source": "history"
-    },
-    {
-     "start": 1792854000000,
-     "end": 1792857240000,
-     "rain_mm": 20.17
-    },
-    {
-     "start": 1792857840000,
-     "end": 1792858980000,
-     "rain_mm": 20.68
-    },
-    {
-     "start": 1792860480000,
-     "end": 1792861620000,
-     "rain_mm": 23.3,
-     "end_source": "history"
-    },
-    {
-     "start": 1792862100000,
-     "end": 1792863480000,
-     "rain_mm": 25.4,
-     "end_source": "history"
-    },
-    {
-     "start": 1792863540000,
-     "end": 1792868880000,
-     "rain_mm": 26.57,
-     "end_source": "history"
-    },
-    {
-     "start": 1792869000000,
-     "end": 1792870440000,
-     "rain_mm": 31.41,
-     "end_source": "history"
-    },
-    {
-     "start": 1792870800000,
-     "end": 1792872180000,
-     "rain_mm": 34.51,
-     "end_source": "history"
-    },
-    {
-     "start": 1792872300000,
-     "end": 1792875840000,
-     "rain_mm": 35.29,
-     "end_source": "history"
-    },
-    {
-     "start": 1792876080000,
-     "end": 1792879080000,
-     "rain_mm": 37.35,
-     "end_source": "history"
-    },
-    {
-     "start": 1792879200000,
-     "end": 1792880700000,
-     "rain_mm": 38.24,
-     "end_source": "history"
-    },
-    {
-     "start": 1792881000000,
-     "end": 1792882320000,
-     "rain_mm": 38.3
-    },
-    {
-     "start": 1792882980000,
-     "end": 1792884240000,
-     "rain_mm": 38.31
-    },
-    {
-     "start": 1792885320000,
-     "end": 1792886520000,
-     "rain_mm": 38.32
-    },
-    {
-     "start": 1792888080000,
-     "end": 1792891740000,
-     "rain_mm": 38.32,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1792891740000,
-     "end": 1792892820000,
-     "rain_mm": 38.67
-    },
-    {
-     "start": 1792895760000,
-     "end": 1792896780000,
-     "rain_mm": 38.79
-    },
-    {
-     "start": 1793012520000,
-     "end": 1793013900000,
-     "rain_mm": 8.79,
-     "end_source": "history"
-    },
-    {
-     "start": 1793014320000,
-     "end": 1793015700000,
-     "rain_mm": 9.31
-    },
-    {
-     "start": 1795884120000,
-     "end": 1795884660000,
-     "rain_mm": 20.47
-    },
-    {
-     "start": 1796081280000,
-     "end": 1796081940000,
-     "rain_mm": 9.6
-    },
-    {
-     "start": 1796083140000,
-     "end": 1796084040000,
-     "rain_mm": 10.4
-    },
-    {
-     "start": 1796084820000,
-     "end": 1796086380000,
-     "rain_mm": 11.19,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796086380000,
-     "end": 1796087520000,
-     "rain_mm": 11.74
-    },
-    {
-     "start": 1796087940000,
-     "end": 1796089500000,
-     "rain_mm": 12.62,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796089500000,
-     "end": 1796091060000,
-     "rain_mm": 13.71,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796091060000,
-     "end": 1796092620000,
-     "rain_mm": 14.12,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796092620000,
-     "end": 1796094240000,
-     "rain_mm": 14.55,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796094240000,
-     "end": 1796095500000,
-     "rain_mm": 14.58
-    },
-    {
-     "start": 1796095920000,
-     "end": 1796097060000,
-     "rain_mm": 14.61
-    },
-    {
-     "start": 1796097600000,
-     "end": 1796098740000,
-     "rain_mm": 14.78
-    },
-    {
-     "start": 1796099280000,
-     "end": 1796100420000,
-     "rain_mm": 14.81
-    },
-    {
-     "start": 1796101020000,
-     "end": 1796102100000,
-     "rain_mm": 14.89
-    },
-    {
-     "start": 1796104560000,
-     "end": 1796105640000,
-     "rain_mm": 15.08
-    },
-    {
-     "start": 1796106300000,
-     "end": 1796107920000,
-     "rain_mm": 15.38,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796107920000,
-     "end": 1796109180000,
-     "rain_mm": 15.74
-    },
-    {
-     "start": 1796109480000,
-     "end": 1796110860000,
-     "rain_mm": 16.33
-    },
-    {
-     "start": 1796112600000,
-     "end": 1796168280000,
-     "rain_mm": 17.69,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796168280000,
-     "end": 1796169840000,
-     "rain_mm": 20.26,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796169840000,
-     "end": 1796171460000,
-     "rain_mm": 19.49,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796171460000,
-     "end": 1796173140000,
-     "rain_mm": 18.81,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796173140000,
-     "end": 1796174520000,
-     "rain_mm": 18.94
-    },
-    {
-     "start": 1796174760000,
-     "end": 1796176140000,
-     "rain_mm": 18.42
-    },
-    {
-     "start": 1796176380000,
-     "end": 1796178000000,
-     "rain_mm": 18.37,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796178000000,
-     "end": 1796179680000,
-     "rain_mm": 17.82,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796179680000,
-     "end": 1796181300000,
-     "rain_mm": 17.6,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796181300000,
-     "end": 1796182680000,
-     "rain_mm": 17.6
-    },
-    {
-     "start": 1796182980000,
-     "end": 1796184660000,
-     "rain_mm": 17.56,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796184660000,
-     "end": 1796186340000,
-     "rain_mm": 17.37,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796186340000,
-     "end": 1796188020000,
-     "rain_mm": 17.28,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796188020000,
-     "end": 1796191440000,
-     "rain_mm": 17.16,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796191440000,
-     "end": 1796193060000,
-     "rain_mm": 16.88,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796193060000,
-     "end": 1796194740000,
-     "rain_mm": 17.19,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796194740000,
-     "end": 1796430480000,
-     "rain_mm": 17.32,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796430480000,
-     "end": 1796436720000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796436720000,
-     "end": 1796439660000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796439900000,
-     "end": 1796441520000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796441520000,
-     "end": 1796443140000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796443140000,
-     "end": 1796444520000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796444700000,
-     "end": 1796446380000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796446380000,
-     "end": 1796448000000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796448000000,
-     "end": 1796449680000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796449680000,
-     "end": 1796452980000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796452980000,
-     "end": 1796454660000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796454660000,
-     "end": 1796456280000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796456280000,
-     "end": 1796457900000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796457900000,
-     "end": 1796459520000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796459520000,
-     "end": 1796471160000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796471160000,
-     "end": 1796472900000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796472900000,
-     "end": 1796474580000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796474580000,
-     "end": 1796476320000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796476320000,
-     "end": 1796479860000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796479860000,
-     "end": 1796481660000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796481660000,
-     "end": 1796483220000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796483460000,
-     "end": 1796485260000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796485260000,
-     "end": 1796487120000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796487120000,
-     "end": 1796488620000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796489040000,
-     "end": 1796490480000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796491020000,
-     "end": 1796492400000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796492880000,
-     "end": 1796494320000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796494860000,
-     "end": 1796496240000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796496840000,
-     "end": 1796498160000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796498820000,
-     "end": 1796500140000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796500920000,
-     "end": 1796503020000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796503020000,
-     "end": 1796505120000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796505120000,
-     "end": 1796506440000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796507280000,
-     "end": 1796508660000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796509380000,
-     "end": 1796511000000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796511600000,
-     "end": 1796513040000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796513940000,
-     "end": 1796515320000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796516340000,
-     "end": 1796517540000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796518980000,
-     "end": 1796520180000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796521680000,
-     "end": 1796522880000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796524560000,
-     "end": 1796525760000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796527560000,
-     "end": 1796528700000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796530740000,
-     "end": 1796531940000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796534160000,
-     "end": 1796535300000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796537760000,
-     "end": 1796538900000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796541540000,
-     "end": 1796542740000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796545140000,
-     "end": 1796546400000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796548740000,
-     "end": 1796550060000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796552100000,
-     "end": 1796553420000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796555640000,
-     "end": 1796557140000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796559300000,
-     "end": 1796560860000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796563020000,
-     "end": 1796564580000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796567820000,
-     "end": 1796569140000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796572320000,
-     "end": 1796573640000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796577000000,
-     "end": 1796578380000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796581980000,
-     "end": 1796583360000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796586780000,
-     "end": 1796588280000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796592660000,
-     "end": 1796593920000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1797568020000,
-     "end": 1797569220000,
-     "rain_mm": 0.11
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 112,
-     "spill_ms": 481620000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 60,
-     "duration_hours": 539.2279663085938,
-     "long_term_avg_spills": 38.14285659790039,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 37,
-     "duration_hours": 422.3724060058594,
-     "long_term_avg_spills": 50.66666793823242,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00369",
@@ -1893,46 +204,26 @@
    "lat": 51.2218504095369,
    "lon": -2.249228312569296,
    "watercourse": "RODDEN BROOK",
-   "site_name": "CHAPMANSLADE DIVERS BRIDGE",
-   "waterbody": "Rodden Bk - source to conf R Frome",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
    "events": [],
-   "offline": [
-    {
-     "start": 1790071253197,
-     "end": 1790090134654
-    }
-   ],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
+     "from": 1797629753538,
+     "to": 1797629753538,
      "spills": 0,
      "spill_ms": 0,
-     "offline_ms": 18881457
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 16,
-     "duration_hours": 151.4647216796875,
-     "long_term_avg_spills": 8.5,
-     "data_start_year": 2023
-    },
-    {
-     "year": 2025,
-     "spill_count": 2,
-     "duration_hours": 14.740833282470703,
-     "long_term_avg_spills": 9,
-     "data_start_year": 2024
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00401",
@@ -1940,851 +231,26 @@
    "lat": 51.23705600445347,
    "lon": -2.470780494255622,
    "watercourse": "MELLS RIVER (S)",
-   "site_name": "EDFORD INLET",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at inlet of water recycling centre",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1790794260000,
-     "end": 1790794500000,
-     "rain_mm": 2.69
-    },
-    {
-     "start": 1791551040000,
-     "end": 1791553140000,
-     "rain_mm": 1.27,
-     "end_source": "history"
-    },
-    {
-     "start": 1791553260000,
-     "end": 1791553320000,
-     "rain_mm": 3.23
-    },
-    {
-     "start": 1792560600000,
-     "end": 1792567200000,
-     "rain_mm": 14.2,
-     "end_source": "history"
-    },
-    {
-     "start": 1792567440000,
-     "end": 1792567500000,
-     "rain_mm": 20.21
-    },
-    {
-     "start": 1792642200000,
-     "end": 1792642380000,
-     "rain_mm": 21.74,
-     "end_source": "history"
-    },
-    {
-     "start": 1792642980000,
-     "end": 1792643220000,
-     "rain_mm": 22.83
-    },
-    {
-     "start": 1792646040000,
-     "end": 1792647000000,
-     "rain_mm": 23.12
-    },
-    {
-     "start": 1792706100000,
-     "end": 1792712460000,
-     "rain_mm": 14.58
-    },
-    {
-     "start": 1792717680000,
-     "end": 1792718580000,
-     "rain_mm": 14.6,
-     "end_source": "history"
-    },
-    {
-     "start": 1792718640000,
-     "end": 1792718700000,
-     "rain_mm": 14.55
-    },
-    {
-     "start": 1792719300000,
-     "end": 1792719540000,
-     "rain_mm": 15.2,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792719600000,
-     "end": 1792719720000,
-     "rain_mm": 15.2
-    },
-    {
-     "start": 1792719780000,
-     "end": 1792719840000,
-     "rain_mm": 15.2,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792719900000,
-     "end": 1792719960000,
-     "rain_mm": 15.18
-    },
-    {
-     "start": 1792723800000,
-     "end": 1792723860000,
-     "rain_mm": 15.21,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792723920000,
-     "end": 1792727100000,
-     "rain_mm": 15.21,
-     "end_source": "history"
-    },
-    {
-     "start": 1792728000000,
-     "end": 1792728240000,
-     "rain_mm": 15.11
-    },
-    {
-     "start": 1792729020000,
-     "end": 1792738620000,
-     "rain_mm": 14.42,
-     "end_source": "history"
-    },
-    {
-     "start": 1792742520000,
-     "end": 1792743180000,
-     "rain_mm": 17.46,
-     "end_source": "history"
-    },
-    {
-     "start": 1792743720000,
-     "end": 1792744200000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792744260000,
-     "end": 1792744320000,
-     "rain_mm": 17.46
-    },
-    {
-     "start": 1792744980000,
-     "end": 1792745340000,
-     "rain_mm": 17.46
-    },
-    {
-     "start": 1792746360000,
-     "end": 1792746420000,
-     "rain_mm": 17.46
-    },
-    {
-     "start": 1792841220000,
-     "end": 1792841460000,
-     "rain_mm": 7.89
-    },
-    {
-     "start": 1792845480000,
-     "end": 1792897380000,
-     "rain_mm": 7,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1792897380000,
-     "end": 1792898160000,
-     "rain_mm": 38.79,
-     "end_source": "history"
-    },
-    {
-     "start": 1792898520000,
-     "end": 1792899240000,
-     "rain_mm": 38.79,
-     "end_source": "history"
-    },
-    {
-     "start": 1792899600000,
-     "end": 1792900260000,
-     "rain_mm": 38.79
-    },
-    {
-     "start": 1792900620000,
-     "end": 1792901280000,
-     "rain_mm": 38.79,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792901700000,
-     "end": 1792902360000,
-     "rain_mm": 38.93,
-     "end_source": "history"
-    },
-    {
-     "start": 1792902420000,
-     "end": 1792902480000,
-     "rain_mm": 38.93,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792902720000,
-     "end": 1792903440000,
-     "rain_mm": 39.08
-    },
-    {
-     "start": 1792903920000,
-     "end": 1792904520000,
-     "rain_mm": 39.18,
-     "end_source": "history"
-    },
-    {
-     "start": 1792905060000,
-     "end": 1792905720000,
-     "rain_mm": 39.11
-    },
-    {
-     "start": 1792906140000,
-     "end": 1792906680000,
-     "rain_mm": 39.13
-    },
-    {
-     "start": 1792907220000,
-     "end": 1792907820000,
-     "rain_mm": 39.49,
-     "end_source": "history"
-    },
-    {
-     "start": 1792908300000,
-     "end": 1792908600000,
-     "rain_mm": 39.49,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792908660000,
-     "end": 1792908780000,
-     "rain_mm": 39.49
-    },
-    {
-     "start": 1792909380000,
-     "end": 1792909440000,
-     "rain_mm": 39.49,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792909500000,
-     "end": 1792909740000,
-     "rain_mm": 39.49,
-     "end_source": "history"
-    },
-    {
-     "start": 1792910640000,
-     "end": 1792910700000,
-     "rain_mm": 39.49,
-     "end_source": "history"
-    },
-    {
-     "start": 1792910760000,
-     "end": 1792910820000,
-     "rain_mm": 39.48
-    },
-    {
-     "start": 1793005260000,
-     "end": 1793005320000,
-     "rain_mm": 3.42
-    },
-    {
-     "start": 1793005440000,
-     "end": 1793005980000,
-     "rain_mm": 3.42,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793006040000,
-     "end": 1793006160000,
-     "rain_mm": 3.42,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793006280000,
-     "end": 1793006340000,
-     "rain_mm": 3.93,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793006400000,
-     "end": 1793007240000,
-     "rain_mm": 3.93
-    },
-    {
-     "start": 1793007420000,
-     "end": 1793017320000,
-     "rain_mm": 4.41,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793017500000,
-     "end": 1793018280000,
-     "rain_mm": 9.39,
-     "end_source": "history"
-    },
-    {
-     "start": 1793018520000,
-     "end": 1793019240000,
-     "rain_mm": 9.4,
-     "end_source": "history"
-    },
-    {
-     "start": 1793019660000,
-     "end": 1793020260000,
-     "rain_mm": 9.41
-    },
-    {
-     "start": 1793020800000,
-     "end": 1793021340000,
-     "rain_mm": 9.41
-    },
-    {
-     "start": 1793022060000,
-     "end": 1793022420000,
-     "rain_mm": 9.41,
-     "end_source": "history"
-    },
-    {
-     "start": 1793023200000,
-     "end": 1793023380000,
-     "rain_mm": 9.39
-    },
-    {
-     "start": 1793075340000,
-     "end": 1793080980000,
-     "rain_mm": 12.28,
-     "end_source": "history"
-    },
-    {
-     "start": 1793081040000,
-     "end": 1793081880000,
-     "rain_mm": 15.92,
-     "end_source": "history"
-    },
-    {
-     "start": 1793082180000,
-     "end": 1793082840000,
-     "rain_mm": 15.87,
-     "end_source": "history"
-    },
-    {
-     "start": 1793083380000,
-     "end": 1793083920000,
-     "rain_mm": 15.76
-    },
-    {
-     "start": 1793084460000,
-     "end": 1793084940000,
-     "rain_mm": 15.39
-    },
-    {
-     "start": 1793085600000,
-     "end": 1793086080000,
-     "rain_mm": 15.14,
-     "end_source": "history"
-    },
-    {
-     "start": 1793086740000,
-     "end": 1793087040000,
-     "rain_mm": 14.91
-    },
-    {
-     "start": 1793087760000,
-     "end": 1793088180000,
-     "rain_mm": 14.74,
-     "end_source": "history"
-    },
-    {
-     "start": 1793088840000,
-     "end": 1793089200000,
-     "rain_mm": 14.53
-    },
-    {
-     "start": 1793089860000,
-     "end": 1793089920000,
-     "rain_mm": 13.83,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793089980000,
-     "end": 1793090220000,
-     "rain_mm": 13.83,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793090280000,
-     "end": 1793090340000,
-     "rain_mm": 13.83
-    },
-    {
-     "start": 1794733740000,
-     "end": 1794740520000,
-     "rain_mm": 1.6,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794740520000,
-     "end": 1794740580000,
-     "rain_mm": 8.23
-    },
-    {
-     "start": 1794741420000,
-     "end": 1794742320000,
-     "rain_mm": 9.04
-    },
-    {
-     "start": 1794879600000,
-     "end": 1794882840000,
-     "rain_mm": 6.1
-    },
-    {
-     "start": 1794895440000,
-     "end": 1794906720000,
-     "rain_mm": 9.74,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794906720000,
-     "end": 1794907560000,
-     "rain_mm": 16.73
-    },
-    {
-     "start": 1794908040000,
-     "end": 1794909360000,
-     "rain_mm": 16.75,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794909360000,
-     "end": 1794910500000,
-     "rain_mm": 17.22,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794910500000,
-     "end": 1794911220000,
-     "rain_mm": 17.3
-    },
-    {
-     "start": 1794911760000,
-     "end": 1794913080000,
-     "rain_mm": 17.3,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794913080000,
-     "end": 1794913500000,
-     "rain_mm": 17.3
-    },
-    {
-     "start": 1794953760000,
-     "end": 1794954420000,
-     "rain_mm": 18.12
-    },
-    {
-     "start": 1794954840000,
-     "end": 1794956460000,
-     "rain_mm": 19.31,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794956460000,
-     "end": 1794956520000,
-     "rain_mm": 19.51
-    },
-    {
-     "start": 1794956640000,
-     "end": 1794956700000,
-     "rain_mm": 19.51
-    },
-    {
-     "start": 1795013160000,
-     "end": 1795013580000,
-     "rain_mm": 4.6
-    },
-    {
-     "start": 1795031940000,
-     "end": 1795035000000,
-     "rain_mm": 4.8,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795035000000,
-     "end": 1795051980000,
-     "rain_mm": 6.46,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795051980000,
-     "end": 1795053120000,
-     "rain_mm": 6.93,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795053120000,
-     "end": 1795054200000,
-     "rain_mm": 6.79,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795054200000,
-     "end": 1795054800000,
-     "rain_mm": 6.76
-    },
-    {
-     "start": 1795055580000,
-     "end": 1795056240000,
-     "rain_mm": 6.75
-    },
-    {
-     "start": 1795057080000,
-     "end": 1795058280000,
-     "rain_mm": 6.75,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795058280000,
-     "end": 1795059480000,
-     "rain_mm": 6.75,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795059480000,
-     "end": 1795060680000,
-     "rain_mm": 6.62,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795060680000,
-     "end": 1795060860000,
-     "rain_mm": 6.56
-    },
-    {
-     "start": 1795107360000,
-     "end": 1795107420000,
-     "rain_mm": 6.83
-    },
-    {
-     "start": 1795116840000,
-     "end": 1795116960000,
-     "rain_mm": 8.05
-    },
-    {
-     "start": 1795856100000,
-     "end": 1795856820000,
-     "rain_mm": 7.1,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795856820000,
-     "end": 1795861140000,
-     "rain_mm": 7.59
-    },
-    {
-     "start": 1795875180000,
-     "end": 1795883460000,
-     "rain_mm": 9.39
-    },
-    {
-     "start": 1795884480000,
-     "end": 1795884540000,
-     "rain_mm": 20.62
-    },
-    {
-     "start": 1795885080000,
-     "end": 1795886400000,
-     "rain_mm": 20.62,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795886400000,
-     "end": 1795886880000,
-     "rain_mm": 21.3
-    },
-    {
-     "start": 1795887720000,
-     "end": 1795888140000,
-     "rain_mm": 21.72
-    },
-    {
-     "start": 1795889100000,
-     "end": 1795889220000,
-     "rain_mm": 21.73
-    },
-    {
-     "start": 1795890540000,
-     "end": 1795890600000,
-     "rain_mm": 21.73
-    },
-    {
-     "start": 1795891800000,
-     "end": 1795891920000,
-     "rain_mm": 21.74
-    },
-    {
-     "start": 1796061240000,
-     "end": 1796061780000,
-     "rain_mm": 3.42
-    },
-    {
-     "start": 1796062800000,
-     "end": 1796062920000,
-     "rain_mm": 4.69
-    },
-    {
-     "start": 1796064120000,
-     "end": 1796064180000,
-     "rain_mm": 5.18
-    },
-    {
-     "start": 1796072880000,
-     "end": 1796073000000,
-     "rain_mm": 7.77
-    },
-    {
-     "start": 1796075220000,
-     "end": 1796075280000,
-     "rain_mm": 8.23
-    },
-    {
-     "start": 1796076120000,
-     "end": 1796076480000,
-     "rain_mm": 8.41
-    },
-    {
-     "start": 1796077200000,
-     "end": 1796078340000,
-     "rain_mm": 8.58,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796078340000,
-     "end": 1796079420000,
-     "rain_mm": 8.78,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796079420000,
-     "end": 1796080320000,
-     "rain_mm": 8.99
-    },
-    {
-     "start": 1796080440000,
-     "end": 1796081460000,
-     "rain_mm": 9.28
-    },
-    {
-     "start": 1796081520000,
-     "end": 1796292600000,
-     "rain_mm": 10.03,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796292600000,
-     "end": 1796294580000,
-     "rain_mm": 17,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796294580000,
-     "end": 1796294700000,
-     "rain_mm": 16.51,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796294700000,
-     "end": 1796296140000,
-     "rain_mm": 16.35,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796296140000,
-     "end": 1796296260000,
-     "rain_mm": 16.12
-    },
-    {
-     "start": 1796296620000,
-     "end": 1796298060000,
-     "rain_mm": 15.84,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796298060000,
-     "end": 1796298480000,
-     "rain_mm": 15.17
-    },
-    {
-     "start": 1796299320000,
-     "end": 1796299860000,
-     "rain_mm": 12.45
-    },
-    {
-     "start": 1796301240000,
-     "end": 1796301300000,
-     "rain_mm": 9.1
-    },
-    {
-     "start": 1796302980000,
-     "end": 1796303040000,
-     "rain_mm": 5.3
-    },
-    {
-     "start": 1797417240000,
-     "end": 1797418440000,
-     "rain_mm": 0.34,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797418440000,
-     "end": 1797421260000,
-     "rain_mm": 0.34
-    },
-    {
-     "start": 1797562260000,
-     "end": 1797577080000,
-     "rain_mm": 0.09,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797577080000,
-     "end": 1797577920000,
-     "rain_mm": 0.11
-    },
-    {
-     "start": 1797578820000,
-     "end": 1797578880000,
-     "rain_mm": 0.11
-    },
-    {
-     "start": 1797579300000,
-     "end": 1797580380000,
-     "rain_mm": 0.11,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797580380000,
-     "end": 1797581520000,
-     "rain_mm": 0.11,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797581520000,
-     "end": 1797582720000,
-     "rain_mm": 0.1,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797582720000,
-     "end": 1797583260000,
-     "rain_mm": 0.1
-    },
-    {
-     "start": 1797583800000,
-     "end": 1797584340000,
-     "rain_mm": 0.08
-    },
-    {
-     "start": 1797584940000,
-     "end": 1797586020000,
-     "rain_mm": 0.08,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797586020000,
-     "end": 1797586500000,
-     "rain_mm": 0.08
-    },
-    {
-     "start": 1797587580000,
-     "end": 1797587640000,
-     "rain_mm": 0.08
-    },
-    {
-     "start": 1797588420000,
-     "end": 1797588660000,
-     "rain_mm": 0.08
-    },
-    {
-     "start": 1797589680000,
-     "end": 1797589740000,
-     "rain_mm": 0.08
-    },
-    {
-     "start": 1797626340000,
-     "end": 1797626520000,
-     "rain_mm": 0.06
-    }
-   ],
-   "offline": [
-    {
-     "start": 1793780138664,
-     "end": 1793821540815
-    },
-    {
-     "start": 1793872871631,
-     "end": 1793876461623
-    },
-    {
-     "start": 1794584740475,
-     "end": 1794585658810
-    },
-    {
-     "start": 1796199340600,
-     "end": 1796267748108
-    },
-    {
-     "start": 1796370360078,
-     "end": 1796414476800
-    },
-    {
-     "start": 1796653870217,
-     "end": 1796672023963
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 141,
-     "spill_ms": 440580000,
-     "offline_ms": 176588454
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 68,
-     "duration_hours": 385.2207336425781,
-     "long_term_avg_spills": 58,
-     "data_start_year": 2022
-    },
-    {
-     "year": 2025,
-     "spill_count": 46,
-     "duration_hours": 218.6750030517578,
-     "long_term_avg_spills": 63.66666793823242,
-     "data_start_year": 2023
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00402",
@@ -2792,1603 +258,32 @@
    "lat": 51.23703856809265,
    "lon": -2.4703705472258575,
    "watercourse": "MELLS RIVER (S)",
-   "site_name": "EDFORD STORM TANK",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 1,
    "events": [
-    {
-     "start": 1792565640000,
-     "end": 1792568400000,
-     "rain_mm": 19.83,
-     "end_source": "history"
-    },
-    {
-     "start": 1792568520000,
-     "end": 1792568760000,
-     "rain_mm": 20.35,
-     "end_source": "history"
-    },
-    {
-     "start": 1792568820000,
-     "end": 1792568880000,
-     "rain_mm": 20.72,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792569000000,
-     "end": 1792569600000,
-     "rain_mm": 20.72
-    },
-    {
-     "start": 1792570080000,
-     "end": 1792570260000,
-     "rain_mm": 20.65,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792570320000,
-     "end": 1792570500000,
-     "rain_mm": 20.65,
-     "end_source": "history"
-    },
-    {
-     "start": 1792570560000,
-     "end": 1792570620000,
-     "rain_mm": 20.54
-    },
-    {
-     "start": 1792626660000,
-     "end": 1792627020000,
-     "rain_mm": 20.04
-    },
-    {
-     "start": 1792631100000,
-     "end": 1792631220000,
-     "rain_mm": 21.26,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792631280000,
-     "end": 1792631340000,
-     "rain_mm": 21.26,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792631460000,
-     "end": 1792631520000,
-     "rain_mm": 21.26
-    },
-    {
-     "start": 1792642560000,
-     "end": 1792644000000,
-     "rain_mm": 22.83
-    },
-    {
-     "start": 1792644420000,
-     "end": 1792644660000,
-     "rain_mm": 23.07,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792644720000,
-     "end": 1792644840000,
-     "rain_mm": 23.07,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792644900000,
-     "end": 1792645140000,
-     "rain_mm": 23.07,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792645200000,
-     "end": 1792645440000,
-     "rain_mm": 23.12
-    },
-    {
-     "start": 1792646220000,
-     "end": 1792647780000,
-     "rain_mm": 23.85,
-     "end_source": "history"
-    },
-    {
-     "start": 1792647840000,
-     "end": 1792647960000,
-     "rain_mm": 23.31,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792648020000,
-     "end": 1792648800000,
-     "rain_mm": 19.01,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792648860000,
-     "end": 1792648920000,
-     "rain_mm": 17.86
-    },
-    {
-     "start": 1792648980000,
-     "end": 1792649040000,
-     "rain_mm": 17.86
-    },
-    {
-     "start": 1792650120000,
-     "end": 1792650420000,
-     "rain_mm": 17.02
-    },
-    {
-     "start": 1792651980000,
-     "end": 1792652040000,
-     "rain_mm": 15.09
-    },
-    {
-     "start": 1792706100000,
-     "end": 1792712760000,
-     "rain_mm": 14.58,
-     "end_source": "history"
-    },
-    {
-     "start": 1792712940000,
-     "end": 1792713120000,
-     "rain_mm": 14.26,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792713180000,
-     "end": 1792714200000,
-     "rain_mm": 14.26,
-     "end_source": "history"
-    },
-    {
-     "start": 1792714260000,
-     "end": 1792714380000,
-     "rain_mm": 14.23,
-     "end_source": "history"
-    },
-    {
-     "start": 1792714440000,
-     "end": 1792714500000,
-     "rain_mm": 14.23,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792714560000,
-     "end": 1792714680000,
-     "rain_mm": 14.23,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792714800000,
-     "end": 1792715220000,
-     "rain_mm": 14.23,
-     "end_source": "history"
-    },
-    {
-     "start": 1792715280000,
-     "end": 1792715460000,
-     "rain_mm": 14.23,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792715580000,
-     "end": 1792715640000,
-     "rain_mm": 14.22
-    },
-    {
-     "start": 1792716600000,
-     "end": 1792716900000,
-     "rain_mm": 15.09
-    },
-    {
-     "start": 1792717860000,
-     "end": 1792719000000,
-     "rain_mm": 14.6,
-     "end_source": "history"
-    },
-    {
-     "start": 1792719060000,
-     "end": 1792719120000,
-     "rain_mm": 15.2
-    },
-    {
-     "start": 1792719240000,
-     "end": 1792720860000,
-     "rain_mm": 15.2,
-     "end_source": "history"
-    },
-    {
-     "start": 1792720920000,
-     "end": 1792721700000,
-     "rain_mm": 15.18
-    },
-    {
-     "start": 1792722900000,
-     "end": 1792723260000,
-     "rain_mm": 15.13
-    },
-    {
-     "start": 1792723500000,
-     "end": 1792726320000,
-     "rain_mm": 15.21
-    },
-    {
-     "start": 1792726380000,
-     "end": 1792726500000,
-     "rain_mm": 15.26,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792726560000,
-     "end": 1792727100000,
-     "rain_mm": 15.26,
-     "end_source": "history"
-    },
-    {
-     "start": 1792727160000,
-     "end": 1792743360000,
-     "rain_mm": 15.4,
-     "end_source": "history"
-    },
-    {
-     "start": 1792743420000,
-     "end": 1792743480000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792743600000,
-     "end": 1792743660000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792743720000,
-     "end": 1792743960000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792744020000,
-     "end": 1792744140000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792744200000,
-     "end": 1792744260000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792744320000,
-     "end": 1792744620000,
-     "rain_mm": 17.46,
-     "end_source": "history"
-    },
-    {
-     "start": 1792744680000,
-     "end": 1792744740000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792744860000,
-     "end": 1792745040000,
-     "rain_mm": 17.46
-    },
-    {
-     "start": 1792745160000,
-     "end": 1792745220000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792745280000,
-     "end": 1792745700000,
-     "rain_mm": 17.46
-    },
-    {
-     "start": 1792746300000,
-     "end": 1792746900000,
-     "rain_mm": 17.46,
-     "end_source": "history"
-    },
-    {
-     "start": 1792746960000,
-     "end": 1792747140000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792747320000,
-     "end": 1792747440000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792747560000,
-     "end": 1792747680000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792747800000,
-     "end": 1792747860000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792747920000,
-     "end": 1792747980000,
-     "rain_mm": 17.46,
-     "end_source": "history"
-    },
-    {
-     "start": 1792748100000,
-     "end": 1792748340000,
-     "rain_mm": 17.46,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792748400000,
-     "end": 1792748820000,
-     "rain_mm": 17.46
-    },
-    {
-     "start": 1792754220000,
-     "end": 1792754760000,
-     "rain_mm": 17.74,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792754820000,
-     "end": 1792755060000,
-     "rain_mm": 17.74,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792755120000,
-     "end": 1792755420000,
-     "rain_mm": 18.15,
-     "end_source": "history"
-    },
-    {
-     "start": 1792755480000,
-     "end": 1792755720000,
-     "rain_mm": 18.15
-    },
-    {
-     "start": 1792755960000,
-     "end": 1792756260000,
-     "rain_mm": 18.71,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792756320000,
-     "end": 1792756440000,
-     "rain_mm": 18.71,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792756500000,
-     "end": 1792756620000,
-     "rain_mm": 18.71,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792756680000,
-     "end": 1792757160000,
-     "rain_mm": 18.71,
-     "end_source": "history"
-    },
-    {
-     "start": 1792757280000,
-     "end": 1792757340000,
-     "rain_mm": 19.74,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792757400000,
-     "end": 1792757880000,
-     "rain_mm": 19.74,
-     "end_source": "history"
-    },
-    {
-     "start": 1792757940000,
-     "end": 1792758060000,
-     "rain_mm": 20.62,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792758120000,
-     "end": 1792758240000,
-     "rain_mm": 20.62,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792758300000,
-     "end": 1792758600000,
-     "rain_mm": 20.62,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792758660000,
-     "end": 1792758900000,
-     "rain_mm": 21.12,
-     "end_source": "history"
-    },
-    {
-     "start": 1792758960000,
-     "end": 1792759200000,
-     "rain_mm": 21.12
-    },
-    {
-     "start": 1792759440000,
-     "end": 1792759500000,
-     "rain_mm": 21.12,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792759560000,
-     "end": 1792759620000,
-     "rain_mm": 21.5,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792760220000,
-     "end": 1792760580000,
-     "rain_mm": 21.5
-    },
-    {
-     "start": 1792839420000,
-     "end": 1792839900000,
-     "rain_mm": 7.25,
-     "end_source": "history"
-    },
-    {
-     "start": 1792839960000,
-     "end": 1792840080000,
-     "rain_mm": 7.69,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792840140000,
-     "end": 1792841040000,
-     "rain_mm": 7.69,
-     "end_source": "history"
-    },
-    {
-     "start": 1792841100000,
-     "end": 1792842120000,
-     "rain_mm": 7.89
-    },
-    {
-     "start": 1792842180000,
-     "end": 1792842540000,
-     "rain_mm": 7.92,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792842600000,
-     "end": 1792842720000,
-     "rain_mm": 7.72
-    },
-    {
-     "start": 1792842780000,
-     "end": 1792842840000,
-     "rain_mm": 7.72,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792843140000,
-     "end": 1792843260000,
-     "rain_mm": 7.72,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792843320000,
-     "end": 1792843560000,
-     "rain_mm": 6.87,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792843620000,
-     "end": 1792843800000,
-     "rain_mm": 6.87,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792843860000,
-     "end": 1792843920000,
-     "rain_mm": 6.87
-    },
-    {
-     "start": 1792844520000,
-     "end": 1792844940000,
-     "rain_mm": 6.61,
-     "end_source": "history"
-    },
-    {
-     "start": 1792845000000,
-     "end": 1792845120000,
-     "rain_mm": 7,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792845180000,
-     "end": 1792875900000,
-     "rain_mm": 7,
-     "end_source": "history"
-    },
-    {
-     "start": 1792875960000,
-     "end": 1792916160000,
-     "rain_mm": 37.35,
-     "end_source": "history"
-    },
-    {
-     "start": 1792916220000,
-     "end": 1792916460000,
-     "rain_mm": 39.47,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792916520000,
-     "end": 1792916640000,
-     "rain_mm": 39.47,
-     "end_source": "history"
-    },
-    {
-     "start": 1792917360000,
-     "end": 1792917420000,
-     "rain_mm": 39.47,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792917660000,
-     "end": 1792917720000,
-     "rain_mm": 39.47
-    },
-    {
-     "start": 1793003400000,
-     "end": 1793003520000,
-     "rain_mm": 2.17
-    },
-    {
-     "start": 1793004300000,
-     "end": 1793004360000,
-     "rain_mm": 2.77,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793004420000,
-     "end": 1793004900000,
-     "rain_mm": 2.77,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793004960000,
-     "end": 1793005020000,
-     "rain_mm": 2.77,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793005080000,
-     "end": 1793005140000,
-     "rain_mm": 2.77,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793005260000,
-     "end": 1793005560000,
-     "rain_mm": 3.42,
-     "end_source": "history"
-    },
-    {
-     "start": 1793006040000,
-     "end": 1793006160000,
-     "rain_mm": 3.42,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793006220000,
-     "end": 1793007000000,
-     "rain_mm": 3.93,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793007060000,
-     "end": 1793007240000,
-     "rain_mm": 4.41,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793007480000,
-     "end": 1793021580000,
-     "rain_mm": 4.41
-    },
-    {
-     "start": 1793022180000,
-     "end": 1793022720000,
-     "rain_mm": 9.41,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793023200000,
-     "end": 1793023680000,
-     "rain_mm": 9.39
-    },
-    {
-     "start": 1793027820000,
-     "end": 1793028180000,
-     "rain_mm": 9.37,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793028300000,
-     "end": 1793028420000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793029020000,
-     "end": 1793029680000,
-     "rain_mm": 9.37,
-     "end_source": "history"
-    },
-    {
-     "start": 1793030160000,
-     "end": 1793030760000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793031360000,
-     "end": 1793032020000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793032500000,
-     "end": 1793033040000,
-     "rain_mm": 9.37,
-     "end_source": "history"
-    },
-    {
-     "start": 1793033700000,
-     "end": 1793034120000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793034900000,
-     "end": 1793035020000,
-     "rain_mm": 9.37,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793035080000,
-     "end": 1793035260000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793036160000,
-     "end": 1793036520000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793037360000,
-     "end": 1793037600000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793038620000,
-     "end": 1793038800000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793039640000,
-     "end": 1793040000000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793040840000,
-     "end": 1793041140000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793041920000,
-     "end": 1793041980000,
-     "rain_mm": 9.37,
-     "end_source": "history"
-    },
-    {
-     "start": 1793042040000,
-     "end": 1793042400000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793043180000,
-     "end": 1793043240000,
-     "rain_mm": 9.37,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793043300000,
-     "end": 1793043540000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793044260000,
-     "end": 1793044680000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793045400000,
-     "end": 1793045460000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793046660000,
-     "end": 1793046720000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793050140000,
-     "end": 1793050200000,
-     "rain_mm": 9.52,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793050260000,
-     "end": 1793050440000,
-     "rain_mm": 9.55
-    },
-    {
-     "start": 1793053680000,
-     "end": 1793053740000,
-     "rain_mm": 9.63,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793053860000,
-     "end": 1793053920000,
-     "rain_mm": 9.66
-    },
-    {
-     "start": 1793055000000,
-     "end": 1793055120000,
-     "rain_mm": 9.7
-    },
-    {
-     "start": 1793055900000,
-     "end": 1793056260000,
-     "rain_mm": 9.78
-    },
-    {
-     "start": 1793057220000,
-     "end": 1793057280000,
-     "rain_mm": 9.79
-    },
-    {
-     "start": 1793069280000,
-     "end": 1793069640000,
-     "rain_mm": 10.51
-    },
-    {
-     "start": 1793070420000,
-     "end": 1793071200000,
-     "rain_mm": 10.82
-    },
-    {
-     "start": 1793071680000,
-     "end": 1793072160000,
-     "rain_mm": 11.18
-    },
-    {
-     "start": 1793072880000,
-     "end": 1793073360000,
-     "rain_mm": 11.66,
-     "end_source": "history"
-    },
-    {
-     "start": 1793073840000,
-     "end": 1793074620000,
-     "rain_mm": 12.13
-    },
-    {
-     "start": 1793075100000,
-     "end": 1793088240000,
-     "rain_mm": 12.28
-    },
-    {
-     "start": 1794740880000,
-     "end": 1794744900000,
-     "rain_mm": 8.23
-    },
-    {
-     "start": 1794745500000,
-     "end": 1794746040000,
-     "rain_mm": 9.82
-    },
-    {
-     "start": 1794879600000,
-     "end": 1794884640000,
-     "rain_mm": 6.1,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794884640000,
-     "end": 1794885420000,
-     "rain_mm": 8.35
-    },
-    {
-     "start": 1794886440000,
-     "end": 1794886800000,
-     "rain_mm": 8.48
-    },
-    {
-     "start": 1794888240000,
-     "end": 1794888960000,
-     "rain_mm": 8.52
-    },
-    {
-     "start": 1794889680000,
-     "end": 1794890640000,
-     "rain_mm": 8.59
-    },
-    {
-     "start": 1794891300000,
-     "end": 1794891900000,
-     "rain_mm": 8.6
-    },
-    {
-     "start": 1794894540000,
-     "end": 1794895140000,
-     "rain_mm": 9.05,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794895140000,
-     "end": 1794908160000,
-     "rain_mm": 9.05,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794908160000,
-     "end": 1794911340000,
-     "rain_mm": 16.75,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794911340000,
-     "end": 1794911520000,
-     "rain_mm": 17.3
-    },
-    {
-     "start": 1794911640000,
-     "end": 1794912420000,
-     "rain_mm": 17.3
-    },
-    {
-     "start": 1794927120000,
-     "end": 1794927900000,
-     "rain_mm": 17.81,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794927900000,
-     "end": 1794929220000,
-     "rain_mm": 17.9,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794929220000,
-     "end": 1794930000000,
-     "rain_mm": 17.91,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794930000000,
-     "end": 1794930060000,
-     "rain_mm": 17.91
-    },
-    {
-     "start": 1794932100000,
-     "end": 1794932400000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1794933480000,
-     "end": 1794933720000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1794934860000,
-     "end": 1794935160000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1794936120000,
-     "end": 1794936600000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1794937980000,
-     "end": 1794938100000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1794938760000,
-     "end": 1794939180000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1794940140000,
-     "end": 1794940440000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1794941460000,
-     "end": 1794941820000,
-     "rain_mm": 17.45
-    },
-    {
-     "start": 1794943860000,
-     "end": 1794944340000,
-     "rain_mm": 17.4
-    },
-    {
-     "start": 1794953340000,
-     "end": 1794958320000,
-     "rain_mm": 17.26
-    },
-    {
-     "start": 1794958620000,
-     "end": 1794959880000,
-     "rain_mm": 19.26,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794959880000,
-     "end": 1794960540000,
-     "rain_mm": 19.27
-    },
-    {
-     "start": 1794961140000,
-     "end": 1794961740000,
-     "rain_mm": 18.74
-    },
-    {
-     "start": 1794962460000,
-     "end": 1794963660000,
-     "rain_mm": 17.82,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794963660000,
-     "end": 1794964860000,
-     "rain_mm": 15.76,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794964860000,
-     "end": 1794965460000,
-     "rain_mm": 15.09
-    },
-    {
-     "start": 1794967260000,
-     "end": 1794968580000,
-     "rain_mm": 13.03,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794968580000,
-     "end": 1794969240000,
-     "rain_mm": 12.94
-    },
-    {
-     "start": 1794969840000,
-     "end": 1794970560000,
-     "rain_mm": 12.87
-    },
-    {
-     "start": 1794971160000,
-     "end": 1794972480000,
-     "rain_mm": 12.74,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794972480000,
-     "end": 1794973140000,
-     "rain_mm": 12.75
-    },
-    {
-     "start": 1794973800000,
-     "end": 1794974340000,
-     "rain_mm": 12.81
-    },
-    {
-     "start": 1794975000000,
-     "end": 1794976260000,
-     "rain_mm": 12.78,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794976260000,
-     "end": 1794977640000,
-     "rain_mm": 12.72,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794977640000,
-     "end": 1794978180000,
-     "rain_mm": 12.71
-    },
-    {
-     "start": 1794979020000,
-     "end": 1794981480000,
-     "rain_mm": 12.49,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794981480000,
-     "end": 1794981960000,
-     "rain_mm": 12.27
-    },
-    {
-     "start": 1794982680000,
-     "end": 1794991800000,
-     "rain_mm": 8.95,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794991800000,
-     "end": 1794992580000,
-     "rain_mm": 5.6
-    },
-    {
-     "start": 1794993000000,
-     "end": 1794993540000,
-     "rain_mm": 5.55
-    },
-    {
-     "start": 1795013580000,
-     "end": 1795015320000,
-     "rain_mm": 4.6,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795015320000,
-     "end": 1795015440000,
-     "rain_mm": 4.78
-    },
-    {
-     "start": 1795015980000,
-     "end": 1795016580000,
-     "rain_mm": 4.79
-    },
-    {
-     "start": 1795017300000,
-     "end": 1795017660000,
-     "rain_mm": 4.78
-    },
-    {
-     "start": 1795018440000,
-     "end": 1795018920000,
-     "rain_mm": 4.78
-    },
-    {
-     "start": 1795019760000,
-     "end": 1795020060000,
-     "rain_mm": 4.78
-    },
-    {
-     "start": 1795021200000,
-     "end": 1795022040000,
-     "rain_mm": 4.78,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795022040000,
-     "end": 1795022760000,
-     "rain_mm": 4.78
-    },
-    {
-     "start": 1795023120000,
-     "end": 1795024500000,
-     "rain_mm": 4.78,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795024500000,
-     "end": 1795024620000,
-     "rain_mm": 4.78
-    },
-    {
-     "start": 1795028940000,
-     "end": 1795029840000,
-     "rain_mm": 4.78
-    },
-    {
-     "start": 1795029960000,
-     "end": 1795032000000,
-     "rain_mm": 4.78,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795032000000,
-     "end": 1795045380000,
-     "rain_mm": 5.38,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795045380000,
-     "end": 1795046880000,
-     "rain_mm": 7.4
-    },
-    {
-     "start": 1795047600000,
-     "end": 1795048860000,
-     "rain_mm": 7.37
-    },
-    {
-     "start": 1795049520000,
-     "end": 1795050600000,
-     "rain_mm": 7.16,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795050600000,
-     "end": 1795057260000,
-     "rain_mm": 7.16,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795057260000,
-     "end": 1795063140000,
-     "rain_mm": 6.76,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795063140000,
-     "end": 1795065120000,
-     "rain_mm": 6.56,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795065120000,
-     "end": 1795068360000,
-     "rain_mm": 6.58,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795068360000,
-     "end": 1795069080000,
-     "rain_mm": 6.58,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795069080000,
-     "end": 1795069140000,
-     "rain_mm": 6.49
-    },
-    {
-     "start": 1795069560000,
-     "end": 1795070040000,
-     "rain_mm": 6.49
-    },
-    {
-     "start": 1795071240000,
-     "end": 1795071600000,
-     "rain_mm": 5.85
-    },
-    {
-     "start": 1795072860000,
-     "end": 1795072920000,
-     "rain_mm": 5.75
-    },
-    {
-     "start": 1795073940000,
-     "end": 1795074000000,
-     "rain_mm": 5.75
-    },
-    {
-     "start": 1795074420000,
-     "end": 1795075200000,
-     "rain_mm": 5.74,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795075200000,
-     "end": 1795076100000,
-     "rain_mm": 5.69
-    },
-    {
-     "start": 1795076940000,
-     "end": 1795077060000,
-     "rain_mm": 5.69
-    },
-    {
-     "start": 1795077780000,
-     "end": 1795078680000,
-     "rain_mm": 5.68
-    },
-    {
-     "start": 1795092060000,
-     "end": 1795092120000,
-     "rain_mm": 6.28
-    },
-    {
-     "start": 1795103100000,
-     "end": 1795103520000,
-     "rain_mm": 6.5
-    },
-    {
-     "start": 1795104120000,
-     "end": 1795104540000,
-     "rain_mm": 6.54
-    },
-    {
-     "start": 1795105320000,
-     "end": 1795105380000,
-     "rain_mm": 6.59
-    },
-    {
-     "start": 1795106280000,
-     "end": 1795112280000,
-     "rain_mm": 6.62
-    },
-    {
-     "start": 1795112460000,
-     "end": 1795113540000,
-     "rain_mm": 7.77,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795113540000,
-     "end": 1795114680000,
-     "rain_mm": 7.78,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795114680000,
-     "end": 1795117680000,
-     "rain_mm": 7.89
-    },
-    {
-     "start": 1795118820000,
-     "end": 1795122060000,
-     "rain_mm": 7.45,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795122060000,
-     "end": 1795124280000,
-     "rain_mm": 6.58,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795124280000,
-     "end": 1795125480000,
-     "rain_mm": 6.44,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795125480000,
-     "end": 1795126320000,
-     "rain_mm": 6.32
-    },
-    {
-     "start": 1795126740000,
-     "end": 1795127340000,
-     "rain_mm": 5.72
-    },
-    {
-     "start": 1795127820000,
-     "end": 1795128360000,
-     "rain_mm": 5.21
-    },
-    {
-     "start": 1795859160000,
-     "end": 1795866660000,
-     "rain_mm": 8.14
-    },
-    {
-     "start": 1795866840000,
-     "end": 1795868040000,
-     "rain_mm": 8.25,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795868040000,
-     "end": 1795868100000,
-     "rain_mm": 8.24
-    },
-    {
-     "start": 1795869300000,
-     "end": 1795869480000,
-     "rain_mm": 8.33
-    },
-    {
-     "start": 1795869900000,
-     "end": 1795870740000,
-     "rain_mm": 8.36
-    },
-    {
-     "start": 1795871280000,
-     "end": 1795872000000,
-     "rain_mm": 8.74
-    },
-    {
-     "start": 1795873380000,
-     "end": 1795873440000,
-     "rain_mm": 8.09
-    },
-    {
-     "start": 1795874160000,
-     "end": 1795898220000,
-     "rain_mm": 8.19,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795898220000,
-     "end": 1795898280000,
-     "rain_mm": 21.72
-    },
-    {
-     "start": 1795898820000,
-     "end": 1795899540000,
-     "rain_mm": 21.71,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795899540000,
-     "end": 1795899660000,
-     "rain_mm": 21.71
-    },
-    {
-     "start": 1795900680000,
-     "end": 1795900860000,
-     "rain_mm": 21.69
-    },
-    {
-     "start": 1795901760000,
-     "end": 1795902120000,
-     "rain_mm": 21.68
-    },
-    {
-     "start": 1795903200000,
-     "end": 1795903620000,
-     "rain_mm": 21.67
-    },
-    {
-     "start": 1795906200000,
-     "end": 1795906560000,
-     "rain_mm": 21.66
-    },
-    {
-     "start": 1795907640000,
-     "end": 1795908240000,
-     "rain_mm": 21.67
-    },
-    {
-     "start": 1795909440000,
-     "end": 1795909680000,
-     "rain_mm": 21.64
-    },
-    {
-     "start": 1796061540000,
-     "end": 1796199341000,
-     "rain_mm": 3.42,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796287020000,
-     "end": 1796311320000,
-     "rain_mm": 17.37,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796311320000,
-     "end": 1796323500000,
-     "rain_mm": 1.49,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796323500000,
-     "end": 1796330640000,
-     "rain_mm": 0.18
-    },
-    {
-     "start": 1796330940000,
-     "end": 1796333460000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796333460000,
-     "end": 1796335740000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796335740000,
-     "end": 1796336520000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796336880000,
-     "end": 1796337960000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796337960000,
-     "end": 1796338800000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796340480000,
-     "end": 1796341080000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796341920000,
-     "end": 1796341980000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796343180000,
-     "end": 1796343240000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1797564000000,
-     "end": 1797588060000,
-     "rain_mm": 0.09,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797588060000,
-     "end": 1797588120000,
-     "rain_mm": 0.08
-    },
-    {
-     "start": 1797608760000,
-     "end": 1797608940000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797610020000,
-     "end": 1797610200000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797612420000,
-     "end": 1797612480000,
-     "rain_mm": 0.07
-    },
     {
      "start": 1797625440000,
      "end": null,
      "rain_mm": 0.07
     }
    ],
-   "offline": [
-    {
-     "start": 1793780138664,
-     "end": 1793821540815
-    },
-    {
-     "start": 1793872871631,
-     "end": 1793876461623
-    },
-    {
-     "start": 1794584740475,
-     "end": 1794585658810
-    },
-    {
-     "start": 1796199340600,
-     "end": 1796267748108
-    },
-    {
-     "start": 1796370360078,
-     "end": 1796414476800
-    },
-    {
-     "start": 1796653870217,
-     "end": 1796672023963
-    }
-   ],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 269,
-     "spill_ms": 560371565,
-     "offline_ms": 176588454
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 61,
-     "duration_hours": 657.4166870117188,
-     "long_term_avg_spills": 65.33333587646484,
-     "data_start_year": 2022
-    },
-    {
-     "year": 2025,
-     "spill_count": 46,
-     "duration_hours": 366.1867980957031,
-     "long_term_avg_spills": 68,
-     "data_start_year": 2023
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00420",
@@ -4396,82 +291,26 @@
    "lat": 51.222418111286665,
    "lon": -2.3181977384896366,
    "watercourse": "ADDERWELL BROOK",
-   "site_name": "FROME FELTHAM DRIVE NEAR FOOTBRIDGE",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792561320000,
-     "end": 1792561440000,
-     "rain_mm": 14.2
-    },
-    {
-     "start": 1792646520000,
-     "end": 1792646640000,
-     "rain_mm": 23.85
-    },
-    {
-     "start": 1792851960000,
-     "end": 1792852200000,
-     "rain_mm": 15.59
-    },
-    {
-     "start": 1792852680000,
-     "end": 1792852800000,
-     "rain_mm": 17.36
-    },
-    {
-     "start": 1795878120000,
-     "end": 1795878240000,
-     "rain_mm": 16.65
-    },
-    {
-     "start": 1796133600000,
-     "end": 1796133720000,
-     "rain_mm": 29.76
-    },
-    {
-     "start": 1797564840000,
-     "end": 1797564960000,
-     "rain_mm": 0.09
-    }
-   ],
-   "offline": [
-    {
-     "start": 1794826876886,
-     "end": 1794885340563
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 7,
-     "spill_ms": 960000,
-     "offline_ms": 58463677
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 5,
-     "duration_hours": 0.46666666865348816,
-     "long_term_avg_spills": 16.85714340209961,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 13,
-     "duration_hours": 0.566373348236084,
-     "long_term_avg_spills": 15.428571701049805,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00453",
@@ -4479,99 +318,26 @@
    "lat": 51.236789656085044,
    "lon": -2.325207064662251,
    "watercourse": "RIVER FROME(S)",
-   "site_name": "FROME WELSHMILL LANE INLET",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow at inlet of water recycling centre",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1795877380000,
-     "end": 1795877981000,
-     "rain_mm": 14.17
-    },
-    {
-     "start": 1795878908000,
-     "end": 1795886545000,
-     "rain_mm": 19.84
-    },
-    {
-     "start": 1795878909000,
-     "end": 1795886545000,
-     "rain_mm": 19.84
-    },
-    {
-     "start": 1796214839000,
-     "end": 1796216295000,
-     "rain_mm": 13.66,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796216295000,
-     "end": 1796217257000,
-     "rain_mm": 15.71
-    },
-    {
-     "start": 1796218129000,
-     "end": 1796220335000,
-     "rain_mm": 17.77
-    },
-    {
-     "start": 1797566046000,
-     "end": 1797566772000,
-     "rain_mm": 0.09
-    }
-   ],
-   "offline": [
-    {
-     "start": 1790851530377,
-     "end": 1790856930846
-    },
-    {
-     "start": 1791968460269,
-     "end": 1791975658821
-    },
-    {
-     "start": 1792152055702,
-     "end": 1792406450083
-    },
-    {
-     "start": 1792591280722,
-     "end": 1792593051974
-    },
-    {
-     "start": 1793177134721,
-     "end": 1793202338542
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 7,
-     "spill_ms": 21224000,
-     "offline_ms": 293968475
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 2,
-     "duration_hours": 3.816666603088379,
-     "long_term_avg_spills": 7.833333492279053,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 0,
-     "duration_hours": 0,
-     "long_term_avg_spills": 7.833333492279053,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00454",
@@ -4579,176 +345,26 @@
    "lat": 51.236672874520295,
    "lon": -2.325772866343715,
    "watercourse": "RIVER FROME(S)",
-   "site_name": "FROME WELSHMILL LANE STORM TANKS STORM TANK",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792148280000,
-     "end": 1792149000000,
-     "rain_mm": 1.69,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1792149000000,
-     "end": 1792150800000,
-     "rain_mm": 1.69,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1792150800000,
-     "end": 1792151280000,
-     "rain_mm": 1.69
-    },
-    {
-     "start": 1792152120000,
-     "end": 1792152240000,
-     "rain_mm": 1.69
-    },
-    {
-     "start": 1792152840000,
-     "end": 1792152960000,
-     "rain_mm": 1.69
-    },
-    {
-     "start": 1792153680000,
-     "end": 1792155480000,
-     "rain_mm": 1.69
-    },
-    {
-     "start": 1792849440000,
-     "end": 1792883280000,
-     "rain_mm": 10.63
-    },
-    {
-     "start": 1794408240000,
-     "end": 1794408360000,
-     "rain_mm": 8.14
-    },
-    {
-     "start": 1794408720000,
-     "end": 1794410640000,
-     "rain_mm": 7.87
-    },
-    {
-     "start": 1794410760000,
-     "end": 1794414659000,
-     "rain_mm": 6.99,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795879680000,
-     "end": 1795887600000,
-     "rain_mm": 19.84
-    },
-    {
-     "start": 1796118480000,
-     "end": 1796120280000,
-     "rain_mm": 21.93,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796120280000,
-     "end": 1796120880000,
-     "rain_mm": 22.85,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796120880000,
-     "end": 1796122800000,
-     "rain_mm": 22.85,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796122800000,
-     "end": 1796124120000,
-     "rain_mm": 24.13,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796124120000,
-     "end": 1796134560000,
-     "rain_mm": 25.11,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796134560000,
-     "end": 1796136960000,
-     "rain_mm": 29.76,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796136960000,
-     "end": 1796137080000,
-     "rain_mm": 29.77
-    },
-    {
-     "start": 1796214600000,
-     "end": 1796227800000,
-     "rain_mm": 13.66
-    },
-    {
-     "start": 1797569760000,
-     "end": 1797570480000,
-     "rain_mm": 0.11
-    }
-   ],
-   "offline": [
-    {
-     "start": 1790851530377,
-     "end": 1790856930846
-    },
-    {
-     "start": 1791968460269,
-     "end": 1791975658821
-    },
-    {
-     "start": 1792161061200,
-     "end": 1792406450083
-    },
-    {
-     "start": 1792591280722,
-     "end": 1792593051974
-    },
-    {
-     "start": 1793177134721,
-     "end": 1793202338542
-    },
-    {
-     "start": 1794414658581,
-     "end": 1794583858098
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 20,
-     "spill_ms": 85259000,
-     "offline_ms": 454162494
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 43,
-     "duration_hours": 153.1999969482422,
-     "long_term_avg_spills": 23.33333396911621,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 22,
-     "duration_hours": 60.09965515136719,
-     "long_term_avg_spills": 27,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00490",
@@ -4756,46 +372,26 @@
    "lat": 51.24378356248126,
    "lon": -2.52657348358895,
    "watercourse": "MELLS STREAM(S)",
-   "site_name": "GURNEY SLADE",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater.  At other times, the overflow discharges due to rainwater entering the sewer",
-   "since": 1788262043425,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
    "events": [],
-   "offline": [
-    {
-     "start": 1792740649809,
-     "end": 1792791931789
-    }
-   ],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788262043425,
-     "to": 1797628550565,
+     "from": 1797629753538,
+     "to": 1797629753538,
      "spills": 0,
      "spill_ms": 0,
-     "offline_ms": 58477943
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 65,
-     "duration_hours": 990.433349609375,
-     "long_term_avg_spills": 33.42856979370117,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 19,
-     "duration_hours": 95.11642456054688,
-     "long_term_avg_spills": 36.14285659790039,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00596",
@@ -4803,248 +399,26 @@
    "lat": 51.23671141235839,
    "lon": -2.4481811888337943,
    "watercourse": "MELLS STREAM",
-   "site_name": "COLEFORD KINGS HEAD",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1791551400000,
-     "end": 1791552840000,
-     "rain_mm": 1.27
-    },
-    {
-     "start": 1792560480000,
-     "end": 1792561680000,
-     "rain_mm": 12.71,
-     "end_source": "history"
-    },
-    {
-     "start": 1792561800000,
-     "end": 1792564200000,
-     "rain_mm": 18.14
-    },
-    {
-     "start": 1792646160000,
-     "end": 1792646280000,
-     "rain_mm": 23.85
-    },
-    {
-     "start": 1792706160000,
-     "end": 1792708200000,
-     "rain_mm": 14.58
-    },
-    {
-     "start": 1792734840000,
-     "end": 1792734960000,
-     "rain_mm": 15.94
-    },
-    {
-     "start": 1792735200000,
-     "end": 1792735320000,
-     "rain_mm": 16.12,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792735440000,
-     "end": 1792736640000,
-     "rain_mm": 16.12,
-     "end_source": "history"
-    },
-    {
-     "start": 1792736760000,
-     "end": 1792737000000,
-     "rain_mm": 16.26,
-     "end_source": "history"
-    },
-    {
-     "start": 1792737360000,
-     "end": 1792737600000,
-     "rain_mm": 16.61
-    },
-    {
-     "start": 1792738800000,
-     "end": 1792739160000,
-     "rain_mm": 17.28
-    },
-    {
-     "start": 1792847640000,
-     "end": 1792880640000,
-     "rain_mm": 8.35,
-     "end_source": "history"
-    },
-    {
-     "start": 1792880880000,
-     "end": 1792881480000,
-     "rain_mm": 38.28
-    },
-    {
-     "start": 1793009640000,
-     "end": 1793011320000,
-     "rain_mm": 5.54,
-     "end_source": "history"
-    },
-    {
-     "start": 1793011440000,
-     "end": 1793012160000,
-     "rain_mm": 7.46
-    },
-    {
-     "start": 1793075880000,
-     "end": 1793076000000,
-     "rain_mm": 12.64
-    },
-    {
-     "start": 1794734040000,
-     "end": 1794736920000,
-     "rain_mm": 1.6,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794736920000,
-     "end": 1794737040000,
-     "rain_mm": 7.3
-    },
-    {
-     "start": 1794895680000,
-     "end": 1794895920000,
-     "rain_mm": 9.74,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794895920000,
-     "end": 1794897000000,
-     "rain_mm": 9.74,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794897000000,
-     "end": 1794898560000,
-     "rain_mm": 13.4
-    },
-    {
-     "start": 1794901320000,
-     "end": 1794901560000,
-     "rain_mm": 14
-    },
-    {
-     "start": 1795037880000,
-     "end": 1795038960000,
-     "rain_mm": 6.68
-    },
-    {
-     "start": 1795040880000,
-     "end": 1795043640000,
-     "rain_mm": 6.45,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795043640000,
-     "end": 1795043760000,
-     "rain_mm": 7.44
-    },
-    {
-     "start": 1795875840000,
-     "end": 1795879320000,
-     "rain_mm": 11.09,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795879320000,
-     "end": 1795879440000,
-     "rain_mm": 19.84
-    },
-    {
-     "start": 1796110080000,
-     "end": 1796144880000,
-     "rain_mm": 16.33,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796144880000,
-     "end": 1796145960000,
-     "rain_mm": 29.26,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796145960000,
-     "end": 1796146320000,
-     "rain_mm": 28.79
-    },
-    {
-     "start": 1796147280000,
-     "end": 1796147400000,
-     "rain_mm": 26.8
-    },
-    {
-     "start": 1796149320000,
-     "end": 1796149440000,
-     "rain_mm": 25.56
-    },
-    {
-     "start": 1796210760000,
-     "end": 1796237880000,
-     "rain_mm": 10.9,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796237880000,
-     "end": 1796238120000,
-     "rain_mm": 21.71
-    },
-    {
-     "start": 1796239080000,
-     "end": 1796239440000,
-     "rain_mm": 21.77,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796239440000,
-     "end": 1796239560000,
-     "rain_mm": 21.77
-    },
-    {
-     "start": 1796239800000,
-     "end": 1796240280000,
-     "rain_mm": 21.82
-    },
-    {
-     "start": 1797562800000,
-     "end": 1797568440000,
-     "rain_mm": 0.09
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 38,
-     "spill_ms": 129720000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 55,
-     "duration_hours": 198.5,
-     "long_term_avg_spills": 41.42856979370117,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 26,
-     "duration_hours": 76.88391876220703,
-     "long_term_avg_spills": 40.57143020629883,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00654",
@@ -5052,173 +426,26 @@
    "lat": 51.22248074285668,
    "lon": -2.3203562382422147,
    "watercourse": "TRIB OF RIVER FROME (VIA SWS)",
-   "site_name": "FROME LOWER KEYFORD",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792560840000,
-     "end": 1792570080000,
-     "rain_mm": 14.2
-    },
-    {
-     "start": 1792646880000,
-     "end": 1792647000000,
-     "rain_mm": 23.85
-    },
-    {
-     "start": 1792699920000,
-     "end": 1792700160000,
-     "rain_mm": 10.95
-    },
-    {
-     "start": 1792705560000,
-     "end": 1792708560000,
-     "rain_mm": 14.58
-    },
-    {
-     "start": 1792757040000,
-     "end": 1792758720000,
-     "rain_mm": 19.74
-    },
-    {
-     "start": 1792845000000,
-     "end": 1792856040000,
-     "rain_mm": 7,
-     "end_source": "history"
-    },
-    {
-     "start": 1792858680000,
-     "end": 1792878720000,
-     "rain_mm": 21.51
-    },
-    {
-     "start": 1793009280000,
-     "end": 1793013000000,
-     "rain_mm": 5.54
-    },
-    {
-     "start": 1794734880000,
-     "end": 1794737400000,
-     "rain_mm": 2.14
-    },
-    {
-     "start": 1794876360000,
-     "end": 1794877920000,
-     "rain_mm": 3.95
-    },
-    {
-     "start": 1794880200000,
-     "end": 1794881280000,
-     "rain_mm": 7.31
-    },
-    {
-     "start": 1794895680000,
-     "end": 1794898440000,
-     "rain_mm": 9.74
-    },
-    {
-     "start": 1794908880000,
-     "end": 1794911160000,
-     "rain_mm": 17.22
-    },
-    {
-     "start": 1795041600000,
-     "end": 1795043280000,
-     "rain_mm": 5.77
-    },
-    {
-     "start": 1795858920000,
-     "end": 1795860000000,
-     "rain_mm": 7.77
-    },
-    {
-     "start": 1795874520000,
-     "end": 1795881960000,
-     "rain_mm": 9.39
-    },
-    {
-     "start": 1795887840000,
-     "end": 1795887960000,
-     "rain_mm": 21.72
-    },
-    {
-     "start": 1796060880000,
-     "end": 1796062560000,
-     "rain_mm": 3.42
-    },
-    {
-     "start": 1796088360000,
-     "end": 1796090280000,
-     "rain_mm": 12.62
-    },
-    {
-     "start": 1796112240000,
-     "end": 1796120760000,
-     "rain_mm": 17.69
-    },
-    {
-     "start": 1796122440000,
-     "end": 1796133240000,
-     "rain_mm": 23.46
-    },
-    {
-     "start": 1796176560000,
-     "end": 1796177040000,
-     "rain_mm": 18.37
-    },
-    {
-     "start": 1796211720000,
-     "end": 1796230080000,
-     "rain_mm": 10.81
-    },
-    {
-     "start": 1796236080000,
-     "end": 1796237880000,
-     "rain_mm": 21.23
-    },
-    {
-     "start": 1797418920000,
-     "end": 1797419880000,
-     "rain_mm": 0.34
-    },
-    {
-     "start": 1797564120000,
-     "end": 1797568200000,
-     "rain_mm": 0.09
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 27,
-     "spill_ms": 118680000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 69,
-     "duration_hours": 154,
-     "long_term_avg_spills": 61.57143020629883,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 58,
-     "duration_hours": 81.19845581054688,
-     "long_term_avg_spills": 61.57143020629883,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00693",
@@ -5226,41 +453,26 @@
    "lat": 51.217952918424885,
    "lon": -2.339517792061503,
    "watercourse": "TRIBUTARY OF NUNNEY BROOK",
-   "site_name": "FROME COURTS BARTON MARSTON LANE",
-   "waterbody": "Nunney Bk - source to conf Mells R",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
    "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
+     "from": 1797629753538,
+     "to": 1797629753538,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 0,
-     "duration_hours": 0,
-     "long_term_avg_spills": 0,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 0,
-     "duration_hours": 0,
-     "long_term_avg_spills": 0,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00709",
@@ -5268,46 +480,26 @@
    "lat": 51.239319834025146,
    "lon": -2.3877459790553175,
    "watercourse": "MELLS STREAM(S)",
-   "site_name": "MELLS",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
    "events": [],
-   "offline": [
-    {
-     "start": 1791376247049,
-     "end": 1791379849886
-    }
-   ],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
+     "from": 1797629753538,
+     "to": 1797629753538,
      "spills": 0,
      "spill_ms": 0,
-     "offline_ms": 3602837
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 4,
-     "duration_hours": 23.850000381469727,
-     "long_term_avg_spills": 2.2857143878936768,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 0,
-     "duration_hours": 0,
-     "long_term_avg_spills": 2.2857143878936768,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00710",
@@ -5315,52 +507,26 @@
    "lat": 51.23861757443163,
    "lon": -2.382554619747746,
    "watercourse": "MELLS STREAM",
-   "site_name": "MELLS STORM TANK",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater.  At other times, the overflow discharges due to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1796219520000,
-     "end": 1796219580000,
-     "rain_mm": 18.92
-    },
-    {
-     "start": 1796219700000,
-     "end": 1796307600000,
-     "rain_mm": 18.92
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 2,
-     "spill_ms": 87960000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 2,
-     "duration_hours": 23.299999237060547,
-     "long_term_avg_spills": 13.875,
-     "data_start_year": 2017
-    },
-    {
-     "year": 2025,
-     "spill_count": 0,
-     "duration_hours": 0,
-     "long_term_avg_spills": 14.714285850524902,
-     "data_start_year": 2018
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00711",
@@ -5368,96 +534,26 @@
    "lat": 51.23151658696091,
    "lon": -2.318690206828017,
    "watercourse": "RIVER FROME (VIA SWS)",
-   "site_name": "FROME MERCHANTS BARTON",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792561320000,
-     "end": 1792561920000,
-     "rain_mm": 14.2
-    },
-    {
-     "start": 1792870320000,
-     "end": 1792870680000,
-     "rain_mm": 34.51
-    },
-    {
-     "start": 1794909600000,
-     "end": 1794909720000,
-     "rain_mm": 17.26
-    },
-    {
-     "start": 1795877880000,
-     "end": 1795878240000,
-     "rain_mm": 14.17
-    },
-    {
-     "start": 1795878600000,
-     "end": 1795879320000,
-     "rain_mm": 16.65
-    },
-    {
-     "start": 1796215200000,
-     "end": 1796216040000,
-     "rain_mm": 13.66
-    },
-    {
-     "start": 1797564600000,
-     "end": 1797565440000,
-     "rain_mm": 0.09,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797565440000,
-     "end": 1797565560000,
-     "rain_mm": 0.09
-    }
-   ],
-   "offline": [
-    {
-     "start": 1793491268157,
-     "end": 1793537139122
-    },
-    {
-     "start": 1793542530544,
-     "end": 1793546130576
-    },
-    {
-     "start": 1793561449152,
-     "end": 1794933947558
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 8,
-     "spill_ms": 3960000,
-     "offline_ms": 1421969403
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 35,
-     "duration_hours": 10.566666603088379,
-     "long_term_avg_spills": 19.5,
-     "data_start_year": 2017
-    },
-    {
-     "year": 2025,
-     "spill_count": 17,
-     "duration_hours": 4.332666873931885,
-     "long_term_avg_spills": 21.5,
-     "data_start_year": 2018
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00788",
@@ -5465,46 +561,26 @@
    "lat": 51.33838070599378,
    "lon": -2.301523368946632,
    "watercourse": "RIVER FROME",
-   "site_name": "FRESHFORD NEW INN",
-   "waterbody": "Somerset Frome conf with Mells to conf B. Avo",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788262043425,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
    "events": [],
-   "offline": [
-    {
-     "start": 1796232660632,
-     "end": 1796236277143
-    }
-   ],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788262043425,
-     "to": 1797628550565,
+     "from": 1797629753538,
+     "to": 1797629753538,
      "spills": 0,
      "spill_ms": 0,
-     "offline_ms": 3616511
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 16,
-     "duration_hours": 81,
-     "long_term_avg_spills": 6.666666507720947,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 4,
-     "duration_hours": 13.666720390319824,
-     "long_term_avg_spills": 7.199999809265137,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00805",
@@ -5512,57 +588,26 @@
    "lat": 51.23036785472475,
    "lon": -2.307987630705506,
    "watercourse": "RIVER FROME",
-   "site_name": "FROME NORTH OF CARPET FACTORY NEAR RAILWAY JUNCTION",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792561800000,
-     "end": 1792562160000,
-     "rain_mm": 18.14
-    },
-    {
-     "start": 1797565200000,
-     "end": 1797565560000,
-     "rain_mm": 0.09
-    }
-   ],
-   "offline": [
-    {
-     "start": 1795531546905,
-     "end": 1795534278898
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 2,
-     "spill_ms": 720000,
-     "offline_ms": 2731993
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 5,
-     "duration_hours": 1.3666666746139526,
-     "long_term_avg_spills": 8.142857551574707,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 4,
-     "duration_hours": 0.6333333253860474,
-     "long_term_avg_spills": 6.4285712242126465,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00816",
@@ -5570,464 +615,14 @@
    "lat": 51.21679784688173,
    "lon": -2.3789720992634633,
    "watercourse": "NUNNEY BROOK",
-   "site_name": "NUNNEY STORM TANK",
-   "waterbody": "Nunney Bk - source to conf Mells R",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 1,
    "events": [
-    {
-     "start": 1792851840000,
-     "end": 1792894560000,
-     "rain_mm": 15.59
-    },
-    {
-     "start": 1792894680000,
-     "end": 1792898400000,
-     "rain_mm": 38.79
-    },
-    {
-     "start": 1792899360000,
-     "end": 1792905240000,
-     "rain_mm": 38.79,
-     "end_source": "history"
-    },
-    {
-     "start": 1792905480000,
-     "end": 1792908960000,
-     "rain_mm": 39.13
-    },
-    {
-     "start": 1792909320000,
-     "end": 1792912560000,
-     "rain_mm": 39.49
-    },
-    {
-     "start": 1792912800000,
-     "end": 1792916040000,
-     "rain_mm": 39.48,
-     "end_source": "history"
-    },
-    {
-     "start": 1792916160000,
-     "end": 1792919640000,
-     "rain_mm": 39.47,
-     "end_source": "history"
-    },
-    {
-     "start": 1792919880000,
-     "end": 1792923240000,
-     "rain_mm": 39.44,
-     "end_source": "history"
-    },
-    {
-     "start": 1792923480000,
-     "end": 1792926960000,
-     "rain_mm": 38.13,
-     "end_source": "history"
-    },
-    {
-     "start": 1792927320000,
-     "end": 1792929720000,
-     "rain_mm": 36.05
-    },
-    {
-     "start": 1792929840000,
-     "end": 1792930440000,
-     "rain_mm": 35.07
-    },
-    {
-     "start": 1792931640000,
-     "end": 1792933080000,
-     "rain_mm": 33.56
-    },
-    {
-     "start": 1792933680000,
-     "end": 1792933800000,
-     "rain_mm": 31.62,
-     "end_source": "history"
-    },
-    {
-     "start": 1792934280000,
-     "end": 1792937880000,
-     "rain_mm": 30.66
-    },
-    {
-     "start": 1792939440000,
-     "end": 1792941240000,
-     "rain_mm": 22.47
-    },
-    {
-     "start": 1793010600000,
-     "end": 1793016840000,
-     "rain_mm": 7.46,
-     "end_source": "history"
-    },
-    {
-     "start": 1793017680000,
-     "end": 1793020440000,
-     "rain_mm": 9.39
-    },
-    {
-     "start": 1793077920000,
-     "end": 1793078160000,
-     "rain_mm": 14.22
-    },
-    {
-     "start": 1793078400000,
-     "end": 1793081880000,
-     "rain_mm": 14.96,
-     "end_source": "history"
-    },
-    {
-     "start": 1793082000000,
-     "end": 1793085120000,
-     "rain_mm": 15.87,
-     "end_source": "history"
-    },
-    {
-     "start": 1793085240000,
-     "end": 1793088840000,
-     "rain_mm": 15.39,
-     "end_source": "history"
-    },
-    {
-     "start": 1793089080000,
-     "end": 1793092320000,
-     "rain_mm": 14.17,
-     "end_source": "history"
-    },
-    {
-     "start": 1793092440000,
-     "end": 1793096400000,
-     "rain_mm": 12.58
-    },
-    {
-     "start": 1793097120000,
-     "end": 1793099520000,
-     "rain_mm": 8.53,
-     "end_source": "history"
-    },
-    {
-     "start": 1793099760000,
-     "end": 1793100840000,
-     "rain_mm": 6.78,
-     "end_source": "history"
-    },
-    {
-     "start": 1793101080000,
-     "end": 1793103120000,
-     "rain_mm": 6.68,
-     "end_source": "history"
-    },
-    {
-     "start": 1793103360000,
-     "end": 1793106720000,
-     "rain_mm": 8.34
-    },
-    {
-     "start": 1793107800000,
-     "end": 1793110320000,
-     "rain_mm": 8.35
-    },
-    {
-     "start": 1793111880000,
-     "end": 1793113920000,
-     "rain_mm": 8.35
-    },
-    {
-     "start": 1794955920000,
-     "end": 1794957000000,
-     "rain_mm": 19.49,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794957000000,
-     "end": 1794960480000,
-     "rain_mm": 19.51
-    },
-    {
-     "start": 1794962160000,
-     "end": 1794964080000,
-     "rain_mm": 17.82
-    },
-    {
-     "start": 1795881000000,
-     "end": 1795897200000,
-     "rain_mm": 20.2,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795897200000,
-     "end": 1795900800000,
-     "rain_mm": 21.74
-    },
-    {
-     "start": 1795900920000,
-     "end": 1795904760000,
-     "rain_mm": 21.69,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795904760000,
-     "end": 1795907760000,
-     "rain_mm": 21.66
-    },
-    {
-     "start": 1795908000000,
-     "end": 1795912440000,
-     "rain_mm": 21.67,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795912440000,
-     "end": 1795914960000,
-     "rain_mm": 21.4,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795914960000,
-     "end": 1795917000000,
-     "rain_mm": 21.4,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795917000000,
-     "end": 1795917240000,
-     "rain_mm": 21.39
-    },
-    {
-     "start": 1795918680000,
-     "end": 1795922640000,
-     "rain_mm": 21.34,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795922640000,
-     "end": 1795925640000,
-     "rain_mm": 21.29
-    },
-    {
-     "start": 1796108880000,
-     "end": 1796163960000,
-     "rain_mm": 16.09
-    },
-    {
-     "start": 1796164080000,
-     "end": 1796167440000,
-     "rain_mm": 21.71,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796167440000,
-     "end": 1796191440000,
-     "rain_mm": 20.69
-    },
-    {
-     "start": 1796193000000,
-     "end": 1796198640000,
-     "rain_mm": 17.19,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796198640000,
-     "end": 1796202120000,
-     "rain_mm": 16.95
-    },
-    {
-     "start": 1796206320000,
-     "end": 1796310960000,
-     "rain_mm": 12.41,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796310960000,
-     "end": 1796318040000,
-     "rain_mm": 1.49,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796318040000,
-     "end": 1796328480000,
-     "rain_mm": 1.34
-    },
-    {
-     "start": 1796328600000,
-     "end": 1796332560000,
-     "rain_mm": 0.01,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796332560000,
-     "end": 1796339280000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796340000000,
-     "end": 1796342880000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796344800000,
-     "end": 1796346480000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796352480000,
-     "end": 1796353680000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796364840000,
-     "end": 1796368080000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796370000000,
-     "end": 1796371800000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796371800000,
-     "end": 1796375280000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796376720000,
-     "end": 1796378880000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796379240000,
-     "end": 1796386080000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796387520000,
-     "end": 1796393280000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796394120000,
-     "end": 1796396760000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796401560000,
-     "end": 1796403960000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796406720000,
-     "end": 1796408280000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796409240000,
-     "end": 1796409480000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796409600000,
-     "end": 1796411160000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796412000000,
-     "end": 1796414880000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796415480000,
-     "end": 1796416680000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796416680000,
-     "end": 1796416800000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796418120000,
-     "end": 1796418240000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796419200000,
-     "end": 1796422080000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796422680000,
-     "end": 1796423880000,
-     "rain_mm": 0,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796423880000,
-     "end": 1796424000000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796424240000,
-     "end": 1796424360000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796466000000,
-     "end": 1796472480000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1796472840000,
-     "end": 1796476080000,
-     "rain_mm": 0
-    },
-    {
-     "start": 1797595680000,
-     "end": 1797597600000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797597960000,
-     "end": 1797601080000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797601560000,
-     "end": 1797604560000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797604920000,
-     "end": 1797608400000,
-     "rain_mm": 0.07,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797608400000,
-     "end": 1797612240000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797614280000,
-     "end": 1797615360000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797615840000,
-     "end": 1797618960000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797619560000,
-     "end": 1797623040000,
-     "rain_mm": 0.07
-    },
     {
      "start": 1797625080000,
      "end": null,
@@ -6038,29 +633,14 @@
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 85,
-     "spill_ms": 478670565,
-     "offline_ms": 3600555
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 81,
-     "duration_hours": 1245.25,
-     "long_term_avg_spills": 62.16666793823242,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 77,
-     "duration_hours": 1382.8017578125,
-     "long_term_avg_spills": 72,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00818",
@@ -6068,62 +648,26 @@
    "lat": 51.233271517085925,
    "lon": -2.5020395729608147,
    "watercourse": "MELLS STREAM",
-   "site_name": "OAKHILL STORM TANK",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788262043425,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792853940000,
-     "end": 1792887480000,
-     "rain_mm": 19.07
-    },
-    {
-     "start": 1796127120000,
-     "end": 1796137800000,
-     "rain_mm": 27.61
-    },
-    {
-     "start": 1796219820000,
-     "end": 1796232420000,
-     "rain_mm": 18.92
-    }
-   ],
-   "offline": [
-    {
-     "start": 1793782861850,
-     "end": 1793788251228
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788262043425,
-     "to": 1797628550565,
-     "spills": 3,
-     "spill_ms": 56820000,
-     "offline_ms": 5389378
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 23,
-     "duration_hours": 214.8385772705078,
-     "long_term_avg_spills": 8.833333015441895,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 5,
-     "duration_hours": 30.33363151550293,
-     "long_term_avg_spills": 9.5,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00880",
@@ -6131,57 +675,26 @@
    "lat": 51.228742426687305,
    "lon": -2.3071185407229637,
    "watercourse": "RIVER FROME",
-   "site_name": "FROME PORTWAY / LOCKS HILL",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792561440000,
-     "end": 1792562160000,
-     "rain_mm": 14.2
-    },
-    {
-     "start": 1794909600000,
-     "end": 1794909840000,
-     "rain_mm": 17.26
-    },
-    {
-     "start": 1797564840000,
-     "end": 1797565560000,
-     "rain_mm": 0.09
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 4,
-     "spill_ms": 2040000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 19,
-     "duration_hours": 5.266666889190674,
-     "long_term_avg_spills": 17,
-     "data_start_year": 2023
-    },
-    {
-     "year": 2025,
-     "spill_count": 17,
-     "duration_hours": 2.1655466556549072,
-     "long_term_avg_spills": 18,
-     "data_start_year": 2024
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00934",
@@ -6189,52 +702,26 @@
    "lat": 51.2319829835231,
    "lon": -2.3124632017256186,
    "watercourse": "RIVER FROME(VIA SWS)",
-   "site_name": "FROME RODDEN ROAD",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1796215800000,
-     "end": 1796216760000,
-     "rain_mm": 15.71
-    }
-   ],
-   "offline": [
-    {
-     "start": 1793801738090,
-     "end": 1793804464884
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 1,
-     "spill_ms": 960000,
-     "offline_ms": 2726794
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 5,
-     "duration_hours": 8.033333778381348,
-     "long_term_avg_spills": 17.14285659790039,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 2,
-     "duration_hours": 2.1998932361602783,
-     "long_term_avg_spills": 13.857142448425293,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00935",
@@ -6242,41 +729,26 @@
    "lat": 51.286514392967895,
    "lon": -2.284382684617836,
    "watercourse": "TRIB OF THE RIVER FROME",
-   "site_name": "RODE BARROW FARM TANK",
-   "waterbody": "Somerset Frome conf with Mells to conf B. Avo",
-   "overflow_type": "Storm overflow on sewer network with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
    "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
+     "from": 1797629753538,
+     "to": 1797629753538,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 5,
-     "duration_hours": 30.100000381469727,
-     "long_term_avg_spills": 3.5714285373687744,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 3,
-     "duration_hours": 7.066693305969238,
-     "long_term_avg_spills": 4,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00936",
@@ -6284,105 +756,14 @@
    "lat": 51.28973628656941,
    "lon": -2.282538828925128,
    "watercourse": "SOMERSET FROME(S)",
-   "site_name": "RODE STORM TANK",
-   "waterbody": "Somerset Frome conf with Mells to conf B. Avo",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 1,
    "events": [
-    {
-     "start": 1792495200000,
-     "end": 1792496280000,
-     "rain_mm": 10.91
-    },
-    {
-     "start": 1792565280000,
-     "end": 1792576200000,
-     "rain_mm": 19.83
-    },
-    {
-     "start": 1792739880000,
-     "end": 1792744080000,
-     "rain_mm": 17.43
-    },
-    {
-     "start": 1792758600000,
-     "end": 1792764840000,
-     "rain_mm": 21.12
-    },
-    {
-     "start": 1792851960000,
-     "end": 1792891440000,
-     "rain_mm": 15.59
-    },
-    {
-     "start": 1794743880000,
-     "end": 1794746160000,
-     "rain_mm": 9.79
-    },
-    {
-     "start": 1794897360000,
-     "end": 1794915480000,
-     "rain_mm": 13.4
-    },
-    {
-     "start": 1794916200000,
-     "end": 1794916560000,
-     "rain_mm": 17.3
-    },
-    {
-     "start": 1795877580000,
-     "end": 1795908420000,
-     "rain_mm": 14.17
-    },
-    {
-     "start": 1796118300000,
-     "end": 1796170620000,
-     "rain_mm": 21.93
-    },
-    {
-     "start": 1796195100000,
-     "end": 1796298180000,
-     "rain_mm": 17.1
-    },
-    {
-     "start": 1796298420000,
-     "end": 1796298540000,
-     "rain_mm": 14.04
-    },
-    {
-     "start": 1797425940000,
-     "end": 1797451740000,
-     "rain_mm": 0.13,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1797451740000,
-     "end": 1797454380000,
-     "rain_mm": 0.22
-    },
-    {
-     "start": 1797454500000,
-     "end": 1797454740000,
-     "rain_mm": 0.22
-    },
-    {
-     "start": 1797567900000,
-     "end": 1797617580000,
-     "rain_mm": 0.11
-    },
-    {
-     "start": 1797617820000,
-     "end": 1797617940000,
-     "rain_mm": 0.07
-    },
-    {
-     "start": 1797619020000,
-     "end": 1797619260000,
-     "rain_mm": 0.07
-    },
     {
      "start": 1797626940000,
      "end": null,
@@ -6393,29 +774,14 @@
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 19,
-     "spill_ms": 349370565,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 82,
-     "duration_hours": 1146.7781982421875,
-     "long_term_avg_spills": 46.88888931274414,
-     "data_start_year": 2016
-    },
-    {
-     "year": 2025,
-     "spill_count": 39,
-     "duration_hours": 522.283447265625,
-     "long_term_avg_spills": 65.85713958740234,
-     "data_start_year": 2017
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW00979",
@@ -6423,106 +789,26 @@
    "lat": 51.33480112153891,
    "lon": -2.3090577021304663,
    "watercourse": "RIVER FROME",
-   "site_name": "FRESHFORD FIELDS OFF ROSEMARY LANE",
-   "waterbody": "Somerset Frome conf with Mells to conf B. Avo",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1790794680000,
-     "end": 1790794920000,
-     "rain_mm": 2.69
-    },
-    {
-     "start": 1790795640000,
-     "end": 1790797320000,
-     "rain_mm": 2.69,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1790797680000,
-     "end": 1790797920000,
-     "rain_mm": 2.69
-    },
-    {
-     "start": 1790802120000,
-     "end": 1790802360000,
-     "rain_mm": 4.48
-    },
-    {
-     "start": 1790803920000,
-     "end": 1790804040000,
-     "rain_mm": 4.77
-    },
-    {
-     "start": 1792563000000,
-     "end": 1792563960000,
-     "rain_mm": 18.8
-    },
-    {
-     "start": 1795877880000,
-     "end": 1795878000000,
-     "rain_mm": 14.17
-    },
-    {
-     "start": 1796212080000,
-     "end": 1796213160000,
-     "rain_mm": 11.11,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796213160000,
-     "end": 1796215680000,
-     "rain_mm": 11.75,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796215680000,
-     "end": 1796216040000,
-     "rain_mm": 15.71
-    },
-    {
-     "start": 1797565560000,
-     "end": 1797566160000,
-     "rain_mm": 0.09
-    }
-   ],
-   "offline": [
-    {
-     "start": 1790853329302,
-     "end": 1790860530158
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 15,
-     "spill_ms": 9000000,
-     "offline_ms": 7200856
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 67,
-     "duration_hours": 165.46665954589844,
-     "long_term_avg_spills": 38.42856979370117,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 29,
-     "duration_hours": 63.23320007324219,
-     "long_term_avg_spills": 49.66666793823242,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01068",
@@ -6530,78 +816,26 @@
    "lat": 51.22257759307373,
    "lon": -2.4788410201928195,
    "watercourse": "TRIB OF MELLS STREAM",
-   "site_name": "STOKE ST MICHAEL STOKE HILL",
-   "waterbody": "Mells source to conf with Somerset Frome",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1796128800000,
-     "end": 1796136720000,
-     "rain_mm": 29.04
-    },
-    {
-     "start": 1796151480000,
-     "end": 1796151600000,
-     "rain_mm": 24.65
-    },
-    {
-     "start": 1796151720000,
-     "end": 1796156400000,
-     "rain_mm": 24.37
-    },
-    {
-     "start": 1796219040000,
-     "end": 1796224680000,
-     "rain_mm": 18.41,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796224680000,
-     "end": 1796224800000,
-     "rain_mm": 20.54
-    },
-    {
-     "start": 1796238960000,
-     "end": 1796247840000,
-     "rain_mm": 21.77
-    }
-   ],
-   "offline": [
-    {
-     "start": 1792487742045,
-     "end": 1792495844692
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 6,
-     "spill_ms": 27360000,
-     "offline_ms": 40514177
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 11,
-     "duration_hours": 81.75,
-     "long_term_avg_spills": 7.666666507720947,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 1,
-     "duration_hours": 7.40015983581543,
-     "long_term_avg_spills": 7.833333492279053,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01156",
@@ -6609,141 +843,14 @@
    "lat": 51.19204881487381,
    "lon": -2.3575510218065885,
    "watercourse": "TRIBUTARY OF RIVER FROME",
-   "site_name": "TRUDOXHILL",
-   "waterbody": "Frome - source to conf Maiden Bradley Bk",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 1,
    "events": [
-    {
-     "start": 1792561860000,
-     "end": 1792574100000,
-     "rain_mm": 18.14
-    },
-    {
-     "start": 1792707120000,
-     "end": 1792713960000,
-     "rain_mm": 15.54,
-     "end_source": "history"
-    },
-    {
-     "start": 1792716420000,
-     "end": 1792719540000,
-     "rain_mm": 15.09,
-     "end_source": "history"
-    },
-    {
-     "start": 1792719720000,
-     "end": 1792720320000,
-     "rain_mm": 15.2
-    },
-    {
-     "start": 1792732020000,
-     "end": 1792745280000,
-     "rain_mm": 15.89,
-     "end_source": "history"
-    },
-    {
-     "start": 1792745820000,
-     "end": 1792746180000,
-     "rain_mm": 17.46
-    },
-    {
-     "start": 1792846440000,
-     "end": 1792897740000,
-     "rain_mm": 7.63
-    },
-    {
-     "start": 1793009700000,
-     "end": 1793029680000,
-     "rain_mm": 6.31,
-     "end_source": "history"
-    },
-    {
-     "start": 1793030040000,
-     "end": 1793030700000,
-     "rain_mm": 9.37
-    },
-    {
-     "start": 1793083680000,
-     "end": 1793088720000,
-     "rain_mm": 15.56,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793089020000,
-     "end": 1793090220000,
-     "rain_mm": 14.17,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1793092740000,
-     "end": 1793093220000,
-     "rain_mm": 12.07
-    },
-    {
-     "start": 1794737700000,
-     "end": 1794746160000,
-     "rain_mm": 7.33,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794746160000,
-     "end": 1794748380000,
-     "rain_mm": 9.82
-    },
-    {
-     "start": 1794897480000,
-     "end": 1794914280000,
-     "rain_mm": 13.4
-    },
-    {
-     "start": 1794916140000,
-     "end": 1794916680000,
-     "rain_mm": 17.3
-    },
-    {
-     "start": 1794927360000,
-     "end": 1794931020000,
-     "rain_mm": 17.81,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1794931020000,
-     "end": 1794931680000,
-     "rain_mm": 17.92
-    },
-    {
-     "start": 1795874160000,
-     "end": 1795913400000,
-     "rain_mm": 8.19,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795913400000,
-     "end": 1795914060000,
-     "rain_mm": 21.4
-    },
-    {
-     "start": 1796067240000,
-     "end": 1796186400000,
-     "rain_mm": 6.46,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1796186400000,
-     "end": 1796191800000,
-     "rain_mm": 17.28
-    },
-    {
-     "start": 1796192340000,
-     "end": 1796296500000,
-     "rain_mm": 16.89
-    },
     {
      "start": 1797564720000,
      "end": null,
@@ -6754,29 +861,14 @@
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 24,
-     "spill_ms": 479870565,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 81,
-     "duration_hours": 843.2833251953125,
-     "long_term_avg_spills": 54,
-     "data_start_year": 2019
-    },
-    {
-     "year": 2025,
-     "spill_count": 53,
-     "duration_hours": 584.3336791992188,
-     "long_term_avg_spills": 54.66666793823242,
-     "data_start_year": 2020
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01185",
@@ -6784,46 +876,26 @@
    "lat": 51.22894219927468,
    "lon": -2.3071246234194933,
    "watercourse": "RIVER FROME",
-   "site_name": "FROME WALLBRIDGE",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
    "events": [],
-   "offline": [
-    {
-     "start": 1793367932381,
-     "end": 1793369733509
-    }
-   ],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
+     "from": 1797629753538,
+     "to": 1797629753538,
      "spills": 0,
      "spill_ms": 0,
-     "offline_ms": 1801128
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 6,
-     "duration_hours": 22.46666717529297,
-     "long_term_avg_spills": 5.5714287757873535,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 3,
-     "duration_hours": 11.433199882507324,
-     "long_term_avg_spills": 5.4285712242126465,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01187",
@@ -6831,83 +903,26 @@
    "lat": 51.17530851261497,
    "lon": -2.4109580460126705,
    "watercourse": " TRIB OF THE NUNNEY BROOK(S)",
-   "site_name": "WANSTROW",
-   "waterbody": "Nunney Bk - source to conf Mells R",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792850760000,
-     "end": 1792882080000,
-     "rain_mm": 13.78
-    },
-    {
-     "start": 1793011800000,
-     "end": 1793015700000,
-     "rain_mm": 8.27
-    },
-    {
-     "start": 1795878000000,
-     "end": 1795885860000,
-     "rain_mm": 16.65,
-     "end_source": "superseded"
-    },
-    {
-     "start": 1795885860000,
-     "end": 1795885920000,
-     "rain_mm": 20.64
-    },
-    {
-     "start": 1796084160000,
-     "end": 1796094660000,
-     "rain_mm": 11.19
-    },
-    {
-     "start": 1796111820000,
-     "end": 1796139480000,
-     "rain_mm": 16.93
-    },
-    {
-     "start": 1796215680000,
-     "end": 1796242500000,
-     "rain_mm": 15.71
-    },
-    {
-     "start": 1797567000000,
-     "end": 1797567540000,
-     "rain_mm": 0.1
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 8,
-     "spill_ms": 108660000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 27,
-     "duration_hours": 140.61666870117188,
-     "long_term_avg_spills": 16.5,
-     "data_start_year": 2021
-    },
-    {
-     "year": 2025,
-     "spill_count": 16,
-     "duration_hours": 122.93344116210938,
-     "long_term_avg_spills": 20.5,
-     "data_start_year": 2022
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01242",
@@ -6915,47 +930,26 @@
    "lat": 51.23245279901936,
    "lon": -2.321589828733902,
    "watercourse": "RIVER FROME",
-   "site_name": "FROME WESTWAY PRECINCT CAR PARK R/O",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792561560000,
-     "end": 1792561680000,
-     "rain_mm": 18.14
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 1,
-     "spill_ms": 120000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 2,
-     "duration_hours": 0.2666666805744171,
-     "long_term_avg_spills": 28.714284896850586,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 3,
-     "duration_hours": 0.16680000722408295,
-     "long_term_avg_spills": 25.285715103149414,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01243",
@@ -6963,56 +957,26 @@
    "lat": 51.32580657935782,
    "lon": -2.2808840545723057,
    "watercourse": "TRIBUTARY OF RIVER FROME",
-   "site_name": "WESTWOOD STORM TANK",
-   "waterbody": "Somerset Frome conf with Mells to conf B. Avo",
-   "overflow_type": "Storm overflow at water recycling centre after settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "When the surrounding water table is high, this overflow is known to be affected by groundwater.  At other times, the overflow discharges due to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1796214480000,
-     "end": 1796346120000,
-     "rain_mm": 12.12
-    }
-   ],
-   "offline": [
-    {
-     "start": 1790929842406,
-     "end": 1790931654384
-    },
-    {
-     "start": 1790934328706,
-     "end": 1790936129326
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 1,
-     "spill_ms": 131640000,
-     "offline_ms": 11701368
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 62,
-     "duration_hours": 1037.25,
-     "long_term_avg_spills": 30.571428298950195,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 30,
-     "duration_hours": 421.0333251953125,
-     "long_term_avg_spills": 34.85714340209961,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01245",
@@ -7020,115 +984,26 @@
    "lat": 51.23627957291062,
    "lon": -2.3262001094499616,
    "watercourse": "RIVER FROME VIA SWS",
-   "site_name": "FROME WHATCOMBE ROAD NO 20",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792560960000,
-     "end": 1792562640000,
-     "rain_mm": 14.2
-    },
-    {
-     "start": 1792848600000,
-     "end": 1792854360000,
-     "rain_mm": 10.63
-    },
-    {
-     "start": 1792862520000,
-     "end": 1792863120000,
-     "rain_mm": 25.4,
-     "source": "history",
-     "end_source": "history"
-    },
-    {
-     "start": 1792863240000,
-     "end": 1792863360000,
-     "rain_mm": 26.57,
-     "end_source": "history"
-    },
-    {
-     "start": 1792864200000,
-     "end": 1792865160000,
-     "rain_mm": 27.69
-    },
-    {
-     "start": 1792870200000,
-     "end": 1792871280000,
-     "rain_mm": 34.51
-    },
-    {
-     "start": 1794735000000,
-     "end": 1794736560000,
-     "rain_mm": 4.3
-    },
-    {
-     "start": 1794880320000,
-     "end": 1794880440000,
-     "rain_mm": 7.31
-    },
-    {
-     "start": 1794895680000,
-     "end": 1794896760000,
-     "rain_mm": 9.74
-    },
-    {
-     "start": 1794901680000,
-     "end": 1794902040000,
-     "rain_mm": 15.08
-    },
-    {
-     "start": 1795874760000,
-     "end": 1795879680000,
-     "rain_mm": 9.39
-    },
-    {
-     "start": 1796212200000,
-     "end": 1796213280000,
-     "rain_mm": 11.11
-    },
-    {
-     "start": 1796214240000,
-     "end": 1796217360000,
-     "rain_mm": 12.12
-    },
-    {
-     "start": 1797564480000,
-     "end": 1797566160000,
-     "rain_mm": 0.09
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 15,
-     "spill_ms": 24360000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 45,
-     "duration_hours": 25.066667556762695,
-     "long_term_avg_spills": 37.28571319580078,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 31,
-     "duration_hours": 10.232613563537598,
-     "long_term_avg_spills": 38,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01272",
@@ -7136,67 +1011,26 @@
    "lat": 51.16939965466654,
    "lon": -2.3642345359583516,
    "watercourse": "RIVER FROME",
-   "site_name": "WITHAM FRIARY",
-   "waterbody": "Frome - source to conf Maiden Bradley Bk",
-   "overflow_type": "Storm overflow at pumping station with settlement treatment",
-   "treatment": "Diluted and partially treated (e.g. sewage diluted by rainwater or groundwater, and settled in storage tanks prior to discharge)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788256544235,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792860960000,
-     "end": 1792885200000,
-     "rain_mm": 23.3
-    },
-    {
-     "start": 1795878720000,
-     "end": 1795904400000,
-     "rain_mm": 16.65
-    },
-    {
-     "start": 1796080560000,
-     "end": 1796164440000,
-     "rain_mm": 9.6
-    },
-    {
-     "start": 1796213400000,
-     "end": 1796266800000,
-     "rain_mm": 11.75
-    },
-    {
-     "start": 1797575880000,
-     "end": 1797587760000,
-     "rain_mm": 0.11
-    }
-   ],
+   "events": [],
    "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788256544235,
-     "to": 1797628550565,
-     "spills": 5,
-     "spill_ms": 199080000,
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 37,
-     "duration_hours": 341.75,
-     "long_term_avg_spills": 18.14285659790039,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 17,
-     "duration_hours": 163.0998992919922,
-     "long_term_avg_spills": 20.571428298950195,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   },
   {
    "id": "WXW01297",
@@ -7204,164 +1038,29 @@
    "lat": 51.237257527148465,
    "lon": -2.3287540305315617,
    "watercourse": "RIVER FROME",
-   "site_name": "FROME FARRANT ROAD NEAR YOUTH CENTRE",
-   "waterbody": "Frome (Maiden Bradley to Mells)",
-   "overflow_type": "Storm overflow on sewer network",
-   "treatment": "Diluted (sewage diluted by rainwater or groundwater)",
-   "cause": "This overflow discharges primarily in response to rainwater entering the sewer",
-   "since": 1788107728322,
+   "site_name": null,
+   "waterbody": null,
+   "overflow_type": null,
+   "treatment": null,
+   "cause": null,
+   "since": 1797629753538,
    "status": 0,
-   "events": [
-    {
-     "start": 1792560840000,
-     "end": 1792562280000,
-     "rain_mm": 14.2
-    },
-    {
-     "start": 1792849320000,
-     "end": 1792850280000,
-     "rain_mm": 10.63,
-     "end_source": "history"
-    },
-    {
-     "start": 1792850640000,
-     "end": 1792853760000,
-     "rain_mm": 13.78
-    },
-    {
-     "start": 1792870200000,
-     "end": 1792870920000,
-     "rain_mm": 34.51
-    },
-    {
-     "start": 1794735360000,
-     "end": 1794736200000,
-     "rain_mm": 4.3
-    },
-    {
-     "start": 1794895680000,
-     "end": 1794896400000,
-     "rain_mm": 9.74
-    },
-    {
-     "start": 1795874880000,
-     "end": 1795876560000,
-     "rain_mm": 9.39
-    },
-    {
-     "start": 1795877400000,
-     "end": 1795879320000,
-     "rain_mm": 14.17
-    },
-    {
-     "start": 1796212320000,
-     "end": 1796212680000,
-     "rain_mm": 11.11
-    },
-    {
-     "start": 1796214480000,
-     "end": 1796216760000,
-     "rain_mm": 12.12
-    },
-    {
-     "start": 1797564480000,
-     "end": 1797565680000,
-     "rain_mm": 0.09
-    }
-   ],
-   "offline": [
-    {
-     "start": 1797246953474,
-     "end": 1797249664064
-    }
-   ],
+   "events": [],
+   "offline": [],
    "watch_years": [
     {
      "year": 2026,
-     "from": 1788107728322,
-     "to": 1797628550565,
-     "spills": 11,
-     "spill_ms": 15240000,
-     "offline_ms": 14398031
+     "from": 1797629753538,
+     "to": 1797629753538,
+     "spills": 0,
+     "spill_ms": 0,
+     "offline_ms": 0
     }
    ],
-   "annual_returns": [
-    {
-     "year": 2024,
-     "spill_count": 40,
-     "duration_hours": 16.200000762939453,
-     "long_term_avg_spills": 35.28571319580078,
-     "data_start_year": 2018
-    },
-    {
-     "year": 2025,
-     "spill_count": 21,
-     "duration_hours": 6.833653450012207,
-     "long_term_avg_spills": 36.57143020629883,
-     "data_start_year": 2019
-    }
-   ]
+   "annual_returns": []
   }
  ],
- "swim_spots": [
-  {
-   "id": "farleigh-hungerford",
-   "name": "Farleigh Hungerford",
-   "lat": 51.31783,
-   "lon": -2.28194,
-   "recognised": true,
-   "description": "A recognised bathing spot on the Frome, sampled weekly through the season.",
-   "dashboard_url": "https://www.arcgis.com/apps/dashboards/a058553168f44f02905dd0b9dd667875",
-   "flow": {
-    "value": 1.103,
-    "measured_at": 1793610000000
-   },
-   "water_quality": [
-    {
-     "determinand": "Enterococci",
-     "result": 260,
-     "units": "Enterococci/ 100 mL",
-     "status": "03/11/2026 show good indicative water quality at this location.",
-     "sampled_at": 1793698200000
-    },
-    {
-     "determinand": "E coli",
-     "result": 600,
-     "units": "E. Coli/ 100 mL",
-     "status": "03/11/2026 show good indicative water quality at this location.",
-     "sampled_at": 1793698200000
-    },
-    {
-     "determinand": "Enterococci",
-     "result": 7500,
-     "units": "Enterococci/ 100 mL",
-     "status": "08/09/2026 show below good indicative water quality at this location.",
-     "sampled_at": 1788869700000
-    },
-    {
-     "determinand": "E coli",
-     "result": 820,
-     "units": "E. Coli/ 100 mL",
-     "status": "08/09/2026 show below good indicative water quality at this location.",
-     "sampled_at": 1788869700000
-    }
-   ]
-  },
-  {
-   "id": "tellisford-weir",
-   "name": "Tellisford Weir",
-   "lat": 51.297801,
-   "lon": -2.280823,
-   "recognised": false,
-   "description": "A popular spot on the Frome, just upstream of Farleigh Hungerford — not an officially recognised bathing water, so no water quality sampling here.",
-   "dashboard_url": null,
-   "flow": {
-    "value": 1.103,
-    "measured_at": 1793610000000
-   },
-   "water_quality": []
-  }
- ],
+ "swim_spots": [],
  "rainfall": {
   "id": "531108",
   "name": "Frome",
@@ -7371,336 +1070,11 @@
   "dry_mm": 0.25,
   "window_hours": 24,
   "latest": {
-   "ts": 1797626700000,
+   "ts": 1797628500000,
    "mm": 0
   },
-  "last_24h_mm": 0.06,
+  "last_24h_mm": 0.04,
   "days": [
-   {
-    "date": "2026-09-18",
-    "mm": 0,
-    "n": 7
-   },
-   {
-    "date": "2026-09-19",
-    "mm": 0.8,
-    "n": 95
-   },
-   {
-    "date": "2026-09-20",
-    "mm": 0.02,
-    "n": 96
-   },
-   {
-    "date": "2026-09-21",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-09-22",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-09-23",
-    "mm": 0,
-    "n": 92
-   },
-   {
-    "date": "2026-09-24",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-09-25",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-09-26",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-09-27",
-    "mm": 2.56,
-    "n": 96
-   },
-   {
-    "date": "2026-09-28",
-    "mm": 0.16,
-    "n": 96
-   },
-   {
-    "date": "2026-09-29",
-    "mm": 0.01,
-    "n": 96
-   },
-   {
-    "date": "2026-09-30",
-    "mm": 5.13,
-    "n": 95
-   },
-   {
-    "date": "2026-10-01",
-    "mm": 0.56,
-    "n": 96
-   },
-   {
-    "date": "2026-10-02",
-    "mm": 0.01,
-    "n": 96
-   },
-   {
-    "date": "2026-10-03",
-    "mm": 0.14,
-    "n": 94
-   },
-   {
-    "date": "2026-10-04",
-    "mm": 0.01,
-    "n": 96
-   },
-   {
-    "date": "2026-10-05",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-10-06",
-    "mm": 0.24,
-    "n": 96
-   },
-   {
-    "date": "2026-10-07",
-    "mm": 7.93,
-    "n": 96
-   },
-   {
-    "date": "2026-10-08",
-    "mm": 0.94,
-    "n": 96
-   },
-   {
-    "date": "2026-10-09",
-    "mm": 3.63,
-    "n": 96
-   },
-   {
-    "date": "2026-10-10",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-10-11",
-    "mm": 0.13,
-    "n": 96
-   },
-   {
-    "date": "2026-10-12",
-    "mm": 0.83,
-    "n": 96
-   },
-   {
-    "date": "2026-10-13",
-    "mm": 1.86,
-    "n": 96
-   },
-   {
-    "date": "2026-10-14",
-    "mm": 0.09,
-    "n": 96
-   },
-   {
-    "date": "2026-10-15",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-10-16",
-    "mm": 1.84,
-    "n": 96
-   },
-   {
-    "date": "2026-10-17",
-    "mm": 0.01,
-    "n": 96
-   },
-   {
-    "date": "2026-10-18",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-10-19",
-    "mm": 1.14,
-    "n": 96
-   },
-   {
-    "date": "2026-10-20",
-    "mm": 12.7,
-    "n": 96
-   },
-   {
-    "date": "2026-10-21",
-    "mm": 18.41,
-    "n": 94
-   },
-   {
-    "date": "2026-10-22",
-    "mm": 15.64,
-    "n": 95
-   },
-   {
-    "date": "2026-10-23",
-    "mm": 13.39,
-    "n": 96
-   },
-   {
-    "date": "2026-10-24",
-    "mm": 38.31,
-    "n": 96
-   },
-   {
-    "date": "2026-10-25",
-    "mm": 1.44,
-    "n": 100
-   },
-   {
-    "date": "2026-10-26",
-    "mm": 9.8,
-    "n": 96
-   },
-   {
-    "date": "2026-10-27",
-    "mm": 7.92,
-    "n": 96
-   },
-   {
-    "date": "2026-10-28",
-    "mm": 0.2,
-    "n": 96
-   },
-   {
-    "date": "2026-10-29",
-    "mm": 0.05,
-    "n": 95
-   },
-   {
-    "date": "2026-10-30",
-    "mm": 0.11,
-    "n": 96
-   },
-   {
-    "date": "2026-10-31",
-    "mm": 0,
-    "n": 95
-   },
-   {
-    "date": "2026-11-01",
-    "mm": 0.48,
-    "n": 95
-   },
-   {
-    "date": "2026-11-02",
-    "mm": 0.04,
-    "n": 96
-   },
-   {
-    "date": "2026-11-03",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-11-04",
-    "mm": 0.17,
-    "n": 96
-   },
-   {
-    "date": "2026-11-05",
-    "mm": 1.8,
-    "n": 96
-   },
-   {
-    "date": "2026-11-06",
-    "mm": 0.32,
-    "n": 96
-   },
-   {
-    "date": "2026-11-07",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-11-08",
-    "mm": 0,
-    "n": 96
-   },
-   {
-    "date": "2026-11-09",
-    "mm": 0.06,
-    "n": 96
-   },
-   {
-    "date": "2026-11-10",
-    "mm": 9.58,
-    "n": 96
-   },
-   {
-    "date": "2026-11-11",
-    "mm": 1.37,
-    "n": 95
-   },
-   {
-    "date": "2026-11-12",
-    "mm": 0.08,
-    "n": 96
-   },
-   {
-    "date": "2026-11-13",
-    "mm": 0.27,
-    "n": 96
-   },
-   {
-    "date": "2026-11-14",
-    "mm": 0.05,
-    "n": 96
-   },
-   {
-    "date": "2026-11-15",
-    "mm": 10.08,
-    "n": 96
-   },
-   {
-    "date": "2026-11-16",
-    "mm": 1.19,
-    "n": 96
-   },
-   {
-    "date": "2026-11-17",
-    "mm": 19.23,
-    "n": 96
-   },
-   {
-    "date": "2026-11-18",
-    "mm": 7.38,
-    "n": 96
-   },
-   {
-    "date": "2026-11-19",
-    "mm": 3.32,
-    "n": 95
-   },
-   {
-    "date": "2026-11-20",
-    "mm": 0.02,
-    "n": 96
-   },
-   {
-    "date": "2026-11-21",
-    "mm": 0,
-    "n": 96
-   },
    {
     "date": "2026-11-22",
     "mm": 0,
@@ -7834,7 +1208,7 @@
    {
     "date": "2026-12-18",
     "mm": 0.04,
-    "n": 83
+    "n": 85
    }
   ]
  }

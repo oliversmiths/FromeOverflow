@@ -1,5 +1,5 @@
 {
- "polled_at": 1797629753538,
+ "polled_at": 1797630365584,
  "window_days": 90,
  "place": "Frome",
  "monitors": [
@@ -22,13 +22,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 9,
+     "duration_hours": 2.4666666984558105,
+     "long_term_avg_spills": 11.428571701049805,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 6,
+     "duration_hours": 1.0997600555419922,
+     "long_term_avg_spills": 11.857142448425293,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00062",
@@ -49,13 +64,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 72,
+     "duration_hours": 175.60000610351562,
+     "long_term_avg_spills": 63.28571319580078,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 58,
+     "duration_hours": 106.76482391357422,
+     "long_term_avg_spills": 63,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00120",
@@ -76,13 +106,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 55,
+     "duration_hours": 853.7999877929688,
+     "long_term_avg_spills": 33,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 11,
+     "duration_hours": 131.5999755859375,
+     "long_term_avg_spills": 31.33333396911621,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW00307",
@@ -103,13 +148,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 59,
+     "duration_hours": 242.03334045410156,
+     "long_term_avg_spills": 33.875,
+     "data_start_year": 2017
+    },
+    {
+     "year": 2025,
+     "spill_count": 42,
+     "duration_hours": 162.23277282714844,
+     "long_term_avg_spills": 39.125,
+     "data_start_year": 2018
+    }
+   ]
   },
   {
    "id": "WXW00308",
@@ -136,13 +196,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
-     "spills": 0,
-     "spill_ms": 0,
+     "to": 1797630365584,
+     "spills": 1,
+     "spill_ms": 612046,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 98,
+     "duration_hours": 1441.5,
+     "long_term_avg_spills": 86.125,
+     "data_start_year": 2017
+    },
+    {
+     "year": 2025,
+     "spill_count": 73,
+     "duration_hours": 779.5479736328125,
+     "long_term_avg_spills": 95.25,
+     "data_start_year": 2018
+    }
+   ]
   },
   {
    "id": "WXW00333",
@@ -163,13 +238,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 35,
+     "duration_hours": 13.366666793823242,
+     "long_term_avg_spills": 28.714284896850586,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 19,
+     "duration_hours": 5.566080093383789,
+     "long_term_avg_spills": 28.14285659790039,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00340",
@@ -190,13 +280,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 60,
+     "duration_hours": 539.2279663085938,
+     "long_term_avg_spills": 38.14285659790039,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 37,
+     "duration_hours": 422.3724060058594,
+     "long_term_avg_spills": 50.66666793823242,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00369",
@@ -217,13 +322,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 16,
+     "duration_hours": 151.4647216796875,
+     "long_term_avg_spills": 8.5,
+     "data_start_year": 2023
+    },
+    {
+     "year": 2025,
+     "spill_count": 2,
+     "duration_hours": 14.740833282470703,
+     "long_term_avg_spills": 9,
+     "data_start_year": 2024
+    }
+   ]
   },
   {
    "id": "WXW00401",
@@ -244,13 +364,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 68,
+     "duration_hours": 385.2207336425781,
+     "long_term_avg_spills": 58,
+     "data_start_year": 2022
+    },
+    {
+     "year": 2025,
+     "spill_count": 46,
+     "duration_hours": 218.6750030517578,
+     "long_term_avg_spills": 63.66666793823242,
+     "data_start_year": 2023
+    }
+   ]
   },
   {
    "id": "WXW00402",
@@ -267,9 +402,9 @@
    "status": 1,
    "events": [
     {
-     "start": 1797625440000,
+     "start": 1797628620000,
      "end": null,
-     "rain_mm": 0.07
+     "rain_mm": 0.04
     }
    ],
    "offline": [],
@@ -277,13 +412,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
-     "spills": 0,
-     "spill_ms": 0,
+     "to": 1797630365584,
+     "spills": 1,
+     "spill_ms": 612046,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 61,
+     "duration_hours": 657.4166870117188,
+     "long_term_avg_spills": 65.33333587646484,
+     "data_start_year": 2022
+    },
+    {
+     "year": 2025,
+     "spill_count": 46,
+     "duration_hours": 366.1867980957031,
+     "long_term_avg_spills": 68,
+     "data_start_year": 2023
+    }
+   ]
   },
   {
    "id": "WXW00420",
@@ -304,13 +454,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 5,
+     "duration_hours": 0.46666666865348816,
+     "long_term_avg_spills": 16.85714340209961,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 13,
+     "duration_hours": 0.566373348236084,
+     "long_term_avg_spills": 15.428571701049805,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00453",
@@ -331,13 +496,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 2,
+     "duration_hours": 3.816666603088379,
+     "long_term_avg_spills": 7.833333492279053,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 0,
+     "duration_hours": 0,
+     "long_term_avg_spills": 7.833333492279053,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW00454",
@@ -358,13 +538,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 43,
+     "duration_hours": 153.1999969482422,
+     "long_term_avg_spills": 23.33333396911621,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 22,
+     "duration_hours": 60.09965515136719,
+     "long_term_avg_spills": 27,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW00490",
@@ -385,13 +580,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 65,
+     "duration_hours": 990.433349609375,
+     "long_term_avg_spills": 33.42856979370117,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 19,
+     "duration_hours": 95.11642456054688,
+     "long_term_avg_spills": 36.14285659790039,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00596",
@@ -412,13 +622,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 55,
+     "duration_hours": 198.5,
+     "long_term_avg_spills": 41.42856979370117,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 26,
+     "duration_hours": 76.88391876220703,
+     "long_term_avg_spills": 40.57143020629883,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00654",
@@ -439,13 +664,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 69,
+     "duration_hours": 154,
+     "long_term_avg_spills": 61.57143020629883,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 58,
+     "duration_hours": 81.19845581054688,
+     "long_term_avg_spills": 61.57143020629883,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00693",
@@ -466,13 +706,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 0,
+     "duration_hours": 0,
+     "long_term_avg_spills": 0,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 0,
+     "duration_hours": 0,
+     "long_term_avg_spills": 0,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW00709",
@@ -493,13 +748,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 4,
+     "duration_hours": 23.850000381469727,
+     "long_term_avg_spills": 2.2857143878936768,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 0,
+     "duration_hours": 0,
+     "long_term_avg_spills": 2.2857143878936768,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00710",
@@ -520,13 +790,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 2,
+     "duration_hours": 23.299999237060547,
+     "long_term_avg_spills": 13.875,
+     "data_start_year": 2017
+    },
+    {
+     "year": 2025,
+     "spill_count": 0,
+     "duration_hours": 0,
+     "long_term_avg_spills": 14.714285850524902,
+     "data_start_year": 2018
+    }
+   ]
   },
   {
    "id": "WXW00711",
@@ -547,13 +832,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 35,
+     "duration_hours": 10.566666603088379,
+     "long_term_avg_spills": 19.5,
+     "data_start_year": 2017
+    },
+    {
+     "year": 2025,
+     "spill_count": 17,
+     "duration_hours": 4.332666873931885,
+     "long_term_avg_spills": 21.5,
+     "data_start_year": 2018
+    }
+   ]
   },
   {
    "id": "WXW00788",
@@ -574,13 +874,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 16,
+     "duration_hours": 81,
+     "long_term_avg_spills": 6.666666507720947,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 4,
+     "duration_hours": 13.666720390319824,
+     "long_term_avg_spills": 7.199999809265137,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW00805",
@@ -601,13 +916,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 5,
+     "duration_hours": 1.3666666746139526,
+     "long_term_avg_spills": 8.142857551574707,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 4,
+     "duration_hours": 0.6333333253860474,
+     "long_term_avg_spills": 6.4285712242126465,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00816",
@@ -634,13 +964,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
-     "spills": 0,
-     "spill_ms": 0,
+     "to": 1797630365584,
+     "spills": 1,
+     "spill_ms": 612046,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 81,
+     "duration_hours": 1245.25,
+     "long_term_avg_spills": 62.16666793823242,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 77,
+     "duration_hours": 1382.8017578125,
+     "long_term_avg_spills": 72,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW00818",
@@ -661,13 +1006,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 23,
+     "duration_hours": 214.8385772705078,
+     "long_term_avg_spills": 8.833333015441895,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 5,
+     "duration_hours": 30.33363151550293,
+     "long_term_avg_spills": 9.5,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW00880",
@@ -688,13 +1048,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 19,
+     "duration_hours": 5.266666889190674,
+     "long_term_avg_spills": 17,
+     "data_start_year": 2023
+    },
+    {
+     "year": 2025,
+     "spill_count": 17,
+     "duration_hours": 2.1655466556549072,
+     "long_term_avg_spills": 18,
+     "data_start_year": 2024
+    }
+   ]
   },
   {
    "id": "WXW00934",
@@ -715,13 +1090,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 5,
+     "duration_hours": 8.033333778381348,
+     "long_term_avg_spills": 17.14285659790039,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 2,
+     "duration_hours": 2.1998932361602783,
+     "long_term_avg_spills": 13.857142448425293,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00935",
@@ -742,13 +1132,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 5,
+     "duration_hours": 30.100000381469727,
+     "long_term_avg_spills": 3.5714285373687744,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 3,
+     "duration_hours": 7.066693305969238,
+     "long_term_avg_spills": 4,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW00936",
@@ -775,13 +1180,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
-     "spills": 0,
-     "spill_ms": 0,
+     "to": 1797630365584,
+     "spills": 1,
+     "spill_ms": 612046,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 82,
+     "duration_hours": 1146.7781982421875,
+     "long_term_avg_spills": 46.88888931274414,
+     "data_start_year": 2016
+    },
+    {
+     "year": 2025,
+     "spill_count": 39,
+     "duration_hours": 522.283447265625,
+     "long_term_avg_spills": 65.85713958740234,
+     "data_start_year": 2017
+    }
+   ]
   },
   {
    "id": "WXW00979",
@@ -802,13 +1222,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 67,
+     "duration_hours": 165.46665954589844,
+     "long_term_avg_spills": 38.42856979370117,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 29,
+     "duration_hours": 63.23320007324219,
+     "long_term_avg_spills": 49.66666793823242,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW01068",
@@ -829,13 +1264,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 11,
+     "duration_hours": 81.75,
+     "long_term_avg_spills": 7.666666507720947,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 1,
+     "duration_hours": 7.40015983581543,
+     "long_term_avg_spills": 7.833333492279053,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW01156",
@@ -862,13 +1312,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
-     "spills": 0,
-     "spill_ms": 0,
+     "to": 1797630365584,
+     "spills": 1,
+     "spill_ms": 612046,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 81,
+     "duration_hours": 843.2833251953125,
+     "long_term_avg_spills": 54,
+     "data_start_year": 2019
+    },
+    {
+     "year": 2025,
+     "spill_count": 53,
+     "duration_hours": 584.3336791992188,
+     "long_term_avg_spills": 54.66666793823242,
+     "data_start_year": 2020
+    }
+   ]
   },
   {
    "id": "WXW01185",
@@ -889,13 +1354,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 6,
+     "duration_hours": 22.46666717529297,
+     "long_term_avg_spills": 5.5714287757873535,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 3,
+     "duration_hours": 11.433199882507324,
+     "long_term_avg_spills": 5.4285712242126465,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW01187",
@@ -916,13 +1396,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 27,
+     "duration_hours": 140.61666870117188,
+     "long_term_avg_spills": 16.5,
+     "data_start_year": 2021
+    },
+    {
+     "year": 2025,
+     "spill_count": 16,
+     "duration_hours": 122.93344116210938,
+     "long_term_avg_spills": 20.5,
+     "data_start_year": 2022
+    }
+   ]
   },
   {
    "id": "WXW01242",
@@ -943,13 +1438,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 2,
+     "duration_hours": 0.2666666805744171,
+     "long_term_avg_spills": 28.714284896850586,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 3,
+     "duration_hours": 0.16680000722408295,
+     "long_term_avg_spills": 25.285715103149414,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW01243",
@@ -970,13 +1480,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 62,
+     "duration_hours": 1037.25,
+     "long_term_avg_spills": 30.571428298950195,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 30,
+     "duration_hours": 421.0333251953125,
+     "long_term_avg_spills": 34.85714340209961,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW01245",
@@ -997,13 +1522,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 45,
+     "duration_hours": 25.066667556762695,
+     "long_term_avg_spills": 37.28571319580078,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 31,
+     "duration_hours": 10.232613563537598,
+     "long_term_avg_spills": 38,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW01272",
@@ -1024,13 +1564,28 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 37,
+     "duration_hours": 341.75,
+     "long_term_avg_spills": 18.14285659790039,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 17,
+     "duration_hours": 163.0998992919922,
+     "long_term_avg_spills": 20.571428298950195,
+     "data_start_year": 2019
+    }
+   ]
   },
   {
    "id": "WXW01297",
@@ -1051,16 +1606,75 @@
     {
      "year": 2026,
      "from": 1797629753538,
-     "to": 1797629753538,
+     "to": 1797630365584,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
     }
    ],
-   "annual_returns": []
+   "annual_returns": [
+    {
+     "year": 2024,
+     "spill_count": 40,
+     "duration_hours": 16.200000762939453,
+     "long_term_avg_spills": 35.28571319580078,
+     "data_start_year": 2018
+    },
+    {
+     "year": 2025,
+     "spill_count": 21,
+     "duration_hours": 6.833653450012207,
+     "long_term_avg_spills": 36.57143020629883,
+     "data_start_year": 2019
+    }
+   ]
   }
  ],
- "swim_spots": [],
+ "swim_spots": [
+  {
+   "id": "farleigh-hungerford",
+   "name": "Farleigh Hungerford",
+   "lat": 51.31783,
+   "lon": -2.28194,
+   "recognised": true,
+   "description": "A recognised bathing spot on the Frome, sampled weekly through the season.",
+   "dashboard_url": "https://www.arcgis.com/apps/dashboards/a058553168f44f02905dd0b9dd667875",
+   "flow": {
+    "value": 1.103,
+    "measured_at": 1793610000000
+   },
+   "water_quality": [
+    {
+     "determinand": "Enterococci",
+     "result": 260,
+     "units": "Enterococci/ 100 mL",
+     "status": "03/11/2026 show good indicative water quality at this location.",
+     "sampled_at": 1793698200000
+    },
+    {
+     "determinand": "E coli",
+     "result": 600,
+     "units": "E. Coli/ 100 mL",
+     "status": "03/11/2026 show good indicative water quality at this location.",
+     "sampled_at": 1793698200000
+    }
+   ]
+  },
+  {
+   "id": "tellisford-weir",
+   "name": "Tellisford Weir",
+   "lat": 51.297801,
+   "lon": -2.280823,
+   "recognised": false,
+   "description": "A popular spot on the Frome, just upstream of Farleigh Hungerford — not an officially recognised bathing water, so no water quality sampling here.",
+   "dashboard_url": null,
+   "flow": {
+    "value": 1.103,
+    "measured_at": 1793610000000
+   },
+   "water_quality": []
+  }
+ ],
  "rainfall": {
   "id": "531108",
   "name": "Frome",

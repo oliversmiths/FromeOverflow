@@ -158,6 +158,15 @@ export const RAIN_METHOD = 1;
 const MIN_RAIN_COVERAGE = 0.9;
 
 /**
+ * The gauge fault (from `data.rainfall.faults`, hand-kept in poll.js) that
+ * covers `ms`, or null. poll.js has already withheld the readings inside one;
+ * this is only so the page can say why they're missing.
+ */
+export function gaugeFaultAt(faults, ms) {
+  return (faults ?? []).find((f) => ms >= f.from && (f.to == null || ms < f.to)) ?? null;
+}
+
+/**
  * Rain in the window before `startMs`, from sorted readings `[{ ts, mm }]`
  * (ts = end of each 15-minute period, epoch ms). Returns `{ mm, n }`, or null
  * when the readings don't cover the window well enough to say anything.

@@ -696,6 +696,27 @@ function store(db, rows, polledAt) {
 // The one gauge rainfall is judged against; see scripts/fetch-rainfall.js.
 const RAIN_STATION = { id: '531108', name: 'Frome', lat: 51.2375, lon: -2.3258 };
 
+// Spells when the gauge's readings can't be trusted, hand-kept like PIN_TO_IDS.
+// Readings inside one are left out of the export only -- every reading stays in
+// the `rainfall` table -- so a spill whose 24h window they cover falls below
+// rainBefore's coverage floor and gets no verdict ("unknown", never "dry"), the
+// day bars become "Gauge fault" and last_24h_mm goes null. `to: null` = still
+// faulty: set it, as epoch ms, once the gauge reads in line with its neighbours.
+// Published as rainfall.faults so the page can say why the readings are missing.
+const GAUGE_FAULTS = [
+  {
+    from: Date.UTC(2026, 11, 14), // 00:00 on 14 Dec, UK and UTC alike in winter
+    to: null,
+    // First sign: a lone 0.3 mm at 09:30 on 14 Dec with every neighbour dry.
+    // From 16 Dec it caught a few percent of the rain: 0.21 / 0.36 / 1.13 mm on
+    // 16, 18 and 19 Dec while the nine nearest EA gauges (7-16 km) recorded
+    // 9-14 / 13-23 / 5-14 mm, and ~20 monitors started spilling at 03:00-04:30
+    // on 18 Dec with 0.01 mm at the gauge. Looks like a blocked funnel.
+    note: 'Reading far less rain than the gauges around it',
+  },
+];
+const inGaugeFault = (ts) => GAUGE_FAULTS.some((f) => ts >= f.from && (f.to == null || ts < f.to));
+
 // How long the gauge can go without a reading before "the last 24h" stops being true.
 const RAIN_STALE_MS = 3 * HOUR;
 
@@ -824,9 +845,12 @@ async function exportJson(db, rows, polledAt) {
     WHERE m.last_seen >= ? AND (e.end_ms IS NULL OR e.end_ms >= MAX(?, COALESCE(m.first_seen, 0)))`)
     .get(polledAt - 7 * DAY, cutoff)?.start;
   const rainFrom = Math.min(cutoff, earliestEvent ?? cutoff) - DRY_WINDOW_HOURS * HOUR;
+  // A reading stamped at a fault's `from` covers the 15 minutes before it, so
+  // it's judged by its period's start.
   const rainReadings = db
     .prepare('SELECT ts_ms AS ts, mm FROM rainfall WHERE station_id = ? AND ts_ms >= ? ORDER BY ts_ms')
-    .all(RAIN_STATION.id, rainFrom);
+    .all(RAIN_STATION.id, rainFrom)
+    .filter((r) => !inGaugeFault(r.ts - 15 * MINUTE));
   const rainfall = {
     ...RAIN_STATION,
     method: RAIN_METHOD,
@@ -843,6 +867,7 @@ async function exportJson(db, rows, polledAt) {
       return round2(rainBefore(rainReadings, latest.ts)?.mm ?? null);
     })(),
     days: dailyRain(rainReadings.filter((r) => r.ts > cutoff)),
+    faults: GAUGE_FAULTS.filter((f) => f.to == null || f.to > rainFrom),
   };
 
   // Only publish monitors the filter has matched recently. A monitor that drops

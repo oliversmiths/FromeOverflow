@@ -14,7 +14,7 @@
 
 import {
   DAY, HOUR, annualHistory, avgAnnualDurationMs, dayCells, dayKey, fmtAnnualReturn,
-  fmtDate, fmtDuration, fmtRain, fmtSpillSpan, fmtWhen, mapStatusOf, offlineMs,
+  fmtDate, gaugeFaultAt, fmtDuration, fmtRain, fmtSpillSpan, fmtWhen, mapStatusOf, offlineMs,
   rankByAvgDuration, rankByAvgSpills, rankByRecent, rankByTotal, spillWeather, windowPhrase,
 } from './format.js';
 
@@ -246,7 +246,8 @@ export function setCardsView(container, view) {
  * `data.rainfall`), not per monitor: there is only one gauge, so repeating the
  * same row on every card would be noise. Bar height is the day's total against
  * a scale that never drops below `MIN_SCALE_MM`, so a drizzly week doesn't look
- * like a storm. Days without gauge data stay empty — absence, not zero.
+ * like a storm. Days without gauge data stay empty — absence, not zero — and
+ * days inside a known gauge fault say so, rather than "no data".
  */
 const MIN_SCALE_MM = 10;
 
@@ -276,6 +277,8 @@ export function renderRainStrip(container, data) {
   const meta = document.createElement('p');
   meta.className = 'o-meta';
   meta.textContent = `${fmtRain(total)} in ${rain.days.length} days of readings`;
+  const fault = (rain.faults ?? []).find((f) => f.to == null);
+  if (fault) meta.textContent += ` · withheld since ${fmtDate(fault.from)}: gauge fault`;
 
   const strip = document.createElement('div');
   strip.className = 'o-strip o-rainstrip';
@@ -300,8 +303,10 @@ export function renderRainStrip(container, data) {
       if (day.n < 90) col.dataset.tipNote = 'Incomplete day';
     } else {
       col.classList.add('o-rainday--nodata');
-      col.dataset.tipStatus = 'No gauge data';
+      const f = gaugeFaultAt(rain.faults, cell.start);
+      col.dataset.tipStatus = f ? 'Gauge fault' : 'No gauge data';
       col.dataset.tipState = 'nodata';
+      if (f) col.dataset.tipNote = `${f.note}. Readings withheld.`;
     }
     strip.append(col);
   }

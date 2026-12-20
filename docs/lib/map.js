@@ -449,9 +449,14 @@ function gaugePopup(gauge, now, onSeeInTimeline) {
   const f = document.createElement('p');
   f.className = 'pop-last';
   const mm = gauge.last_24h_mm;
-  f.textContent = mm != null
-    ? (mm === 0 ? 'No rain in the last 24h.' : `${fmtRain(mm)} rain in the last 24h.`)
-    : gauge.latest ? `Last reading ${fmtWhen(gauge.latest.ts, now)}.` : 'No recent reading.';
+  // An open fault outranks "last reading 6d ago": the gauge is still sending,
+  // its readings are just withheld (poll.js GAUGE_FAULTS).
+  const fault = (gauge.faults ?? []).find((x) => x.to == null);
+  f.textContent = fault
+    ? `${fault.note}, so its readings since ${fmtDate(fault.from)} aren’t used.`
+    : mm != null
+      ? (mm === 0 ? 'No rain in the last 24h.' : `${fmtRain(mm)} rain in the last 24h.`)
+      : gauge.latest ? `Last reading ${fmtWhen(gauge.latest.ts, now)}.` : 'No recent reading.';
   el.append(h, f);
 
   const badge = document.createElement('p');
@@ -480,7 +485,8 @@ function gaugePopup(gauge, now, onSeeInTimeline) {
   d.append(
     'The Environment Agency’s rain gauge at Frome sewage treatment works, read every 15 minutes ' +
     '(see ', link, '). A spill is flagged as beginning after no rain when this gauge recorded ' +
-    `${DRY_RAIN_MM} mm or less in the ${DRY_WINDOW_HOURS} hours before it started.`);
+    `${DRY_RAIN_MM} mm or less in the ${DRY_WINDOW_HOURS} hours before it started.` +
+    (fault ? ' While its readings are withheld, no spill is called either way.' : ''));
   el.append(d);
 
   // Same pair as a monitor's popup: Share, then the way back to the timeline —

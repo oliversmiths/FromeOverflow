@@ -221,7 +221,18 @@ Wessex ArcGIS feed ──▶ poll.js ──▶ overflows.db (node:sqlite)
   (and a `rainfall` block: station, method constants, latest reading, 90 days of
   UK-calendar-day totals `{date, mm, n}`), and the page derives the verdict via
   `spillWeather`. Retuning the rule therefore republishes every past spill on
-  the next poll. Bump `RAIN_METHOD` when it changes. Copy must stay
+  the next poll. Bump `RAIN_METHOD` when it changes. **A gauge can fail
+  without going quiet**: from 14 Dec 2026 531108 kept sending all 96 readings
+  a day but caught a few percent of the rain (0.36 mm on 18 Dec against 13-23
+  mm at its nine nearest EA gauges), which flagged ~70 storm spills as dry.
+  `GAUGE_FAULTS` in poll.js (hand-kept, `{from, to, note}`, `to: null` =
+  ongoing) withholds readings inside a fault *at export only* — the table keeps
+  them — so those spills fall below the coverage floor and get no verdict,
+  `last_24h_mm` goes null, and the faults are published as `rainfall.faults`
+  for the rain strip ("Gauge fault" days, `gaugeFaultAt` in format.js) and the
+  gauge popup. Close a fault by setting `to` once the gauge agrees with its
+  neighbours again (EA flood-monitoring `/id/stations?parameter=rainfall&lat=
+  51.2375&long=-2.3258&dist=20`). Copy must stay
   "indicates, not proves": one gauge, can miss a shower, groundwater, and
   compliance depends on flow data we don't have. UI: `cards.js`
   `renderRainStrip` (a borderless weir-blue card above the list, white bars,

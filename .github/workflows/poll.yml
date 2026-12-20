@@ -24,7 +24,15 @@ jobs:
   poll:
     runs-on: ubuntu-latest
     steps:
+      # The branch as it is when the job starts, not the commit it was
+      # triggered at. A run that waits (GitHub's queue, or behind the fallback
+      # schedule firing seconds before cron-job.org) would otherwise start from
+      # a main that's missing the readings committed meanwhile, and its rebase
+      # then conflicts on docs/data.json: five runs failed that way between
+      # 13 and 20 Dec 2026, each dropping its reading.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
@@ -188,13 +196,18 @@ jobs:
           git diff --staged --quiet && { echo "Nothing changed."; exit 0; }
           git commit -m "Reading at $(date -u +'%Y-%m-%d %H:%M') UTC"
 
-          # A manual push can land between checkout and push. The reading only
-          # touches docs/data.json and archive/, which hand commits never do, so
-          # a rebase onto origin is always clean — just retry the race.
+          # A push can still land between checkout and push. Hand commits never
+          # touch docs/data.json or archive/, so they rebase cleanly. Another
+          # reading can, and then this run's files win (-X theirs: in a rebase,
+          # "theirs" is the commit being replayed, i.e. ours). Runs take turns
+          # (concurrency: poll), so the one publishing holds the newest
+          # database, and both files are rebuilt whole from it. A failed attempt
+          # can leave a rebase half-done, which would sink every retry: abort it.
           for attempt in 1 2 3 4 5; do
-            if git pull --rebase origin "${GITHUB_REF_NAME}" && git push; then
+            if git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push; then
               exit 0
             fi
+            git rebase --abort 2>/dev/null || true
             echo "push attempt $attempt lost the race, retrying…"
             sleep $((RANDOM % 8 + 3))
           done

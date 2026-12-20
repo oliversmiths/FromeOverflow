@@ -7,6 +7,11 @@ on:
     # workflow_dispatch API every 15 min for the real cadence (see SETUP.md).
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:          # external trigger + "run by hand" from the Actions tab
+    inputs:
+      fresh_db:
+        description: "Start a brand-new database if the db branch doesn't exist (first run of a fork only)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,13 +35,53 @@ jobs:
       # which grew .git without bound. The branch is force-pushed to a single
       # commit each poll, so it never accumulates history.
       - name: Restore the database
+        env:
+          FRESH_DB: ${{ inputs.fresh_db }}
         run: |
-          if git fetch --depth=1 --quiet origin db 2>/dev/null; then
-            git show FETCH_HEAD:overflows.db > overflows.db
-            echo "Restored $(du -h overflows.db | cut -f1) from the db branch."
-          else
-            echo "::warning::No db branch — poll.js will start a fresh database."
+          # Ask whether the branch exists before fetching it. A failed fetch is
+          # NOT "no branch": on 2026-12-18 a fetch hung for 5 minutes, this step
+          # read the failure as a missing branch, and the run force-pushed an
+          # empty database over three and a half months of record. ls-remote
+          # exits 2 only when the remote answered and has no such ref.
+          rc=1
+          for attempt in 1 2 3; do
+            timeout 60 git ls-remote --exit-code --heads origin db >/dev/null && { rc=0; break; }
+            rc=$?
+            [ "$rc" -eq 2 ] && break
+            echo "ls-remote attempt $attempt failed (exit $rc), retrying…"
+            sleep 15
+          done
+
+          if [ "$rc" -eq 2 ]; then
+            # Only ever on a fork's first run, and only when asked for by hand.
+            if [ "$FRESH_DB" = "true" ]; then
+              echo "::warning::No db branch — poll.js will start a fresh database (fresh_db requested)."
+              exit 0
+            fi
+            echo "::error::No db branch on origin. Refusing to start a fresh database unless run by hand with fresh_db: true."
+            exit 1
+          elif [ "$rc" -ne 0 ]; then
+            echo "::error::Could not reach origin to look for the db branch (exit $rc). Stopping rather than risk starting fresh."
+            exit 1
           fi
+
+          for attempt in 1 2 3; do
+            timeout 180 git fetch --depth=1 --quiet origin db && break
+            [ "$attempt" -eq 3 ] && { echo "::error::The db branch exists but could not be fetched. Stopping."; exit 1; }
+            echo "fetch attempt $attempt failed, retrying…"
+            sleep 15
+          done
+          git show FETCH_HEAD:overflows.db > overflows.db
+          check=$(sqlite3 overflows.db "PRAGMA quick_check;")
+          [ "$check" = "ok" ] || { echo "::error::Restored database failed quick_check: $check"; exit 1; }
+
+          # The baseline the "Check the database didn't shrink" step compares to.
+          sqlite3 -separator ' ' overflows.db "SELECT
+              (SELECT COUNT(*) FROM monitors),
+              (SELECT COALESCE(MIN(first_seen), 0) FROM monitors),
+              (SELECT COUNT(*) FROM events),
+              (SELECT COUNT(*) FROM rainfall);" > "$RUNNER_TEMP/db-baseline"
+          echo "Restored $(du -h overflows.db | cut -f1) from the db branch (monitors, first_seen, events, rainfall: $(cat "$RUNNER_TEMP/db-baseline"))."
 
       # Before the poll, not after: poll.js reads the rainfall table when it
       # writes data.json, so a spill that has just started is judged against
@@ -109,6 +154,31 @@ jobs:
               | gzip -9 > "$week"
             echo "Wrote $week ($(du -h "$week" | cut -f1))"
           fi
+
+      # Last line of defence before anything is published: never let a run
+      # replace the record with a smaller one. Nothing in poll.js or scripts/
+      # removes monitors or rainfall, or moves first_seen later; migrate's
+      # one-off repairs can fold a few events, hence the 10% allowance.
+      # (Offline spells are left out: migrate can legitimately join many
+      # fragments into one.) Skipped only on a deliberate fresh start.
+      - name: Check the database didn't shrink
+        run: |
+          [ -s "$RUNNER_TEMP/db-baseline" ] || { echo "No baseline (fresh database), skipping."; exit 0; }
+          read b_mon b_first b_ev b_rain < "$RUNNER_TEMP/db-baseline"
+          read n_mon n_first n_ev n_rain < <(sqlite3 -separator ' ' overflows.db "SELECT
+              (SELECT COUNT(*) FROM monitors),
+              (SELECT COALESCE(MIN(first_seen), 0) FROM monitors),
+              (SELECT COUNT(*) FROM events),
+              (SELECT COUNT(*) FROM rainfall);")
+          echo "before: monitors $b_mon, first_seen $b_first, events $b_ev, rainfall $b_rain"
+          echo "after:  monitors $n_mon, first_seen $n_first, events $n_ev, rainfall $n_rain"
+          fail=0
+          [ "$n_mon" -ge "$b_mon" ]               || { echo "::error::monitors fell from $b_mon to $n_mon"; fail=1; }
+          [ "$b_first" -eq 0 ] || [ "$n_first" -le "$b_first" ] \
+                                                  || { echo "::error::earliest first_seen moved later ($b_first → $n_first)"; fail=1; }
+          [ $(( n_ev * 10 )) -ge $(( b_ev * 9 )) ] || { echo "::error::events fell from $b_ev to $n_ev"; fail=1; }
+          [ "$n_rain" -ge "$b_rain" ]             || { echo "::error::rainfall fell from $b_rain to $n_rain"; fail=1; }
+          [ "$fail" -eq 0 ] || { echo "::error::Not publishing: the database looks like it lost data."; exit 1; }
 
       - name: Publish the reading to main
         run: |

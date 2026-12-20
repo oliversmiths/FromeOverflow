@@ -132,9 +132,13 @@ authorise. Let it.
 Go to your new repo on github.com → **Actions** tab. GitHub will say workflows
 are disabled on a new repo; click the button to enable them.
 
-Then: **Poll storm overflows** in the left list → **Run workflow** → **Run
-workflow**. This triggers it by hand so you don't wait 15 minutes to find out if
-it works.
+Then: **Poll storm overflows** in the left list → **Run workflow**, tick
+**Start a brand-new database**, → **Run workflow**. This triggers it by hand so
+you don't wait 15 minutes to find out if it works. The tick is needed on this
+first run only: there is no `db` branch yet, and the workflow refuses to start
+an empty database unless asked to, because a run that couldn't reach the branch
+once did exactly that and wiped the record. Every later run restores the branch,
+and stops rather than publish if that fails or the database comes back smaller.
 
 Give it a minute, then refresh. Green tick means it ran. Click into it to see
 the same output you saw locally.

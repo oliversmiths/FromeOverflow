@@ -1,5 +1,5 @@
 {
- "polled_at": 1797801346377,
+ "polled_at": 1797802257564,
  "window_days": 90,
  "place": "Frome",
  "monitors": [
@@ -20,7 +20,7 @@
     {
      "start": 1797564480000,
      "end": 1797565200000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -37,7 +37,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 1,
      "spill_ms": 720000,
      "offline_ms": 1644315209
@@ -239,32 +239,32 @@
     {
      "start": 1797418680000,
      "end": 1797421440000,
-     "rain_mm": 0.34
+     "rain_mm": null
     },
     {
      "start": 1797560400000,
      "end": 1797561480000,
-     "rain_mm": 0.09
+     "rain_mm": null
     },
     {
      "start": 1797564000000,
      "end": 1797568800000,
-     "rain_mm": 0.09
+     "rain_mm": null
     },
     {
      "start": 1797636840000,
      "end": 1797638280000,
-     "rain_mm": 0.34
+     "rain_mm": null
     },
     {
      "start": 1797645240000,
      "end": 1797647280000,
-     "rain_mm": 0.55
+     "rain_mm": null
     },
     {
      "start": 1797697560000,
      "end": 1797699720000,
-     "rain_mm": 1.37
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -277,7 +277,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 38,
      "spill_ms": 153720000,
      "offline_ms": 51252353
@@ -352,7 +352,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 4,
      "spill_ms": 20880000,
      "offline_ms": 27931015
@@ -804,77 +804,77 @@
     {
      "start": 1797418080000,
      "end": 1797418200000,
-     "rain_mm": 0.34
+     "rain_mm": null
     },
     {
      "start": 1797563040000,
      "end": 1797571680000,
-     "rain_mm": 0.09,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797571680000,
      "end": 1797571920000,
-     "rain_mm": 0.11
+     "rain_mm": null
     },
     {
      "start": 1797601680000,
      "end": 1797601800000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797603600000,
      "end": 1797603960000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797636480000,
      "end": 1797637080000,
-     "rain_mm": 0.31,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797637080000,
      "end": 1797637680000,
-     "rain_mm": 0.34
+     "rain_mm": null
     },
     {
      "start": 1797647400000,
      "end": 1797651360000,
-     "rain_mm": 0.68,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797651360000,
      "end": 1797654480000,
-     "rain_mm": 0.81,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797654480000,
      "end": 1797654960000,
-     "rain_mm": 0.95
+     "rain_mm": null
     },
     {
      "start": 1797698760000,
      "end": 1797701280000,
-     "rain_mm": 1.4,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797701280000,
      "end": 1797701760000,
-     "rain_mm": 1.42
+     "rain_mm": null
     },
     {
      "start": 1797705360000,
      "end": 1797705600000,
-     "rain_mm": 1.46
+     "rain_mm": null
     },
     {
      "start": 1797707280000,
      "end": 1797707400000,
-     "rain_mm": 1.46
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -887,7 +887,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 92,
      "spill_ms": 229800000,
      "offline_ms": 8122721
@@ -1156,73 +1156,73 @@
     {
      "start": 1797423300000,
      "end": 1797455760000,
-     "rain_mm": 0.16,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797455760000,
      "end": 1797456600000,
-     "rain_mm": 0.22
+     "rain_mm": null
     },
     {
      "start": 1797564180000,
      "end": 1797781860000,
-     "rain_mm": 0.09,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797781860000,
      "end": 1797782700000,
-     "rain_mm": 0.32,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797782700000,
      "end": 1797785820000,
-     "rain_mm": 0.3,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797785820000,
      "end": 1797788700000,
-     "rain_mm": 0.26,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797788700000,
      "end": 1797789060000,
-     "rain_mm": 0.25
+     "rain_mm": null
     },
     {
      "start": 1797790320000,
      "end": 1797791040000,
-     "rain_mm": 0.25
+     "rain_mm": null
     },
     {
      "start": 1797792120000,
      "end": 1797792180000,
-     "rain_mm": 0.27
+     "rain_mm": null
     },
     {
      "start": 1797793500000,
      "end": 1797795720000,
-     "rain_mm": 0.27
+     "rain_mm": null
     },
     {
      "start": 1797795780000,
      "end": 1797795840000,
-     "rain_mm": 0.27
+     "rain_mm": null
     },
     {
      "start": 1797796860000,
      "end": 1797798000000,
-     "rain_mm": 0.27,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797798000000,
      "end": 1797798060000,
-     "rain_mm": 0.27
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -1235,7 +1235,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 56,
      "spill_ms": 1161180000,
      "offline_ms": 8122721
@@ -1315,12 +1315,12 @@
     {
      "start": 1797564480000,
      "end": 1797564720000,
-     "rain_mm": 0.09
+     "rain_mm": null
     },
     {
      "start": 1797565080000,
      "end": 1797565680000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -1328,7 +1328,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 10,
      "spill_ms": 10440000,
      "offline_ms": 0
@@ -1975,139 +1975,139 @@
     {
      "start": 1797568020000,
      "end": 1797569220000,
-     "rain_mm": 0.11
+     "rain_mm": null
     },
     {
      "start": 1797652320000,
      "end": 1797653340000,
-     "rain_mm": 0.86
+     "rain_mm": null
     },
     {
      "start": 1797658020000,
      "end": 1797659040000,
-     "rain_mm": 1.02
+     "rain_mm": null
     },
     {
      "start": 1797663300000,
      "end": 1797664260000,
-     "rain_mm": 1.04
+     "rain_mm": null
     },
     {
      "start": 1797667680000,
      "end": 1797668700000,
-     "rain_mm": 1.05
+     "rain_mm": null
     },
     {
      "start": 1797671760000,
      "end": 1797672840000,
-     "rain_mm": 1.16
+     "rain_mm": null
     },
     {
      "start": 1797675840000,
      "end": 1797677040000,
-     "rain_mm": 1.16
+     "rain_mm": null
     },
     {
      "start": 1797680460000,
      "end": 1797681660000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797686400000,
      "end": 1797687540000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797692520000,
      "end": 1797693780000,
-     "rain_mm": 1.28
+     "rain_mm": null
     },
     {
      "start": 1797698100000,
      "end": 1797700200000,
-     "rain_mm": 1.4,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797700200000,
      "end": 1797702060000,
-     "rain_mm": 1.41,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797702060000,
      "end": 1797703380000,
-     "rain_mm": 1.45
+     "rain_mm": null
     },
     {
      "start": 1797704280000,
      "end": 1797705540000,
-     "rain_mm": 1.46
+     "rain_mm": null
     },
     {
      "start": 1797706620000,
      "end": 1797707820000,
-     "rain_mm": 1.46
+     "rain_mm": null
     },
     {
      "start": 1797709380000,
      "end": 1797710640000,
-     "rain_mm": 1.46
+     "rain_mm": null
     },
     {
      "start": 1797712320000,
      "end": 1797713520000,
-     "rain_mm": 1.45
+     "rain_mm": null
     },
     {
      "start": 1797714900000,
      "end": 1797716160000,
-     "rain_mm": 1.45
+     "rain_mm": null
     },
     {
      "start": 1797718140000,
      "end": 1797719340000,
-     "rain_mm": 1.41
+     "rain_mm": null
     },
     {
      "start": 1797721440000,
      "end": 1797722580000,
-     "rain_mm": 1.21
+     "rain_mm": null
     },
     {
      "start": 1797725100000,
      "end": 1797726180000,
-     "rain_mm": 1.09
+     "rain_mm": null
     },
     {
      "start": 1797729060000,
      "end": 1797730200000,
-     "rain_mm": 1.01
+     "rain_mm": null
     },
     {
      "start": 1797734040000,
      "end": 1797735180000,
-     "rain_mm": 0.8
+     "rain_mm": null
     },
     {
      "start": 1797740880000,
      "end": 1797741960000,
-     "rain_mm": 0.51
+     "rain_mm": null
     },
     {
      "start": 1797750900000,
      "end": 1797751860000,
-     "rain_mm": 0.42
+     "rain_mm": null
     },
     {
      "start": 1797760380000,
      "end": 1797761460000,
-     "rain_mm": 0.3
+     "rain_mm": null
     },
     {
      "start": 1797767580000,
      "end": 1797768660000,
-     "rain_mm": 0.22
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -2115,7 +2115,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 138,
      "spill_ms": 512880000,
      "offline_ms": 0
@@ -2162,7 +2162,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 18881457
@@ -2900,346 +2900,346 @@
     {
      "start": 1797417240000,
      "end": 1797418440000,
-     "rain_mm": 0.34,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797418440000,
      "end": 1797421260000,
-     "rain_mm": 0.34
+     "rain_mm": null
     },
     {
      "start": 1797562260000,
      "end": 1797577080000,
-     "rain_mm": 0.09,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797577080000,
      "end": 1797577920000,
-     "rain_mm": 0.11
+     "rain_mm": null
     },
     {
      "start": 1797578820000,
      "end": 1797578880000,
-     "rain_mm": 0.11
+     "rain_mm": null
     },
     {
      "start": 1797579300000,
      "end": 1797580380000,
-     "rain_mm": 0.11,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797580380000,
      "end": 1797581520000,
-     "rain_mm": 0.11,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797581520000,
      "end": 1797582720000,
-     "rain_mm": 0.1,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797582720000,
      "end": 1797583260000,
-     "rain_mm": 0.1
+     "rain_mm": null
     },
     {
      "start": 1797583800000,
      "end": 1797584340000,
-     "rain_mm": 0.08
+     "rain_mm": null
     },
     {
      "start": 1797584940000,
      "end": 1797586020000,
-     "rain_mm": 0.08,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797586020000,
      "end": 1797586500000,
-     "rain_mm": 0.08
+     "rain_mm": null
     },
     {
      "start": 1797587580000,
      "end": 1797587640000,
-     "rain_mm": 0.08
+     "rain_mm": null
     },
     {
      "start": 1797588420000,
      "end": 1797588660000,
-     "rain_mm": 0.08
+     "rain_mm": null
     },
     {
      "start": 1797589680000,
      "end": 1797589740000,
-     "rain_mm": 0.08
+     "rain_mm": null
     },
     {
      "start": 1797626340000,
      "end": 1797626520000,
-     "rain_mm": 0.06
+     "rain_mm": null
     },
     {
      "start": 1797632040000,
      "end": 1797632220000,
-     "rain_mm": 0.08
+     "rain_mm": null
     },
     {
      "start": 1797633840000,
      "end": 1797634800000,
-     "rain_mm": 0.15,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797634800000,
      "end": 1797639420000,
-     "rain_mm": 0.28,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797639420000,
      "end": 1797640620000,
-     "rain_mm": 0.41,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797640620000,
      "end": 1797641700000,
-     "rain_mm": 0.43,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797641700000,
      "end": 1797642900000,
-     "rain_mm": 0.45,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797642900000,
      "end": 1797643440000,
-     "rain_mm": 0.49
+     "rain_mm": null
     },
     {
      "start": 1797643980000,
      "end": 1797662280000,
-     "rain_mm": 0.5,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797662280000,
      "end": 1797664440000,
-     "rain_mm": 1.03,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797664440000,
      "end": 1797665580000,
-     "rain_mm": 1.04,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797665580000,
      "end": 1797666660000,
-     "rain_mm": 1.04,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797666660000,
      "end": 1797667680000,
-     "rain_mm": 1.05,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797667680000,
      "end": 1797668700000,
-     "rain_mm": 1.05,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797668700000,
      "end": 1797669840000,
-     "rain_mm": 1.05,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797669840000,
      "end": 1797670980000,
-     "rain_mm": 1.12,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797670980000,
      "end": 1797672120000,
-     "rain_mm": 1.15,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797672120000,
      "end": 1797673140000,
-     "rain_mm": 1.16,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797673140000,
      "end": 1797674220000,
-     "rain_mm": 1.16,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797674220000,
      "end": 1797675000000,
-     "rain_mm": 1.16
+     "rain_mm": null
     },
     {
      "start": 1797675300000,
      "end": 1797675960000,
-     "rain_mm": 1.16
+     "rain_mm": null
     },
     {
      "start": 1797676320000,
      "end": 1797677460000,
-     "rain_mm": 1.17,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797677460000,
      "end": 1797678180000,
-     "rain_mm": 1.23
+     "rain_mm": null
     },
     {
      "start": 1797678600000,
      "end": 1797679320000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797680700000,
      "end": 1797682260000,
-     "rain_mm": 1.24,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797682260000,
      "end": 1797682320000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797683100000,
      "end": 1797683280000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797684300000,
      "end": 1797684480000,
-     "rain_mm": 1.24,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797684480000,
      "end": 1797684600000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797686460000,
      "end": 1797686520000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797696840000,
      "end": 1797709140000,
-     "rain_mm": 1.36,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797709140000,
      "end": 1797710220000,
-     "rain_mm": 1.46,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797710220000,
      "end": 1797711360000,
-     "rain_mm": 1.46,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797711360000,
      "end": 1797712620000,
-     "rain_mm": 1.46,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797712620000,
      "end": 1797713640000,
-     "rain_mm": 1.45
+     "rain_mm": null
     },
     {
      "start": 1797713880000,
      "end": 1797714660000,
-     "rain_mm": 1.45
+     "rain_mm": null
     },
     {
      "start": 1797714960000,
      "end": 1797715680000,
-     "rain_mm": 1.45
+     "rain_mm": null
     },
     {
      "start": 1797715980000,
      "end": 1797717060000,
-     "rain_mm": 1.44,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797717060000,
      "end": 1797718260000,
-     "rain_mm": 1.42,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797718260000,
      "end": 1797719460000,
-     "rain_mm": 1.41,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797719460000,
      "end": 1797720660000,
-     "rain_mm": 1.34,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797720660000,
      "end": 1797721140000,
-     "rain_mm": 1.27
+     "rain_mm": null
     },
     {
      "start": 1797721860000,
      "end": 1797722760000,
-     "rain_mm": 1.21,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797722760000,
      "end": 1797723360000,
-     "rain_mm": 1.18
+     "rain_mm": null
     },
     {
      "start": 1797724080000,
      "end": 1797724200000,
-     "rain_mm": 1.13
+     "rain_mm": null
     },
     {
      "start": 1797725400000,
      "end": 1797725460000,
-     "rain_mm": 1.09
+     "rain_mm": null
     },
     {
      "start": 1797725580000,
      "end": 1797725640000,
-     "rain_mm": 1.09
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -3272,7 +3272,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 187,
      "spill_ms": 511980000,
      "offline_ms": 176588454
@@ -4817,240 +4817,240 @@
     {
      "start": 1797564000000,
      "end": 1797588060000,
-     "rain_mm": 0.09,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797588060000,
      "end": 1797588120000,
-     "rain_mm": 0.08
+     "rain_mm": null
     },
     {
      "start": 1797608760000,
      "end": 1797608940000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797610020000,
      "end": 1797610200000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797612420000,
      "end": 1797612480000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797625440000,
      "end": 1797628620000,
-     "rain_mm": 0.07,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797628620000,
      "end": 1797629700000,
-     "rain_mm": 0.04,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797629700000,
      "end": 1797678540000,
-     "rain_mm": 0.05
+     "rain_mm": null
     },
     {
      "start": 1797687720000,
      "end": 1797688500000,
-     "rain_mm": 1.24,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797688500000,
      "end": 1797688800000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797689520000,
      "end": 1797690720000,
-     "rain_mm": 1.24,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797690720000,
      "end": 1797691260000,
-     "rain_mm": 1.25
+     "rain_mm": null
     },
     {
      "start": 1797692940000,
      "end": 1797693900000,
-     "rain_mm": 1.28,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797693900000,
      "end": 1797694860000,
-     "rain_mm": 1.31,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797694860000,
      "end": 1797695880000,
-     "rain_mm": 1.32,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797695880000,
      "end": 1797726480000,
-     "rain_mm": 1.33,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797726480000,
      "end": 1797727680000,
-     "rain_mm": 1.08,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797727680000,
      "end": 1797728760000,
-     "rain_mm": 1.04,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797728760000,
      "end": 1797729780000,
-     "rain_mm": 1.01,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797729780000,
      "end": 1797730920000,
-     "rain_mm": 0.99,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797730920000,
      "end": 1797732180000,
-     "rain_mm": 0.98,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797732180000,
      "end": 1797733440000,
-     "rain_mm": 0.85,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797733440000,
      "end": 1797735720000,
-     "rain_mm": 0.82,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797735720000,
      "end": 1797736320000,
-     "rain_mm": 0.77
+     "rain_mm": null
     },
     {
      "start": 1797736860000,
      "end": 1797737400000,
-     "rain_mm": 0.76
+     "rain_mm": null
     },
     {
      "start": 1797737820000,
      "end": 1797738900000,
-     "rain_mm": 0.67,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797738900000,
      "end": 1797739980000,
-     "rain_mm": 0.62,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797739980000,
      "end": 1797740640000,
-     "rain_mm": 0.58
+     "rain_mm": null
     },
     {
      "start": 1797741180000,
      "end": 1797741720000,
-     "rain_mm": 0.45
+     "rain_mm": null
     },
     {
      "start": 1797742200000,
      "end": 1797742740000,
-     "rain_mm": 0.45
+     "rain_mm": null
     },
     {
      "start": 1797743220000,
      "end": 1797743760000,
-     "rain_mm": 0.45
+     "rain_mm": null
     },
     {
      "start": 1797747060000,
      "end": 1797748140000,
-     "rain_mm": 0.43,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797748140000,
      "end": 1797748380000,
-     "rain_mm": 0.43
+     "rain_mm": null
     },
     {
      "start": 1797750120000,
      "end": 1797750660000,
-     "rain_mm": 0.42
+     "rain_mm": null
     },
     {
      "start": 1797751260000,
      "end": 1797751680000,
-     "rain_mm": 0.42
+     "rain_mm": null
     },
     {
      "start": 1797752400000,
      "end": 1797753720000,
-     "rain_mm": 0.42,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797753720000,
      "end": 1797754920000,
-     "rain_mm": 0.41,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797754920000,
      "end": 1797755880000,
-     "rain_mm": 0.41,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797755880000,
      "end": 1797756960000,
-     "rain_mm": 0.34,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797756960000,
      "end": 1797757680000,
-     "rain_mm": 0.32
+     "rain_mm": null
     },
     {
      "start": 1797757980000,
      "end": 1797758880000,
-     "rain_mm": 0.31
+     "rain_mm": null
     },
     {
      "start": 1797759240000,
      "end": 1797760140000,
-     "rain_mm": 0.3
+     "rain_mm": null
     },
     {
      "start": 1797760620000,
      "end": 1797760980000,
-     "rain_mm": 0.3
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -5083,7 +5083,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 306,
      "spill_ms": 671261000,
      "offline_ms": 176588454
@@ -5153,7 +5153,7 @@
     {
      "start": 1797564840000,
      "end": 1797564960000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -5166,7 +5166,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 7,
      "spill_ms": 960000,
      "offline_ms": 58463677
@@ -5237,7 +5237,7 @@
     {
      "start": 1797566046000,
      "end": 1797566772000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -5266,7 +5266,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 7,
      "spill_ms": 21224000,
      "offline_ms": 293968475
@@ -5410,7 +5410,7 @@
     {
      "start": 1797569760000,
      "end": 1797570480000,
-     "rain_mm": 0.11
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -5443,7 +5443,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 20,
      "spill_ms": 85259000,
      "offline_ms": 454162494
@@ -5490,7 +5490,7 @@
     {
      "year": 2026,
      "from": 1788262043425,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 58477943
@@ -5731,12 +5731,12 @@
     {
      "start": 1797562800000,
      "end": 1797568440000,
-     "rain_mm": 0.09
+     "rain_mm": null
     },
     {
      "start": 1797647520000,
      "end": 1797649440000,
-     "rain_mm": 0.68
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -5744,7 +5744,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 39,
      "spill_ms": 131640000,
      "offline_ms": 0
@@ -5905,27 +5905,27 @@
     {
      "start": 1797418920000,
      "end": 1797419880000,
-     "rain_mm": 0.34
+     "rain_mm": null
     },
     {
      "start": 1797564120000,
      "end": 1797568200000,
-     "rain_mm": 0.09
+     "rain_mm": null
     },
     {
      "start": 1797637440000,
      "end": 1797637800000,
-     "rain_mm": 0.34
+     "rain_mm": null
     },
     {
      "start": 1797645240000,
      "end": 1797646800000,
-     "rain_mm": 0.55
+     "rain_mm": null
     },
     {
      "start": 1797698040000,
      "end": 1797699000000,
-     "rain_mm": 1.4
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -5933,7 +5933,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 30,
      "spill_ms": 121560000,
      "offline_ms": 0
@@ -5975,7 +5975,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
@@ -6022,7 +6022,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 3602837
@@ -6075,7 +6075,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 2,
      "spill_ms": 87960000,
      "offline_ms": 0
@@ -6145,13 +6145,13 @@
     {
      "start": 1797564600000,
      "end": 1797565440000,
-     "rain_mm": 0.09,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797565440000,
      "end": 1797565560000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -6172,7 +6172,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 8,
      "spill_ms": 3960000,
      "offline_ms": 1421969403
@@ -6219,7 +6219,7 @@
     {
      "year": 2026,
      "from": 1788262043425,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 3616511
@@ -6264,7 +6264,7 @@
     {
      "start": 1797565200000,
      "end": 1797565560000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -6277,7 +6277,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 2,
      "spill_ms": 720000,
      "offline_ms": 2731993
@@ -6726,266 +6726,266 @@
     {
      "start": 1797595680000,
      "end": 1797597600000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797597960000,
      "end": 1797601080000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797601560000,
      "end": 1797604560000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797604920000,
      "end": 1797608400000,
-     "rain_mm": 0.07,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797608400000,
      "end": 1797612240000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797614280000,
      "end": 1797615360000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797615840000,
      "end": 1797618960000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797619560000,
      "end": 1797623040000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797625080000,
      "end": 1797633720000,
-     "rain_mm": 0.07,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797633720000,
      "end": 1797641040000,
-     "rain_mm": 0.15,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797641040000,
      "end": 1797644040000,
-     "rain_mm": 0.43
+     "rain_mm": null
     },
     {
      "start": 1797645720000,
      "end": 1797651960000,
-     "rain_mm": 0.63,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797651960000,
      "end": 1797660000000,
-     "rain_mm": 0.86,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797660000000,
      "end": 1797662400000,
-     "rain_mm": 1.03,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797662400000,
      "end": 1797676920000,
-     "rain_mm": 1.03,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797676920000,
      "end": 1797684000000,
-     "rain_mm": 1.17,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797684000000,
      "end": 1797687840000,
-     "rain_mm": 1.24,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797687840000,
      "end": 1797691320000,
-     "rain_mm": 1.24,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797691320000,
      "end": 1797695160000,
-     "rain_mm": 1.25,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797695160000,
      "end": 1797705600000,
-     "rain_mm": 1.33,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797705600000,
      "end": 1797713040000,
-     "rain_mm": 1.46,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797713040000,
      "end": 1797717000000,
-     "rain_mm": 1.45,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797717000000,
      "end": 1797720000000,
-     "rain_mm": 1.42,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797720000000,
      "end": 1797723360000,
-     "rain_mm": 1.34,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797723360000,
      "end": 1797727680000,
-     "rain_mm": 1.15,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797727680000,
      "end": 1797730800000,
-     "rain_mm": 1.04,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797730800000,
      "end": 1797734160000,
-     "rain_mm": 0.98,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797734160000,
      "end": 1797738000000,
-     "rain_mm": 0.8,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797738000000,
      "end": 1797741360000,
-     "rain_mm": 0.67,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797741360000,
      "end": 1797743520000,
-     "rain_mm": 0.45,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797743520000,
      "end": 1797745200000,
-     "rain_mm": 0.45,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797745200000,
      "end": 1797748560000,
-     "rain_mm": 0.43,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797748560000,
      "end": 1797752280000,
-     "rain_mm": 0.43,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797752280000,
      "end": 1797755760000,
-     "rain_mm": 0.42,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797755760000,
      "end": 1797759720000,
-     "rain_mm": 0.34,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797759720000,
      "end": 1797763080000,
-     "rain_mm": 0.3
+     "rain_mm": null
     },
     {
      "start": 1797763200000,
      "end": 1797770520000,
-     "rain_mm": 0.29,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797770520000,
      "end": 1797774120000,
-     "rain_mm": 0.22
+     "rain_mm": null
     },
     {
      "start": 1797774240000,
      "end": 1797777480000,
-     "rain_mm": 0.25,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797777480000,
      "end": 1797781680000,
-     "rain_mm": 0.32,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797781680000,
      "end": 1797784560000,
-     "rain_mm": 0.32,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797784560000,
      "end": 1797788520000,
-     "rain_mm": 0.26
+     "rain_mm": null
     },
     {
      "start": 1797789240000,
      "end": 1797791880000,
-     "rain_mm": 0.25,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797791880000,
      "end": 1797795360000,
-     "rain_mm": 0.27,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797795360000,
      "end": 1797799320000,
-     "rain_mm": 0.27,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797799320000,
      "end": null,
-     "rain_mm": 0.27
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -6993,9 +6993,9 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 122,
-     "spill_ms": 648826377,
+     "spill_ms": 649737564,
      "offline_ms": 3600555
     }
    ],
@@ -7056,7 +7056,7 @@
     {
      "year": 2026,
      "from": 1788262043425,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 3,
      "spill_ms": 56820000,
      "offline_ms": 5389378
@@ -7106,7 +7106,7 @@
     {
      "start": 1797564840000,
      "end": 1797565560000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -7114,7 +7114,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 4,
      "spill_ms": 2040000,
      "offline_ms": 0
@@ -7167,7 +7167,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 1,
      "spill_ms": 960000,
      "offline_ms": 2726794
@@ -7209,7 +7209,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 0
@@ -7309,44 +7309,44 @@
     {
      "start": 1797425940000,
      "end": 1797451740000,
-     "rain_mm": 0.13,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797451740000,
      "end": 1797454380000,
-     "rain_mm": 0.22
+     "rain_mm": null
     },
     {
      "start": 1797454500000,
      "end": 1797454740000,
-     "rain_mm": 0.22
+     "rain_mm": null
     },
     {
      "start": 1797567900000,
      "end": 1797617580000,
-     "rain_mm": 0.11
+     "rain_mm": null
     },
     {
      "start": 1797617820000,
      "end": 1797617940000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797619020000,
      "end": 1797619260000,
-     "rain_mm": 0.07
+     "rain_mm": null
     },
     {
      "start": 1797626940000,
      "end": 1797730380000,
-     "rain_mm": 0.06,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797730380000,
      "end": 1797730740000,
-     "rain_mm": 0.98
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -7354,7 +7354,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 20,
      "spill_ms": 451560000,
      "offline_ms": 0
@@ -7448,7 +7448,7 @@
     {
      "start": 1797565560000,
      "end": 1797566160000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -7461,7 +7461,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 15,
      "spill_ms": 9000000,
      "offline_ms": 7200856
@@ -7540,7 +7540,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 6,
      "spill_ms": 27360000,
      "offline_ms": 40514177
@@ -7707,12 +7707,12 @@
     {
      "start": 1797564720000,
      "end": 1797740520000,
-     "rain_mm": 0.09
+     "rain_mm": null
     },
     {
      "start": 1797741000000,
      "end": 1797741960000,
-     "rain_mm": 0.45
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -7720,7 +7720,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 25,
      "spill_ms": 592800000,
      "offline_ms": 0
@@ -7767,7 +7767,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 0,
      "spill_ms": 0,
      "offline_ms": 1801128
@@ -7843,7 +7843,7 @@
     {
      "start": 1797567000000,
      "end": 1797567540000,
-     "rain_mm": 0.1
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -7851,7 +7851,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 8,
      "spill_ms": 108660000,
      "offline_ms": 0
@@ -7899,7 +7899,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 1,
      "spill_ms": 120000,
      "offline_ms": 0
@@ -7956,7 +7956,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 1,
      "spill_ms": 131640000,
      "offline_ms": 11701368
@@ -8064,7 +8064,7 @@
     {
      "start": 1797564480000,
      "end": 1797566160000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -8072,7 +8072,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 15,
      "spill_ms": 24360000,
      "offline_ms": 0
@@ -8132,23 +8132,23 @@
     {
      "start": 1797575880000,
      "end": 1797587760000,
-     "rain_mm": 0.11
+     "rain_mm": null
     },
     {
      "start": 1797645840000,
      "end": 1797681120000,
-     "rain_mm": 0.63,
+     "rain_mm": null,
      "end_source": "superseded"
     },
     {
      "start": 1797681120000,
      "end": 1797681240000,
-     "rain_mm": 1.24
+     "rain_mm": null
     },
     {
      "start": 1797697440000,
      "end": 1797714720000,
-     "rain_mm": 1.37
+     "rain_mm": null
     }
    ],
    "offline": [],
@@ -8156,7 +8156,7 @@
     {
      "year": 2026,
      "from": 1788256544235,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 8,
      "spill_ms": 251760000,
      "offline_ms": 0
@@ -8247,7 +8247,7 @@
     {
      "start": 1797564480000,
      "end": 1797565680000,
-     "rain_mm": 0.09
+     "rain_mm": null
     }
    ],
    "offline": [
@@ -8260,7 +8260,7 @@
     {
      "year": 2026,
      "from": 1788107728322,
-     "to": 1797801346377,
+     "to": 1797802257564,
      "spills": 11,
      "spill_ms": 15240000,
      "offline_ms": 14398031
@@ -8352,15 +8352,15 @@
   "dry_mm": 0.25,
   "window_hours": 24,
   "latest": {
-   "ts": 1797799500000,
+   "ts": 1797206400000,
    "mm": 0
   },
-  "last_24h_mm": 0.27,
+  "last_24h_mm": null,
   "days": [
    {
     "date": "2026-09-20",
     "mm": 0,
-    "n": 7
+    "n": 6
    },
    {
     "date": "2026-09-21",
@@ -8781,41 +8781,13 @@
     "date": "2026-12-13",
     "mm": 0.03,
     "n": 96
-   },
+   }
+  ],
+  "faults": [
    {
-    "date": "2026-12-14",
-    "mm": 0.3,
-    "n": 96
-   },
-   {
-    "date": "2026-12-15",
-    "mm": 0.29,
-    "n": 96
-   },
-   {
-    "date": "2026-12-16",
-    "mm": 0.21,
-    "n": 96
-   },
-   {
-    "date": "2026-12-17",
-    "mm": 0.08,
-    "n": 96
-   },
-   {
-    "date": "2026-12-18",
-    "mm": 0.4,
-    "n": 96
-   },
-   {
-    "date": "2026-12-19",
-    "mm": 1.09,
-    "n": 96
-   },
-   {
-    "date": "2026-12-20",
-    "mm": 0.27,
-    "n": 83
+    "from": 1797206400000,
+    "to": null,
+    "note": "Reading far less rain than the gauges around it"
    }
   ]
  }
